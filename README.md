@@ -164,15 +164,18 @@ A modular architecture under development. Optional capabilities remain optional;
 <div align="center">
 
 <a href="https://github.com/aadhilahamath07-pixel">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aadhilahamath07-pixel&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub profile statistics"/>
-</a>
-<a href="https://github.com/aadhilahamath07-pixel">
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhilahamath07-pixel&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used programming languages"/>
 </a>
 
-<a href="https://github.com/aadhilahamath07-pixel">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=aadhilahamath07-pixel&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
-</a>
+### CONTRIBUTION ACTIVITY
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aadhilahamath07-pixel/aadhilahamath07-pixel/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aadhilahamath07-pixel/aadhilahamath07-pixel/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution history" src="https://raw.githubusercontent.com/aadhilahamath07-pixel/aadhilahamath07-pixel/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+<sub>Contribution animation is generated automatically by GitHub Actions and refreshes daily.</sub>
 
 </div>
 
@@ -187,7 +190,7 @@ A modular architecture under development. Optional capabilities remain optional;
 | [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=issues) |
 | [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=issues) |
 
-## 07 · ENGINEERING PRINCIPLES
+## 08 · ENGINEERING PRINCIPLES
 
 | Principle | How I apply it |
 |---|---|

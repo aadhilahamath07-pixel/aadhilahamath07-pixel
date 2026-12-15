@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Engineering workflow</title>
+<desc id="desc">A five-stage engineering workflow: define, architect, implement, evaluate, and iterate.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#17252d"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00b8a9"/><stop offset="1" stop-color="#7cffcb"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)" stroke="#29434a" stroke-width="2"/>
+<text x="54" y="52" fill="#7cffcb" font-family="monospace" font-size="17" letter-spacing="4">ENGINEERING METHOD / 01—05</text>
+<text x="54" y="91" fill="#e8f4f1" font-family="Arial,sans-serif" font-size="28" font-weight="700">FROM PROBLEM TO VERIFIED SYSTEM</text>
+<path d="M120 190 H1080" stroke="#31515a" stroke-width="4" stroke-linecap="round"/>
+<path d="M120 190 H1080" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".8" filter="url(#glow)"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+  <g transform="translate(120 190)"><circle r="35" fill="#102b31" stroke="#00b8a9" stroke-width="3"/><text y="8" fill="#7cffcb" font-size="22" font-weight="700">01</text><text y="76" fill="#f1f7f5" font-size="19" font-weight="700">DEFINE</text><text y="101" fill="#9bb5b5" font-size="13">Problem · Scope</text></g>
+  <g transform="translate(360 190)"><circle r="35" fill="#102b31" stroke="#00b8a9" stroke-width="3"/><text y="8" fill="#7cffcb" font-size="22" font-weight="700">02</text><text y="76" fill="#f1f7f5" font-size="19" font-weight="700">ARCHITECT</text><text y="101" fill="#9bb5b5" font-size="13">Components · Data flow</text></g>
+  <g transform="translate(600 190)"><circle r="35" fill="#102b31" stroke="#00b8a9" stroke-width="3"/><text y="8" fill="#7cffcb" font-size="22" font-weight="700">03</text><text y="76" fill="#f1f7f5" font-size="19" font-weight="700">IMPLEMENT</text><text y="101" fill="#9bb5b5" font-size="13">Build · Integrate</text></g>
+  <g transform="translate(840 190)"><circle r="35" fill="#102b31" stroke="#00b8a9" stroke-width="3"/><text y="8" fill="#7cffcb" font-size="22" font-weight="700">04</text><text y="76" fill="#f1f7f5" font-size="19" font-weight="700">EVALUATE</text><text y="101" fill="#9bb5b5" font-size="13">Test · Measure</text></g>
+  <g transform="translate(1080 190)"><circle r="35" fill="#102b31" stroke="#7cffcb" stroke-width="3"/><text y="8" fill="#7cffcb" font-size="22" font-weight="700">05</text><text y="76" fill="#f1f7f5" font-size="19" font-weight="700">ITERATE</text><text y="101" fill="#9bb5b5" font-size="13">Refine · Document</text></g>
+</g>
+<text x="54" y="309" fill="#739395" font-family="monospace" font-size="13" letter-spacing="2">MEASURE WHAT MATTERS  ·  DOCUMENT THE TRADE-OFFS  ·  IMPROVE CONTINUOUSLY</text>
+</svg>

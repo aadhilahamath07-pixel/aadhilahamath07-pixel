@@ -167,6 +167,18 @@ A modular architecture under development. Optional capabilities remain optional;
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhilahamath07-pixel&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used programming languages"/>
 </a>
 
+### CONTRIBUTION HEATMAP · CYAN / EMERALD
+
+<p align="center">
+  <img
+    src="https://gh-heat.anishroy.com/api/aadhilahamath07-pixel/svg?darkMode=true&colors=161B22%2C0B3D4A%2C087E8B%2C00B8A9%2C7CFFCB"
+    alt="GitHub contribution heatmap in a custom cyan and emerald palette"
+    width="100%"
+  />
+</p>
+
+<sub>Live contribution calendar · Custom five-level palette · Dark presentation</sub>
+
 ### CONTRIBUTION ACTIVITY
 
 <picture>

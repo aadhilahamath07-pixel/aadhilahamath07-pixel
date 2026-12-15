@@ -1,55 +1,68 @@
 <div align="center">
 
-![Aadhil Ahamath — engineering banner](./assets/profile-banner.svg)
+<img src="./assets/profile-banner.svg" alt="Aadhil Ahamath — AI and software engineering" width="100%"/>
 
-### AI / ML ENGINEERING · SOFTWARE SYSTEMS · EXPERIMENTAL BUILDING
+<br/>
 
-**B.E. Computer Science & Engineering — Artificial Intelligence & Machine Learning**  
-PSG College of Technology · 2025–2029
+# AADHIL AHAMATH H
 
-[![GitHub](https://img.shields.io/badge/GitHub-REPOSITORIES-161B22?style=for-the-badge&logo=github)](https://github.com/aadhilahamath07-pixel)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aadhil-ahamath-5a9aab387/)
-[![Email](https://img.shields.io/badge/Email-CONTACT-BB4430?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aadhilahamath07@gmail.com)
+**AI / ML ENGINEERING · SOFTWARE SYSTEMS · RESEARCH-DRIVEN BUILDING**
+
+B.E. Computer Science & Engineering — Artificial Intelligence & Machine Learning  
+**PSG College of Technology** · 2025–2029
+
+<br/>
+
+<a href="https://github.com/aadhilahamath07-pixel"><img src="https://img.shields.io/badge/GitHub-Explore%20repositories-161B22?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="mailto:aadhilahamath07@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4430?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 ---
 
-## 01 / ENGINEERING PROFILE
+## 01 · ENGINEERING PROFILE
 
-I build and investigate software systems across **machine learning, language models, and application engineering**. My focus is understanding the full path from data and model design to evaluation and usable interfaces.
+I explore how intelligent software is designed, trained, evaluated, and delivered. My work spans **language models, applied machine learning, assistant architectures, and application development**.
 
-| Area | Current direction |
-|---|---|
-| Language models | Decoder-only Transformers, tokenization, training and inference |
-| Applied ML | Experimental data workflows, prediction and explainability |
-| AI systems | Model integration, assistant orchestration, memory and optional voice |
-| Software | Python applications, APIs and full-stack foundations |
+I care about more than a successful demo: I want to understand the system beneath it — its data, architecture, trade-offs, failure modes, and evaluation.
 
-## 02 / SYSTEMS I'M BUILDING
+<table>
+<tr>
+<td width="25%" align="center"><strong>01</strong><br/>MODEL BUILDING<br/><sub>Transformers · PyTorch</sub></td>
+<td width="25%" align="center"><strong>02</strong><br/>APPLIED ML<br/><sub>Data · Experiments</sub></td>
+<td width="25%" align="center"><strong>03</strong><br/>AI SYSTEMS<br/><sub>APIs · Orchestration</sub></td>
+<td width="25%" align="center"><strong>04</strong><br/>SOFTWARE<br/><sub>Applications · Design</sub></td>
+</tr>
+</table>
+
+## 02 · FEATURED SYSTEMS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🧠 PythonMind
-**Small Language Model + coding assistant**
+**A small language-model and coding-assistant project**
 
-Two distinct tracks:
 - **Core:** decoder-only Transformer implemented in PyTorch.
-- **Pro:** assistant integrated with the pretrained Qwen2.5-Coder-0.5B-Instruct model.
+- **Pro:** application track integrating the pretrained Qwen2.5-Coder-0.5B-Instruct model.
+- Experiments in tokenization, training, generation, and evaluation.
 
-[Repository →](https://github.com/aadhilahamath07-pixel/pythonmind) · [Live app →](https://python34aadhil.streamlit.app/)
+[↗ Source code](https://github.com/aadhilahamath07-pixel/pythonmind)  
+[↗ Open app](https://python34aadhil.streamlit.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔬 Al–Cu Welding ML
-**Traceable research data → model evaluation**
+**Research data → analysis → model evaluation**
 
-A literature-informed workflow for assembling experimental laser-welding data, auditing source quality, analysing outcomes and evaluating carefully scoped ML models.
+- Literature-informed experimental dataset workflow.
+- Source traceability and data-quality checks.
+- Exploratory analysis and carefully scoped ML evaluation.
 
-[Repository →](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML)
+[↗ Source code](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML)
 
 </td>
 </tr>
@@ -57,21 +70,22 @@ A literature-informed workflow for assembling experimental laser-welding data, a
 <td width="50%" valign="top">
 
 ### 🤖 JARVIS / OpenJarvis
-**Modular personal AI assistant**
+**A modular personal AI assistant**
 
-In active development: model integration, memory services, optional voice infrastructure and a CPU-conscious design.
+Currently exploring model integration, memory services, optional voice infrastructure, and CPU-conscious system design.
 
-<sub>Private project · Not presented as production-ready</sub>
+<sub>Private project · Active development · Not presented as production-ready</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### ⚙️ Application Engineering
+**Building practical software**
 
 - [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator)
 - [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project)
 
-Building practical applications and strengthening software design fundamentals.
+Developing application logic, interfaces, and software design fundamentals.
 
 </td>
 </tr>
@@ -79,50 +93,97 @@ Building practical applications and strengthening software design fundamentals.
 
 ---
 
-## 03 / PYTHONMIND — MODEL ARCHITECTURE
+## 03 · PYTHONMIND / MODEL SYSTEM
 
-<img src="./assets/pythonmind-architecture.svg" alt="PythonMind model architecture diagram" width="100%"/>
+<div align="center">
+<img src="./assets/pythonmind-architecture.svg" alt="PythonMind model and application architecture" width="100%"/>
+</div>
 
-The Core and Pro tracks are intentionally kept separate: Core is an educational Transformer implemented from scratch; Pro integrates a pretrained coding model. They are evaluated as distinct tracks.
+**Two distinct tracks, two different purposes.** Core is an educational Transformer implemented from scratch. Pro integrates a pretrained coding model. Their capabilities and evaluation are kept separate.
 
-## 04 / AL–CU WELDING ML — RESEARCH PIPELINE
+## 04 · AL–CU WELDING / RESEARCH PIPELINE
 
+<div align="center">
 <img src="./assets/alcu-ml-pipeline.svg" alt="Aluminium copper welding machine learning research pipeline" width="100%"/>
+</div>
 
-The workflow prioritises data provenance, target suitability and validation boundaries. Early model results are preliminary, not external validation or proof of physical causation.
+The workflow emphasises provenance, target suitability, and validation boundaries. Preliminary model results are not external validation or proof of physical causation.
 
-## 05 / JARVIS — MODULAR ASSISTANT ARCHITECTURE
+## 05 · JARVIS / ASSISTANT ARCHITECTURE
 
-<img src="./assets/jarvis-architecture.svg" alt="JARVIS modular assistant architecture diagram" width="100%"/>
+<div align="center">
+<img src="./assets/jarvis-architecture.svg" alt="JARVIS modular assistant architecture" width="100%"/>
+</div>
 
-A high-level view of components under development. Optional capabilities remain optional; voice is not assumed to be always listening.
+A modular architecture under development. Optional capabilities remain optional; voice is not designed to imply always-on listening.
 
-## 06 / TECHNOLOGY MAP
+---
 
-| Layer | Technologies |
+## 06 · TECHNOLOGY STACK
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+
+**AI · MACHINE LEARNING**
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe"/>
+
+**APPLICATION ENGINEERING**
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+
+**TOOLS & WORKFLOW**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+
+</div>
+
+## 07 · ENGINEERING PRINCIPLES
+
+| Principle | How I apply it |
 |---|---|
-| Languages | Python · C · Java · JavaScript |
-| AI / ML | PyTorch · scikit-learn · Transformers |
-| Computer vision | MediaPipe |
-| Frontend | HTML · CSS · React |
-| Backend & data | FastAPI · Node.js · Express · MongoDB |
-| Workflow | Git · GitHub · VS Code |
+| Understand the architecture | Learn the components and data flow before adding features. |
+| Measure, don't assume | Use experiments and evaluation to inspect model behaviour. |
+| Preserve provenance | Keep track of where research data and claims originate. |
+| Design for constraints | Consider runtime, memory, and practical deployment limits. |
+| Build incrementally | Prefer testable changes and clear project stages. |
 
-## 07 / CURRENT ENGINEERING FOCUS
+## 08 · CURRENT FOCUS
 
-- [ ] Improve reproducible evaluation and generalisation in PythonMind.
-- [ ] Expand source-aware analysis and validation in Al–Cu welding ML.
-- [ ] Continue modular development of JARVIS and its voice infrastructure.
-- [ ] Strengthen API design, testing and maintainable application architecture.
+- [ ] Improve PythonMind generalisation and reproducible evaluation.
+- [ ] Expand source-aware analysis in Al–Cu welding ML.
+- [ ] Continue modular JARVIS development and voice infrastructure.
+- [ ] Strengthen testing, API design, and maintainable software architecture.
 
 ---
 
 <div align="center">
 
-### CONNECT
+## LET'S CONNECT
 
-[LinkedIn](https://linkedin.com/in/aadhil-ahamath-5a9aab387/) · [Email](mailto:aadhilahamath07@gmail.com) · [GitHub](https://github.com/aadhilahamath07-pixel)
+<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/">LinkedIn</a> ·
+<a href="mailto:aadhilahamath07@gmail.com">Email</a> ·
+<a href="https://github.com/aadhilahamath07-pixel">GitHub</a>
 
-**Learn deeply. Build deliberately. Validate carefully.**
+<br/>
+
+**LEARN DEEPLY. BUILD DELIBERATELY. VALIDATE CAREFULLY.**
+
+<sub>AI/ML Engineering · Software Systems · Continuous Learning</sub>
 
 </div>

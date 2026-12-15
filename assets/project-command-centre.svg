@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Project engineering command centre</title>
+<desc id="desc">Four project domains: PythonMind language model engineering, JARVIS assistant systems, Al-Cu applied machine learning research, and application engineering.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#15232c"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00b8a9"/><stop offset="1" stop-color="#7cffcb"/></linearGradient>
+</defs>
+<rect width="1200" height="650" rx="24" fill="url(#bg)" stroke="#29434a" stroke-width="2"/>
+<text x="56" y="58" fill="#7cffcb" font-family="monospace" font-size="16" letter-spacing="4">PROJECT SYSTEMS / OVERVIEW</text>
+<text x="56" y="105" fill="#f0f7f5" font-family="Arial,sans-serif" font-size="34" font-weight="700">ENGINEERING COMMAND CENTRE</text>
+<text x="56" y="137" fill="#9bb5b5" font-family="Arial,sans-serif" font-size="16">Four domains · Distinct goals · Evidence-led development</text>
+<g font-family="Arial,sans-serif">
+ <rect x="56" y="180" width="520" height="190" rx="16" fill="#111f29" stroke="#087e8b" stroke-width="2"/>
+ <rect x="56" y="180" width="520" height="6" rx="3" fill="#00b8a9"/>
+ <text x="84" y="222" fill="#7cffcb" font-family="monospace" font-size="14" letter-spacing="2">01 / LANGUAGE MODEL ENGINEERING</text>
+ <text x="84" y="267" fill="#f0f7f5" font-size="29" font-weight="700">PYTHONMIND</text>
+ <text x="84" y="300" fill="#b2c8c6" font-size="17">Transformer Core · Pretrained Coder Pro</text>
+ <text x="84" y="333" fill="#6f9998" font-size="14">Tokenization · Training · Generation · Evaluation</text>
+ <rect x="624" y="180" width="520" height="190" rx="16" fill="#111f29" stroke="#087e8b" stroke-width="2"/>
+ <rect x="624" y="180" width="520" height="6" rx="3" fill="#00b8a9"/>
+ <text x="652" y="222" fill="#7cffcb" font-family="monospace" font-size="14" letter-spacing="2">02 / ASSISTANT SYSTEMS</text>
+ <text x="652" y="267" fill="#f0f7f5" font-size="29" font-weight="700">JARVIS / OPENJARVIS</text>
+ <text x="652" y="300" fill="#b2c8c6" font-size="17">Modular personal assistant architecture</text>
+ <text x="652" y="333" fill="#6f9998" font-size="14">Model integration · Memory · Optional voice</text>
+ <rect x="56" y="402" width="520" height="190" rx="16" fill="#111f29" stroke="#087e8b" stroke-width="2"/>
+ <rect x="56" y="402" width="520" height="6" rx="3" fill="#00b8a9"/>
+ <text x="84" y="444" fill="#7cffcb" font-family="monospace" font-size="14" letter-spacing="2">03 / APPLIED ML RESEARCH</text>
+ <text x="84" y="489" fill="#f0f7f5" font-size="29" font-weight="700">AL–CU WELDING ML</text>
+ <text x="84" y="522" fill="#b2c8c6" font-size="17">Research data and model evaluation workflow</text>
+ <text x="84" y="555" fill="#6f9998" font-size="14">Provenance · Data quality · Validation boundaries</text>
+ <rect x="624" y="402" width="520" height="190" rx="16" fill="#111f29" stroke="#087e8b" stroke-width="2"/>
+ <rect x="624" y="402" width="520" height="6" rx="3" fill="#00b8a9"/>
+ <text x="652" y="444" fill="#7cffcb" font-family="monospace" font-size="14" letter-spacing="2">04 / SOFTWARE DEVELOPMENT</text>
+ <text x="652" y="489" fill="#f0f7f5" font-size="29" font-weight="700">APPLICATION ENGINEERING</text>
+ <text x="652" y="522" fill="#b2c8c6" font-size="17">Interfaces · Application logic · Architecture</text>
+ <text x="652" y="555" fill="#6f9998" font-size="14">Upgraded Calculator · Legioners Project</text>
+</g>
+<path d="M56 615 H1144" stroke="url(#line)" stroke-width="2"/>
+<text x="56" y="638" fill="#739395" font-family="monospace" font-size="12" letter-spacing="2">DESIGN WITH INTENT  /  BUILD IN STAGES  /  VALIDATE WITH EVIDENCE</text>
+</svg>

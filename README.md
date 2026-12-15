@@ -159,6 +159,34 @@ A modular architecture under development. Optional capabilities remain optional;
 
 </div>
 
+## 07 · ENGINEERING ACTIVITY
+
+<div align="center">
+
+<a href="https://github.com/aadhilahamath07-pixel">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aadhilahamath07-pixel&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub profile statistics"/>
+</a>
+<a href="https://github.com/aadhilahamath07-pixel">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhilahamath07-pixel&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used programming languages"/>
+</a>
+
+<a href="https://github.com/aadhilahamath07-pixel">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=aadhilahamath07-pixel&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
+</a>
+
+</div>
+
+### PUBLIC PROJECT SIGNALS
+
+<sub>Live repository metadata from GitHub. Counts can change as repositories evolve.</sub>
+
+| Repository | Stars | Open issues |
+|---|---|---|
+| [PythonMind](https://github.com/aadhilahamath07-pixel/pythonmind) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/pythonmind?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/pythonmind?style=flat-square&label=issues) |
+| [Al–Cu Welding ML](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=issues) |
+| [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=issues) |
+| [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=issues) |
+
 ## 07 · ENGINEERING PRINCIPLES
 
 | Principle | How I apply it |
@@ -169,7 +197,7 @@ A modular architecture under development. Optional capabilities remain optional;
 | Design for constraints | Consider runtime, memory, and practical deployment limits. |
 | Build incrementally | Prefer testable changes and clear project stages. |
 
-## 08 · CURRENT FOCUS
+## 09 · CURRENT FOCUS
 
 - [ ] Improve PythonMind generalisation and reproducible evaluation.
 - [ ] Expand source-aware analysis in Al–Cu welding ML.

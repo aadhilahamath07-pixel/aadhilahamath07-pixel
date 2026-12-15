@@ -168,6 +168,14 @@ A modular architecture under development. Optional capabilities remain optional;
 
 </div>
 
+### TECHNICAL SKILLS MATRIX
+
+<div align="center">
+<img src="./assets/technical-skills-matrix.svg" alt="Technical skills matrix grouped by programming languages, AI and machine learning, application engineering, and developer workflow" width="100%"/>
+</div>
+
+<sub>Technology map based on tools represented in my projects and learning workflow. Categories do not imply expert-level proficiency.</sub>
+
 ## 07 · ENGINEERING ACTIVITY
 
 <div align="center">

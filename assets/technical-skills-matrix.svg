@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">Technical skills matrix</title>
+<desc id="desc">Technologies grouped into programming languages, AI and machine learning, application engineering, and developer workflow. This is a technology map, not a proficiency ranking.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#17252d"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00b8a9"/><stop offset="1" stop-color="#7cffcb"/></linearGradient></defs>
+<rect width="1200" height="600" rx="24" fill="url(#bg)" stroke="#29434a" stroke-width="2"/>
+<text x="54" y="55" fill="#7cffcb" font-family="monospace" font-size="15" letter-spacing="4">TECHNICAL CAPABILITY MAP</text>
+<text x="54" y="100" fill="#f0f7f5" font-family="Arial,sans-serif" font-size="32" font-weight="700">TOOLS & TECHNOLOGIES</text>
+<text x="54" y="130" fill="#9bb5b5" font-family="Arial,sans-serif" font-size="15">Grouped by engineering domain · No inflated proficiency ratings</text>
+<g font-family="Arial,sans-serif">
+<g transform="translate(54 170)"><rect width="530" height="160" rx="15" fill="#111f29" stroke="#087e8b"/><rect width="530" height="5" rx="2" fill="url(#a)"/><text x="25" y="42" fill="#7cffcb" font-family="monospace" font-size="14">01 / PROGRAMMING LANGUAGES</text><text x="25" y="88" fill="#f0f7f5" font-size="25" font-weight="700">Python · C · Java</text><text x="25" y="124" fill="#f0f7f5" font-size="20">JavaScript</text></g>
+<g transform="translate(616 170)"><rect width="530" height="160" rx="15" fill="#111f29" stroke="#087e8b"/><rect width="530" height="5" rx="2" fill="url(#a)"/><text x="25" y="42" fill="#7cffcb" font-family="monospace" font-size="14">02 / AI & MACHINE LEARNING</text><text x="25" y="88" fill="#f0f7f5" font-size="23" font-weight="700">PyTorch · scikit-learn</text><text x="25" y="124" fill="#f0f7f5" font-size="20">Hugging Face · MediaPipe</text></g>
+<g transform="translate(54 360)"><rect width="530" height="160" rx="15" fill="#111f29" stroke="#087e8b"/><rect width="530" height="5" rx="2" fill="url(#a)"/><text x="25" y="42" fill="#7cffcb" font-family="monospace" font-size="14">03 / APPLICATION ENGINEERING</text><text x="25" y="88" fill="#f0f7f5" font-size="24" font-weight="700">React · FastAPI</text><text x="25" y="124" fill="#f0f7f5" font-size="20">Node.js · Express · MongoDB</text></g>
+<g transform="translate(616 360)"><rect width="530" height="160" rx="15" fill="#111f29" stroke="#087e8b"/><rect width="530" height="5" rx="2" fill="url(#a)"/><text x="25" y="42" fill="#7cffcb" font-family="monospace" font-size="14">04 / DEVELOPER WORKFLOW</text><text x="25" y="88" fill="#f0f7f5" font-size="25" font-weight="700">Git · GitHub</text><text x="25" y="124" fill="#f0f7f5" font-size="20">Visual Studio Code</text></g>
+</g>
+<path d="M54 550 H1146" stroke="url(#a)" stroke-width="2"/>
+<text x="54" y="578" fill="#739395" font-family="monospace" font-size="12" letter-spacing="2">TECHNOLOGIES USED ACROSS PROJECTS & LEARNING WORKFLOWS</text>
+</svg>

@@ -81,83 +81,21 @@ Building practical applications and strengthening software design fundamentals.
 
 ## 03 / PYTHONMIND — MODEL ARCHITECTURE
 
-The Core and Pro tracks are intentionally kept separate: one is a from-scratch educational Transformer; the other integrates a pretrained coding model.
+<img src="./assets/pythonmind-architecture.svg" alt="PythonMind model architecture diagram" width="100%"/>
 
-```mermaid
-flowchart TB
-    U["User prompt"] --> F["Prompt formatting"]
-    F --> T["Tokenizer"]
-    T --> I["Token IDs"]
-    I --> E["Token + positional embeddings"]
-    E --> A["Causal multi-head self-attention"]
-    A --> X["Feed-forward blocks"]
-    X --> R["Residual connections + LayerNorm"]
-    R --> O["Output projection / logits"]
-    O --> D["Autoregressive decoding"]
-    D --> V["Generated response"]
-    style U fill:#102B4A,stroke:#58A6FF,color:#fff
-    style A fill:#123B63,stroke:#00C9A7,color:#fff
-    style D fill:#123B63,stroke:#00C9A7,color:#fff
-    style V fill:#063B36,stroke:#00C9A7,color:#fff
-```
-
-**Application path**
-
-```mermaid
-flowchart LR
-    UI["Streamlit UI / CLI"] --> API["FastAPI inference API"]
-    API --> SEL{"Model selection"}
-    SEL --> CORE["PythonMind Core"]
-    SEL --> PRO["PythonMind Pro"]
-    CORE --> OUT["Generated output"]
-    PRO --> OUT
-    OUT --> CHECK["Evaluation / review"]
-    style SEL fill:#102B4A,stroke:#58A6FF,color:#fff
-    style CORE fill:#123B63,stroke:#00C9A7,color:#fff
-    style PRO fill:#123B63,stroke:#00C9A7,color:#fff
-```
-
-**Engineering distinction:** Core is trained from scratch as an experiment. Pro uses a third-party pretrained model. Their results should not be combined as if they were the same training track.
+The Core and Pro tracks are intentionally kept separate: Core is an educational Transformer implemented from scratch; Pro integrates a pretrained coding model. They are evaluated as distinct tracks.
 
 ## 04 / AL–CU WELDING ML — RESEARCH PIPELINE
 
-```mermaid
-flowchart TD
-    S["Published experimental studies"] --> X["Source inspection & extraction"]
-    X --> C["Cleaning + standardisation"]
-    C --> M["Source-traceable master dataset"]
-    M --> Q["Quality-control audit"]
-    Q --> E["Source-aware exploratory analysis"]
-    E --> G["Target eligibility & comparability"]
-    G --> B["Baseline / candidate ML models"]
-    B --> V["Grouped validation + error analysis"]
-    V --> R["Interpretation, uncertainty & reporting"]
-    style M fill:#123B63,stroke:#00C9A7,color:#fff
-    style Q fill:#102B4A,stroke:#58A6FF,color:#fff
-    style V fill:#123B63,stroke:#00C9A7,color:#fff
-```
+<img src="./assets/alcu-ml-pipeline.svg" alt="Aluminium copper welding machine learning research pipeline" width="100%"/>
 
-The project prioritises data provenance, target suitability and validation boundaries. Early model results are preliminary and are not treated as external validation or proof of physical causation.
+The workflow prioritises data provenance, target suitability and validation boundaries. Early model results are preliminary, not external validation or proof of physical causation.
 
-## 05 / JARVIS — MODULAR ASSISTANT CONCEPT
+## 05 / JARVIS — MODULAR ASSISTANT ARCHITECTURE
 
-A high-level view of the components being developed. Optional capabilities remain optional; voice is not assumed to be always listening.
+<img src="./assets/jarvis-architecture.svg" alt="JARVIS modular assistant architecture diagram" width="100%"/>
 
-```mermaid
-flowchart TB
-    USER["User"] --> UI["Interface / command input"]
-    UI --> ORCH["Assistant orchestration"]
-    ORCH --> MODEL["Model provider"]
-    ORCH <--> MEM["Memory service"]
-    ORCH --> TOOLS["Approved tools / actions"]
-    ORCH --> RESP["Response handling"]
-    VOICE["Optional voice input / output"] -.-> UI
-    RESP -.-> VOICE
-    style ORCH fill:#123B63,stroke:#00C9A7,color:#fff
-    style MODEL fill:#102B4A,stroke:#58A6FF,color:#fff
-    style MEM fill:#102B4A,stroke:#58A6FF,color:#fff
-    style TOOLS fill:#102B4A,stroke:#58A6FF,color:#fff
-```
+A high-level view of components under development. Optional capabilities remain optional; voice is not assumed to be always listening.
 
 ## 06 / TECHNOLOGY MAP
 

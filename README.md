@@ -13,9 +13,9 @@ B.E. Computer Science & Engineering — Artificial Intelligence & Machine Learni
 
 <br/>
 
-<a href="https://github.com/aadhilahamath07-pixel"><img src="https://img.shields.io/badge/GitHub-Explore%20repositories-161B22?style=flat-square&logo=github" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-<a href="mailto:aadhilahamath07@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-BB4430?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/aadhilahamath07-pixel"><img src="https://img.shields.io/badge/GitHub-Explore%20repositories-161B22?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="mailto:aadhilahamath07@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4430?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -27,17 +27,24 @@ I explore how intelligent software is designed, trained, evaluated, and delivere
 
 I care about more than a successful demo: I want to understand the system beneath it — its data, architecture, trade-offs, failure modes, and evaluation.
 
-- **MODEL BUILDING** — Transformers · PyTorch
-- **APPLIED ML** — Data · Experiments
-- **AI SYSTEMS** — APIs · Orchestration
-- **SOFTWARE** — Applications · Design
+<table>
+<tr>
+<td width="25%" align="center"><strong>01</strong><br/>MODEL BUILDING<br/><sub>Transformers · PyTorch</sub></td>
+<td width="25%" align="center"><strong>02</strong><br/>APPLIED ML<br/><sub>Data · Experiments</sub></td>
+<td width="25%" align="center"><strong>03</strong><br/>AI SYSTEMS<br/><sub>APIs · Orchestration</sub></td>
+<td width="25%" align="center"><strong>04</strong><br/>SOFTWARE<br/><sub>Applications · Design</sub></td>
+</tr>
+</table>
 
 ## 02 · FEATURED SYSTEMS
 
-### 🧠 PythonMind
+<table>
+<tr>
+<td width="50%" valign="top">
 
 <img src="./assets/pythonmind-card.svg" alt="PythonMind Transformer project visual" width="100%"/>
 
+### 🧠 PythonMind
 **A small language-model and coding-assistant project**
 
 - **Core:** decoder-only Transformer implemented in PyTorch.
@@ -46,12 +53,12 @@ I care about more than a successful demo: I want to understand the system beneat
 
 [↗ Source code](https://github.com/aadhilahamath07-pixel/pythonmind) · [↗ Open app](https://python34aadhil.streamlit.app/)
 
----
-
-### 🔬 Al–Cu Welding ML
+</td>
+<td width="50%" valign="top">
 
 <img src="./assets/alcu-card.svg" alt="Al-Cu welding research workflow visual" width="100%"/>
 
+### 🔬 Al–Cu Welding ML
 **Research data → analysis → model evaluation**
 
 - Literature-informed experimental dataset workflow.
@@ -60,30 +67,36 @@ I care about more than a successful demo: I want to understand the system beneat
 
 [↗ Source code](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML)
 
----
-
-### 🤖 JARVIS / OpenJarvis
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 <img src="./assets/jarvis-card.svg" alt="JARVIS modular assistant system visual" width="100%"/>
 
+### 🤖 JARVIS / OpenJarvis
 **A modular personal AI assistant**
 
 Currently exploring model integration, memory services, optional voice infrastructure, and CPU-conscious system design.
 
 <sub>Private project · Active development · Not presented as production-ready</sub>
 
----
-
-### ⚙️ Application Engineering
+</td>
+<td width="50%" valign="top">
 
 <img src="./assets/software-card.svg" alt="Application engineering layered architecture visual" width="100%"/>
 
+### ⚙️ Application Engineering
 **Building practical software**
 
 - [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator)
 - [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project)
 
 Developing application logic, interfaces, and software design fundamentals.
+
+</td>
+</tr>
+</table>
 
 ### PROJECT COMMAND CENTRE
 
@@ -181,18 +194,22 @@ A modular architecture under development. Optional capabilities remain optional;
 
 <sub>Live repository metadata from GitHub. Counts can change as repositories evolve.</sub>
 
-- [PythonMind](https://github.com/aadhilahamath07-pixel/pythonmind) — Stars: ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/pythonmind?style=flat-square&label=%E2%98%85) · Issues: ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/pythonmind?style=flat-square&label=issues)
-- [Al–Cu Welding ML](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML) — Stars: ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=%E2%98%85) · Issues: ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=issues)
-- [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator) — Stars: ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=%E2%98%85) · Issues: ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=issues)
-- [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project) — Stars: ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=%E2%98%85) · Issues: ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=issues)
+| Repository | Stars | Open issues |
+|---|---|---|
+| [PythonMind](https://github.com/aadhilahamath07-pixel/pythonmind) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/pythonmind?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/pythonmind?style=flat-square&label=issues) |
+| [Al–Cu Welding ML](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=issues) |
+| [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=issues) |
+| [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=issues) |
 
 ## 08 · ENGINEERING PRINCIPLES
 
-- **Understand the architecture:** Learn the components and data flow before adding features.
-- **Measure, don't assume:** Use experiments and evaluation to inspect model behaviour.
-- **Preserve provenance:** Keep track of where research data and claims originate.
-- **Design for constraints:** Consider runtime, memory, and practical deployment limits.
-- **Build incrementally:** Prefer testable changes and clear project stages.
+| Principle | How I apply it |
+|---|---|
+| Understand the architecture | Learn the components and data flow before adding features. |
+| Measure, don't assume | Use experiments and evaluation to inspect model behaviour. |
+| Preserve provenance | Keep track of where research data and claims originate. |
+| Design for constraints | Consider runtime, memory, and practical deployment limits. |
+| Build incrementally | Prefer testable changes and clear project stages. |
 
 ## 09 · ENGINEERING WORKFLOW
 

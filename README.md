@@ -42,18 +42,21 @@ I care about more than a successful demo: I want to understand the system beneat
 <tr>
 <td width="50%" valign="top">
 
+<img src="./assets/pythonmind-card.svg" alt="PythonMind Transformer project visual" width="100%"/>
+
 ### 🧠 PythonMind
 **A small language-model and coding-assistant project**
 
 - **Core:** decoder-only Transformer implemented in PyTorch.
-- **Pro:** application track integrating the pretrained Qwen2.5-Coder-0.5B-Instruct model.
+- **Pro:** integrates the pretrained Qwen2.5-Coder-0.5B-Instruct model.
 - Experiments in tokenization, training, generation, and evaluation.
 
-[↗ Source code](https://github.com/aadhilahamath07-pixel/pythonmind)  
-[↗ Open app](https://python34aadhil.streamlit.app/)
+[↗ Source code](https://github.com/aadhilahamath07-pixel/pythonmind) · [↗ Open app](https://python34aadhil.streamlit.app/)
 
 </td>
 <td width="50%" valign="top">
+
+<img src="./assets/alcu-card.svg" alt="Al-Cu welding research workflow visual" width="100%"/>
 
 ### 🔬 Al–Cu Welding ML
 **Research data → analysis → model evaluation**
@@ -69,6 +72,8 @@ I care about more than a successful demo: I want to understand the system beneat
 <tr>
 <td width="50%" valign="top">
 
+<img src="./assets/jarvis-card.svg" alt="JARVIS modular assistant system visual" width="100%"/>
+
 ### 🤖 JARVIS / OpenJarvis
 **A modular personal AI assistant**
 
@@ -78,6 +83,8 @@ Currently exploring model integration, memory services, optional voice infrastru
 
 </td>
 <td width="50%" valign="top">
+
+<img src="./assets/software-card.svg" alt="Application engineering layered architecture visual" width="100%"/>
 
 ### ⚙️ Application Engineering
 **Building practical software**
@@ -90,7 +97,6 @@ Developing application logic, interfaces, and software design fundamentals.
 </td>
 </tr>
 </table>
-
 ---
 
 ## 03 · PYTHONMIND / MODEL SYSTEM

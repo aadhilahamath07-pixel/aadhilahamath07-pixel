@@ -97,6 +97,15 @@ Developing application logic, interfaces, and software design fundamentals.
 </td>
 </tr>
 </table>
+
+### PROJECT COMMAND CENTRE
+
+<div align="center">
+<img src="./assets/project-command-centre.svg" alt="Project command centre showing PythonMind, JARVIS, Al-Cu Welding ML, and Application Engineering" width="100%"/>
+</div>
+
+Explore each engineering domain through its project overview and source repository above.
+
 ---
 
 ## 03 · PYTHONMIND / MODEL SYSTEM

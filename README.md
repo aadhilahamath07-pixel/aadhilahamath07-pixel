@@ -212,7 +212,15 @@ A modular architecture under development. Optional capabilities remain optional;
 | Design for constraints | Consider runtime, memory, and practical deployment limits. |
 | Build incrementally | Prefer testable changes and clear project stages. |
 
-## 09 · CURRENT FOCUS
+## 09 · ENGINEERING WORKFLOW
+
+<div align="center">
+<img src="./assets/engineering-workflow.svg" alt="Five-stage engineering workflow: define, architect, implement, evaluate, iterate" width="100%"/>
+</div>
+
+I approach projects as iterative engineering work: clarify the problem, design the system, implement in small steps, evaluate behaviour, and refine based on evidence.
+
+## 10 · CURRENT FOCUS
 
 - [ ] Improve PythonMind generalisation and reproducible evaluation.
 - [ ] Expand source-aware analysis in Al–Cu welding ML.

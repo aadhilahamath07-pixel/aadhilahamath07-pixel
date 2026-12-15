@@ -188,16 +188,6 @@ A modular architecture under development. Optional capabilities remain optional;
 
 <sub>Live contribution calendar · Custom five-level palette · Dark presentation</sub>
 
-### CONTRIBUTION ACTIVITY
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aadhilahamath07-pixel/aadhilahamath07-pixel/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aadhilahamath07-pixel/aadhilahamath07-pixel/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution history" src="https://raw.githubusercontent.com/aadhilahamath07-pixel/aadhilahamath07-pixel/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
-
-<sub>Contribution animation is generated automatically by GitHub Actions and refreshes daily.</sub>
-
 </div>
 
 ### PUBLIC PROJECT SIGNALS

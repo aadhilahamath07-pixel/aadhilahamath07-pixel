@@ -170,9 +170,12 @@ A modular architecture under development. Optional capabilities remain optional;
 
 ### TECHNICAL SKILLS MATRIX
 
-<div align="center">
-<img src="./assets/technical-skills-matrix.svg" alt="Technical skills matrix grouped by programming languages, AI and machine learning, application engineering, and developer workflow" width="100%"/>
-</div>
+| ENGINEERING DOMAIN | TECHNOLOGIES |
+|---|---|
+| **01 · Programming languages** | Python · C · Java · JavaScript |
+| **02 · AI & machine learning** | PyTorch · scikit-learn · Hugging Face · MediaPipe |
+| **03 · Application engineering** | React · FastAPI · Node.js · Express · MongoDB |
+| **04 · Developer workflow** | Git · GitHub · Visual Studio Code |
 
 <sub>Technology map based on tools represented in my projects and learning workflow. Categories do not imply expert-level proficiency.</sub>
 

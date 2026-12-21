@@ -1,23 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="270" viewBox="0 0 1280 270" role="img" aria-label="Technology Toolkit">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="282" viewBox="0 0 1280 282" role="img" aria-label="Technology Toolkit">
 
 <defs>
   <linearGradient id="stk_light_bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#FFFFFF"/>
-    <stop offset="100%" stop-color="#F2F7FB"/>
+    <stop offset="100%" stop-color="#F0F6FB"/>
   </linearGradient>
   <linearGradient id="stk_light_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#059669" stop-opacity="0.48"/>
-    <stop offset="45%" stop-color="#CBD9E6"/>
-    <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#059669" stop-opacity="0.52"/>
+    <stop offset="50%" stop-color="#C9D8E6"/>
+    <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.46"/>
   </linearGradient>
   <linearGradient id="stk_light_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#059669"/>
-    <stop offset="55%" stop-color="#0284C7"/>
+    <stop offset="50%" stop-color="#0284C7"/>
     <stop offset="100%" stop-color="#6D28D9"/>
+  </linearGradient>
+  <linearGradient id="stk_light_sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="stk_light_grid" width="32" height="32" patternUnits="userSpaceOnUse">
     <path d="M32 0H0V32" fill="none" stroke="#0284C7" stroke-opacity="0.05" stroke-width="1"/>
   </pattern>
+  <clipPath id="stk_light_cardclip">
+    <rect x="1" y="1" width="1278" height="280" rx="17"/>
+  </clipPath>
   <filter id="stk_light_glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3.5" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -29,14 +37,62 @@
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  .fb { transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  @keyframes riseUp {
+    0% { opacity: 0; transform: translateY(24px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes floatSoft {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-3.2px); }
+  }
+  @keyframes floatDeep {
+    0%, 100% { transform: translateY(2px); }
+    50% { transform: translateY(-6.5px); }
+  }
+  @keyframes driftUp {
+    0% { transform: translateY(18px); opacity: 0; }
+    20% { opacity: .75; }
+    80% { opacity: .55; }
+    100% { transform: translateY(-48px); opacity: 0; }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: -160; }
+  }
+  @keyframes growX {
+    0% { transform: scaleX(0); opacity: .2; }
+    100% { transform: scaleX(1); opacity: 1; }
+  }
+  @keyframes shimmerBorder {
+    0%, 100% { opacity: .45; }
+    50% { opacity: .95; }
+  }
+  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
+  .flt { animation: floatY 5.8s ease-in-out infinite; }
+  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
+  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
+  .flow { animation: flowDash 7s linear infinite; }
+  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; }
+  }
 </style>
-<rect x="0.75" y="0.75" width="1278.5" height="268.5" rx="18" fill="url(#stk_light_bg)" stroke="url(#stk_light_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="1278" height="268" rx="18" fill="url(#stk_light_grid)"/>
+<rect x="0.75" y="0.75" width="1278.5" height="280.5" rx="18" fill="url(#stk_light_bg)" stroke="url(#stk_light_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="1278" height="280" rx="18" fill="url(#stk_light_grid)"/>
 
+<g clip-path="url(#stk_light_cardclip)">
+  <rect x="-260" y="0" width="260" height="3" fill="url(#stk_light_sheen)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="1600 0" dur="8.2s" repeatCount="indefinite"/>
+  </rect>
+</g>
 <text x="44" y="48" class="m" fill="#0284C7" font-size="12.5" font-weight="700" letter-spacing="2">◈ TECHNOLOGY TOOLKIT</text>
-<text x="1236" y="48" text-anchor="end" class="m" fill="#6E8397" font-size="11.5">no inflated proficiency bars</text>
-<g transform="translate(44 84)"><rect x="0" y="4" width="282" height="154" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="154" rx="14" fill="#EBF2F8" stroke="#CBD9E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#059669"/><text x="18" y="34" class="m" fill="#059669" font-size="11.5" font-weight="700" letter-spacing="1.2">01 / LANGUAGES</text><rect x="18" y="58" width="75" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="56" width="75" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.45"/><text x="55.6" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Python</text><rect x="103.19999999999999" y="58" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="103.19999999999999" y="56" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.45"/><text x="139.2" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">C</text><rect x="185.2" y="58" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="185.2" y="56" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.45"/><text x="221.2" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Java</text><rect x="18" y="98" width="108" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="96" width="108" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.45"/><text x="72.0" y="115.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">JavaScript</text></g><g transform="translate(346 84)"><rect x="0" y="4" width="282" height="154" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="154" rx="14" fill="#EBF2F8" stroke="#CBD9E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#0284C7"/><text x="18" y="34" class="m" fill="#0284C7" font-size="11.5" font-weight="700" letter-spacing="1.2">02 / AI &amp; ML</text><rect x="18" y="58" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="56" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.45"/><text x="59.7" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">PyTorch</text><rect x="111.39999999999999" y="58" width="124" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="111.39999999999999" y="56" width="124" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.45"/><text x="173.6" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">scikit-learn</text><rect x="18" y="98" width="124" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="96" width="124" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.45"/><text x="80.2" y="115.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Hugging Face</text><rect x="152.39999999999998" y="98" width="75" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="152.39999999999998" y="96" width="75" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.45"/><text x="190.0" y="115.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Ollama</text></g><g transform="translate(648 84)"><rect x="0" y="4" width="282" height="154" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="154" rx="14" fill="#EBF2F8" stroke="#CBD9E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#6D28D9"/><text x="18" y="34" class="m" fill="#6D28D9" font-size="11.5" font-weight="700" letter-spacing="1.2">03 / APPLICATION</text><rect x="18" y="58" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="56" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.45"/><text x="59.7" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">FastAPI</text><rect x="111.39999999999999" y="58" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="111.39999999999999" y="56" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.45"/><text x="147.4" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">React</text><rect x="193.39999999999998" y="58" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="193.39999999999998" y="56" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.45"/><text x="229.4" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">HTML5</text><rect x="18" y="98" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="96" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.45"/><text x="54.0" y="115.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">CSS3</text></g><g transform="translate(950 84)"><rect x="0" y="4" width="282" height="154" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="154" rx="14" fill="#EBF2F8" stroke="#CBD9E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#D97706"/><text x="18" y="34" class="m" fill="#D97706" font-size="11.5" font-weight="700" letter-spacing="1.2">04 / TOOLS</text><rect x="18" y="58" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="56" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.45"/><text x="54.0" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Git</text><rect x="100" y="58" width="75" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="100" y="56" width="75" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.45"/><text x="137.6" y="75.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">GitHub</text><rect x="18" y="98" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="18" y="96" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.45"/><text x="59.7" y="115.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">VS Code</text><rect x="111.39999999999999" y="98" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="111.39999999999999" y="96" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.45"/><text x="153.1" y="115.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Actions</text></g>
+<text x="1236" y="48" text-anchor="end" class="m" fill="#6E8397" font-size="11.5">floating modular domains · no inflated %</text>
+<g transform="translate(44 88)"><g class="rise" style="animation-delay:0.00s"><g class="flts" style="animation-delay:0.0s"><rect x="0" y="5" width="282" height="156" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="156" rx="14" fill="#EAF2F8" stroke="#C9D8E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#059669" class="shb"/><text x="18" y="34" class="m" fill="#059669" font-size="11.5" font-weight="700" letter-spacing="1.2">01 / LANGUAGES</text><g transform="translate(18 56)"><g class="flts" style="animation-delay:0.00s"><rect x="0" y="2" width="75" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="75" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.48"/><text x="37.6" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Python</text></g></g><g transform="translate(103.19999999999999 56)"><g class="flts" style="animation-delay:0.25s"><rect x="0" y="2" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.48"/><text x="36.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">C</text></g></g><g transform="translate(185.2 56)"><g class="flts" style="animation-delay:0.50s"><rect x="0" y="2" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.48"/><text x="36.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Java</text></g></g><g transform="translate(18 96)"><g class="flts" style="animation-delay:0.75s"><rect x="0" y="2" width="108" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="108" height="30" rx="8" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.48"/><text x="54.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">JavaScript</text></g></g></g></g></g><g transform="translate(346 88)"><g class="rise" style="animation-delay:0.14s"><g class="flts" style="animation-delay:0.8s"><rect x="0" y="5" width="282" height="156" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="156" rx="14" fill="#EAF2F8" stroke="#C9D8E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#0284C7" class="shb"/><text x="18" y="34" class="m" fill="#0284C7" font-size="11.5" font-weight="700" letter-spacing="1.2">02 / AI &amp; ML</text><g transform="translate(18 56)"><g class="flts" style="animation-delay:0.40s"><rect x="0" y="2" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.48"/><text x="41.7" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">PyTorch</text></g></g><g transform="translate(111.39999999999999 56)"><g class="flts" style="animation-delay:0.65s"><rect x="0" y="2" width="124" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="124" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.48"/><text x="62.2" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">scikit-learn</text></g></g><g transform="translate(18 96)"><g class="flts" style="animation-delay:0.90s"><rect x="0" y="2" width="124" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="124" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.48"/><text x="62.2" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Hugging Face</text></g></g><g transform="translate(152.39999999999998 96)"><g class="flts" style="animation-delay:1.15s"><rect x="0" y="2" width="75" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="75" height="30" rx="8" fill="#F8FBFE" stroke="#0284C7" stroke-opacity="0.48"/><text x="37.6" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Ollama</text></g></g></g></g></g><g transform="translate(648 88)"><g class="rise" style="animation-delay:0.28s"><g class="flts" style="animation-delay:1.6s"><rect x="0" y="5" width="282" height="156" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="156" rx="14" fill="#EAF2F8" stroke="#C9D8E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#6D28D9" class="shb"/><text x="18" y="34" class="m" fill="#6D28D9" font-size="11.5" font-weight="700" letter-spacing="1.2">03 / APPLICATION</text><g transform="translate(18 56)"><g class="flts" style="animation-delay:0.80s"><rect x="0" y="2" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.48"/><text x="41.7" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">FastAPI</text></g></g><g transform="translate(111.39999999999999 56)"><g class="flts" style="animation-delay:1.05s"><rect x="0" y="2" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.48"/><text x="36.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">React</text></g></g><g transform="translate(193.39999999999998 56)"><g class="flts" style="animation-delay:1.30s"><rect x="0" y="2" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.48"/><text x="36.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">HTML5</text></g></g><g transform="translate(18 96)"><g class="flts" style="animation-delay:1.55s"><rect x="0" y="2" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#6D28D9" stroke-opacity="0.48"/><text x="36.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">CSS3</text></g></g></g></g></g><g transform="translate(950 88)"><g class="rise" style="animation-delay:0.42s"><g class="flts" style="animation-delay:2.4s"><rect x="0" y="5" width="282" height="156" rx="14" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="282" height="156" rx="14" fill="#EAF2F8" stroke="#C9D8E6" stroke-width="1.2"/><rect x="0" y="0" width="282" height="4" rx="2" fill="#D97706" class="shb"/><text x="18" y="34" class="m" fill="#D97706" font-size="11.5" font-weight="700" letter-spacing="1.2">04 / TOOLS</text><g transform="translate(18 56)"><g class="flts" style="animation-delay:1.20s"><rect x="0" y="2" width="72" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="72" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.48"/><text x="36.0" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Git</text></g></g><g transform="translate(100 56)"><g class="flts" style="animation-delay:1.45s"><rect x="0" y="2" width="75" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="75" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.48"/><text x="37.6" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">GitHub</text></g></g><g transform="translate(18 96)"><g class="flts" style="animation-delay:1.70s"><rect x="0" y="2" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.48"/><text x="41.7" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">VS Code</text></g></g><g transform="translate(111.39999999999999 96)"><g class="flts" style="animation-delay:1.95s"><rect x="0" y="2" width="83" height="30" rx="8" fill="#0F172A" opacity="0.08"/><rect x="0" y="0" width="83" height="30" rx="8" fill="#F8FBFE" stroke="#D97706" stroke-opacity="0.48"/><text x="41.7" y="19.5" text-anchor="middle" class="m" fill="#0C1B2A" font-size="12" font-weight="600">Actions</text></g></g></g></g></g>
 </svg>

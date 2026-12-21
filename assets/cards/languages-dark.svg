@@ -1,23 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="628" height="286" viewBox="0 0 628 286" role="img" aria-label="Language Breakdown">
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="294" viewBox="0 0 628 294" role="img" aria-label="Language Breakdown">
 
 <defs>
   <linearGradient id="lng_dark_bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#070E1C"/>
-    <stop offset="100%" stop-color="#0C182D"/>
+    <stop offset="0%" stop-color="#060D1A"/>
+    <stop offset="100%" stop-color="#0C182E"/>
   </linearGradient>
   <linearGradient id="lng_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
-    <stop offset="45%" stop-color="#1F3B5C"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.52"/>
+    <stop offset="50%" stop-color="#1E3B5C"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.46"/>
   </linearGradient>
   <linearGradient id="lng_dark_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#7CFFCB"/>
-    <stop offset="55%" stop-color="#23C8F5"/>
+    <stop offset="50%" stop-color="#23C8F5"/>
     <stop offset="100%" stop-color="#A78BFA"/>
   </linearGradient>
+  <linearGradient id="lng_dark_sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
   <pattern id="lng_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.07" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.075" stroke-width="1"/>
   </pattern>
+  <clipPath id="lng_dark_cardclip">
+    <rect x="1" y="1" width="626" height="292" rx="17"/>
+  </clipPath>
   <filter id="lng_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3.5" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -29,17 +37,69 @@
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  .fb { transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  @keyframes riseUp {
+    0% { opacity: 0; transform: translateY(24px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes floatSoft {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-3.2px); }
+  }
+  @keyframes floatDeep {
+    0%, 100% { transform: translateY(2px); }
+    50% { transform: translateY(-6.5px); }
+  }
+  @keyframes driftUp {
+    0% { transform: translateY(18px); opacity: 0; }
+    20% { opacity: .75; }
+    80% { opacity: .55; }
+    100% { transform: translateY(-48px); opacity: 0; }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: -160; }
+  }
+  @keyframes growX {
+    0% { transform: scaleX(0); opacity: .2; }
+    100% { transform: scaleX(1); opacity: 1; }
+  }
+  @keyframes shimmerBorder {
+    0%, 100% { opacity: .45; }
+    50% { opacity: .95; }
+  }
+  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
+  .flt { animation: floatY 5.8s ease-in-out infinite; }
+  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
+  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
+  .flow { animation: flowDash 7s linear infinite; }
+  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; }
+  }
 </style>
-<rect x="0.75" y="0.75" width="626.5" height="284.5" rx="18" fill="url(#lng_dark_bg)" stroke="url(#lng_dark_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="626" height="284" rx="18" fill="url(#lng_dark_grid)"/>
+<rect x="0.75" y="0.75" width="626.5" height="292.5" rx="18" fill="url(#lng_dark_bg)" stroke="url(#lng_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="626" height="292" rx="18" fill="url(#lng_dark_grid)"/>
 
-<text x="30" y="44" class="m" fill="#23C8F5" font-size="12" font-weight="700" letter-spacing="1.8">◈ LANGUAGES</text>
-<text x="598" y="44" text-anchor="end" class="m" fill="#64829E" font-size="10.8">owned repos · byte %</text>
-<g transform="translate(148 164)">
-  <circle r="78" fill="none" stroke="#162C46" stroke-width="8"/><circle r="78" fill="none" stroke="#7CFFCB" stroke-width="8" stroke-linecap="round" stroke-dasharray="259.3 230.8" transform="rotate(-90)"/><circle r="63" fill="none" stroke="#162C46" stroke-width="8"/><circle r="63" fill="none" stroke="#FBBF24" stroke-width="8" stroke-linecap="round" stroke-dasharray="94.6 301.2" transform="rotate(-90)"/><circle r="48" fill="none" stroke="#162C46" stroke-width="8"/><circle r="48" fill="none" stroke="#FB923C" stroke-width="8" stroke-linecap="round" stroke-dasharray="45.5 256.1" transform="rotate(-90)"/><circle r="33" fill="none" stroke="#162C46" stroke-width="8"/><circle r="33" fill="none" stroke="#FDE047" stroke-width="8" stroke-linecap="round" stroke-dasharray="10.8 196.6" transform="rotate(-90)"/><circle r="20" fill="none" stroke="#162C46" stroke-width="8"/><circle r="20" fill="none" stroke="#64748B" stroke-width="8" stroke-linecap="round" stroke-dasharray="6.3 119.4" transform="rotate(-90)"/>
+<g clip-path="url(#lng_dark_cardclip)">
+  <rect x="-180" y="0" width="180" height="3" fill="url(#lng_dark_sheen)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="900 0" dur="6.8s" repeatCount="indefinite"/>
+  </rect>
 </g>
-<circle cx="294" cy="92" r="4.5" fill="#7CFFCB"/><text x="308" y="96" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">Python</text><text x="594" y="96" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">52.9%</text><rect x="294" y="104" width="300" height="6" rx="3" fill="#162C46"/><rect x="294" y="104" width="147.1" height="6" rx="3" fill="#7CFFCB"/><circle cx="294" cy="128" r="4.5" fill="#FBBF24"/><text x="308" y="132" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">Jupyter</text><text x="594" y="132" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">23.9%</text><rect x="294" y="140" width="300" height="6" rx="3" fill="#162C46"/><rect x="294" y="140" width="66.4" height="6" rx="3" fill="#FBBF24"/><circle cx="294" cy="164" r="4.5" fill="#FB923C"/><text x="308" y="168" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">HTML</text><text x="594" y="168" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">15.1%</text><rect x="294" y="176" width="300" height="6" rx="3" fill="#162C46"/><rect x="294" y="176" width="42.0" height="6" rx="3" fill="#FB923C"/><circle cx="294" cy="200" r="4.5" fill="#FDE047"/><text x="308" y="204" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">JavaScript</text><text x="594" y="204" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">5.2%</text><rect x="294" y="212" width="300" height="6" rx="3" fill="#162C46"/><rect x="294" y="212" width="14.5" height="6" rx="3" fill="#FDE047"/><circle cx="294" cy="236" r="4.5" fill="#64748B"/><text x="308" y="240" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">Other</text><text x="594" y="240" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">2.9%</text><rect x="294" y="248" width="300" height="6" rx="3" fill="#162C46"/><rect x="294" y="248" width="13.9" height="6" rx="3" fill="#64748B"/>
+<text x="30" y="44" class="m" fill="#23C8F5" font-size="12" font-weight="700" letter-spacing="1.8">◈ LANGUAGES</text>
+<text x="598" y="44" text-anchor="end" class="m" fill="#64829E" font-size="10.8">dynamic rings · no invented %</text>
+<g transform="translate(148 168)">
+  <circle r="92" fill="none" stroke="#7CFFCB" stroke-opacity="0.18" stroke-dasharray="4 10">
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="80" fill="none" stroke="#152B44" stroke-width="7.5"/><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/><circle r="80" fill="none" stroke="#7CFFCB" stroke-width="8" stroke-linecap="round" stroke-dasharray="341.8 160.8"><animate attributeName="stroke-dashoffset" values="502.7;0" dur="1.8s" begin="0.00s" fill="freeze"/><animate attributeName="opacity" values="0.78;1;0.78" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="80" cy="0" r="3.6" fill="#7CFFCB" filter="url(#lng_dark_glow)"/></g><circle r="64" fill="none" stroke="#152B44" stroke-width="7.5"/><g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/><circle r="64" fill="none" stroke="#FBBF24" stroke-width="8" stroke-linecap="round" stroke-dasharray="193.0 209.1"><animate attributeName="stroke-dashoffset" values="402.1;0" dur="1.8s" begin="0.18s" fill="freeze"/><animate attributeName="opacity" values="0.78;1;0.78" dur="3.9s" repeatCount="indefinite"/></circle><circle cx="64" cy="0" r="3.6" fill="#FBBF24" filter="url(#lng_dark_glow)"/></g><circle r="49" fill="none" stroke="#152B44" stroke-width="7.5"/><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/><circle r="49" fill="none" stroke="#FB923C" stroke-width="8" stroke-linecap="round" stroke-dasharray="110.8 197.0"><animate attributeName="stroke-dashoffset" values="307.9;0" dur="1.8s" begin="0.36s" fill="freeze"/><animate attributeName="opacity" values="0.78;1;0.78" dur="4.4s" repeatCount="indefinite"/></circle><circle cx="49" cy="0" r="3.6" fill="#FB923C" filter="url(#lng_dark_glow)"/></g><circle r="34" fill="none" stroke="#152B44" stroke-width="7.5"/><g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/><circle r="34" fill="none" stroke="#FDE047" stroke-width="8" stroke-linecap="round" stroke-dasharray="53.4 160.2"><animate attributeName="stroke-dashoffset" values="213.6;0" dur="1.8s" begin="0.54s" fill="freeze"/><animate attributeName="opacity" values="0.78;1;0.78" dur="4.9s" repeatCount="indefinite"/></circle><circle cx="34" cy="0" r="2.8" fill="#FDE047" filter="url(#lng_dark_glow)"/></g>
+  <circle r="7" fill="#7CFFCB" style="animation:pulse 2.4s ease-in-out infinite"/>
+</g>
+<g class="rise" style="animation-delay:0.10s"><circle cx="294" cy="96" r="4.5" fill="#7CFFCB" style="animation:pulse 2.6s ease-in-out infinite"/><text x="308" y="100" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">Python</text><text x="594" y="100" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">—</text><rect x="294" y="108" width="300" height="6.5" rx="3.2" fill="#152B44"/><clipPath id="lng_dark_bc0"><rect x="294" y="108" width="202.6" height="6.5" rx="3.2"/></clipPath><rect x="294" y="108" width="0" height="6.5" rx="3.2" fill="#7CFFCB"><animate attributeName="width" from="0" to="202.6" dur="1.4s" begin="0.10s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect><g clip-path="url(#lng_dark_bc0)"><rect x="220" y="108" width="72" height="6.5" fill="url(#lng_dark_sheen)"><animateTransform attributeName="transform" type="translate" from="0 0" to="430 0" dur="3.8s" repeatCount="indefinite"/></rect></g></g><g class="rise" style="animation-delay:0.24s"><circle cx="294" cy="133" r="4.5" fill="#FBBF24" style="animation:pulse 3.0s ease-in-out infinite"/><text x="308" y="137" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">Jupyter</text><text x="594" y="137" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">—</text><rect x="294" y="145" width="300" height="6.5" rx="3.2" fill="#152B44"/><clipPath id="lng_dark_bc1"><rect x="294" y="145" width="143.0" height="6.5" rx="3.2"/></clipPath><rect x="294" y="145" width="0" height="6.5" rx="3.2" fill="#FBBF24"><animate attributeName="width" from="0" to="143.0" dur="1.4s" begin="0.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect><g clip-path="url(#lng_dark_bc1)"><rect x="220" y="145" width="72" height="6.5" fill="url(#lng_dark_sheen)"><animateTransform attributeName="transform" type="translate" from="0 0" to="430 0" dur="4.4s" repeatCount="indefinite"/></rect></g></g><g class="rise" style="animation-delay:0.38s"><circle cx="294" cy="170" r="4.5" fill="#FB923C" style="animation:pulse 3.3s ease-in-out infinite"/><text x="308" y="174" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">HTML</text><text x="594" y="174" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">—</text><rect x="294" y="182" width="300" height="6.5" rx="3.2" fill="#152B44"/><clipPath id="lng_dark_bc2"><rect x="294" y="182" width="107.3" height="6.5" rx="3.2"/></clipPath><rect x="294" y="182" width="0" height="6.5" rx="3.2" fill="#FB923C"><animate attributeName="width" from="0" to="107.3" dur="1.4s" begin="0.38s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect><g clip-path="url(#lng_dark_bc2)"><rect x="220" y="182" width="72" height="6.5" fill="url(#lng_dark_sheen)"><animateTransform attributeName="transform" type="translate" from="0 0" to="430 0" dur="5.0s" repeatCount="indefinite"/></rect></g></g><g class="rise" style="animation-delay:0.52s"><circle cx="294" cy="207" r="4.5" fill="#FDE047" style="animation:pulse 3.6s ease-in-out infinite"/><text x="308" y="211" class="m" fill="#F1FBF8" font-size="12.5" font-weight="600">JavaScript</text><text x="594" y="211" text-anchor="end" class="m" fill="#8FAAC2" font-size="12">—</text><rect x="294" y="219" width="300" height="6.5" rx="3.2" fill="#152B44"/><clipPath id="lng_dark_bc3"><rect x="294" y="219" width="74.5" height="6.5" rx="3.2"/></clipPath><rect x="294" y="219" width="0" height="6.5" rx="3.2" fill="#FDE047"><animate attributeName="width" from="0" to="74.5" dur="1.4s" begin="0.52s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/></rect><g clip-path="url(#lng_dark_bc3)"><rect x="220" y="219" width="72" height="6.5" fill="url(#lng_dark_sheen)"><animateTransform attributeName="transform" type="translate" from="0 0" to="430 0" dur="5.6s" repeatCount="indefinite"/></rect></g></g>
 </svg>

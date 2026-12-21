@@ -1,23 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="302" height="102" viewBox="0 0 302 102" role="img" aria-label="GitHub: @aadhilahamath07-pixel">
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="104" viewBox="0 0 302 104" role="img" aria-label="GitHub: @aadhilahamath07-pixel">
 
 <defs>
   <linearGradient id="lnk_github_dark_bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#070E1C"/>
-    <stop offset="100%" stop-color="#0C182D"/>
+    <stop offset="0%" stop-color="#060D1A"/>
+    <stop offset="100%" stop-color="#0C182E"/>
   </linearGradient>
   <linearGradient id="lnk_github_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
-    <stop offset="45%" stop-color="#1F3B5C"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.52"/>
+    <stop offset="50%" stop-color="#1E3B5C"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.46"/>
   </linearGradient>
   <linearGradient id="lnk_github_dark_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#7CFFCB"/>
-    <stop offset="55%" stop-color="#23C8F5"/>
+    <stop offset="50%" stop-color="#23C8F5"/>
     <stop offset="100%" stop-color="#A78BFA"/>
   </linearGradient>
+  <linearGradient id="lnk_github_dark_sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
   <pattern id="lnk_github_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.07" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.075" stroke-width="1"/>
   </pattern>
+  <clipPath id="lnk_github_dark_cardclip">
+    <rect x="1" y="1" width="300" height="102" rx="17"/>
+  </clipPath>
   <filter id="lnk_github_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3.5" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -29,16 +37,68 @@
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  .fb { transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  @keyframes riseUp {
+    0% { opacity: 0; transform: translateY(24px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes floatSoft {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-3.2px); }
+  }
+  @keyframes floatDeep {
+    0%, 100% { transform: translateY(2px); }
+    50% { transform: translateY(-6.5px); }
+  }
+  @keyframes driftUp {
+    0% { transform: translateY(18px); opacity: 0; }
+    20% { opacity: .75; }
+    80% { opacity: .55; }
+    100% { transform: translateY(-48px); opacity: 0; }
+  }
+  @keyframes flowDash {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: -160; }
+  }
+  @keyframes growX {
+    0% { transform: scaleX(0); opacity: .2; }
+    100% { transform: scaleX(1); opacity: 1; }
+  }
+  @keyframes shimmerBorder {
+    0%, 100% { opacity: .45; }
+    50% { opacity: .95; }
+  }
+  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
+  .flt { animation: floatY 5.8s ease-in-out infinite; }
+  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
+  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
+  .flow { animation: flowDash 7s linear infinite; }
+  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; }
+  }
 </style>
-<rect x="0.75" y="0.75" width="300.5" height="100.5" rx="18" fill="url(#lnk_github_dark_bg)" stroke="url(#lnk_github_dark_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="300" height="100" rx="18" fill="url(#lnk_github_dark_grid)"/>
+<rect x="0.75" y="0.75" width="300.5" height="102.5" rx="18" fill="url(#lnk_github_dark_bg)" stroke="url(#lnk_github_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="300" height="102" rx="18" fill="url(#lnk_github_dark_grid)"/>
 
-<rect x="20" y="24" width="52" height="52" rx="13" fill="#102038" stroke="#7CFFCB" stroke-opacity="0.5"/>
-<g transform="translate(46 50)" stroke="#7CFFCB" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-2" r="9"/><path d="M-3.5 7v-3a2 2 0 0 1 7 0v3M-7 2l3 2"/></g>
-<text x="88" y="46" class="m" fill="#F1FBF8" font-size="15.5" font-weight="700">GitHub</text>
-<text x="88" y="68" class="m" fill="#8FAAC2" font-size="11.5">@aadhilahamath07-pixel</text>
-<text x="278" y="56" text-anchor="end" class="m" fill="#7CFFCB" font-size="16">↗</text>
+<g clip-path="url(#lnk_github_dark_cardclip)">
+  <rect x="-120" y="0" width="120" height="104" fill="url(#lnk_github_dark_sheen)" opacity="0.45">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="520 0" dur="6.5s" begin="0.00s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<g transform="translate(20 25)">
+  <g class="flts" style="animation-delay:0.00s">
+    <rect x="0" y="0" width="52" height="52" rx="13" fill="#10213A" stroke="#7CFFCB" stroke-opacity="0.55"/>
+    <g transform="translate(26 26)" stroke="#7CFFCB" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-2" r="9"/><path d="M-3.5 7v-3a2 2 0 0 1 7 0v3M-7 2l3 2"/></g>
+  </g>
+</g>
+<text x="88" y="47" class="m" fill="#F1FBF8" font-size="15.5" font-weight="700">GitHub</text>
+<text x="88" y="69" class="m" fill="#8FAAC2" font-size="11.5">@aadhilahamath07-pixel</text>
+<text x="278" y="57" text-anchor="end" class="m" fill="#7CFFCB" font-size="16" style="animation:floatSoft 3.8s ease-in-out 0.00s infinite">↗</text>
 </svg>

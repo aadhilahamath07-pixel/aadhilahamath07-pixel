@@ -28,20 +28,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate modular dark/light 3D SVG cards from live GitHub data
+      - name: Generate calm dark/light SVG cards + portfolio JSON snapshot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: aadhilahamath07-pixel
         run: python scripts/generate_profile_cards.py
 
-      - name: Commit updated cards if changed
+      - name: Commit updated cards and snapshot if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet assets/cards; then
+          if git diff --quiet assets/cards portfolio/public/github-data.json; then
             echo "No changes to commit."
             exit 0
           fi
-          git add assets/cards
-          git commit -m "Update 3D GitHub profile cards"
+          git add assets/cards portfolio/public/github-data.json
+          git commit -m "Update 3D profile cards and live portfolio snapshot"
           git push

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aadhil Ahamath — Interactive 3D AI/ML Portfolio</title>
+    <meta
+      name="description"
+      content="Interactive 3D WebGL GitHub portfolio for Aadhil Ahamath: live contribution city, neural core, project archipelago, and language rings."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <!-- Top Glass Navigation -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="brand-name">AADHIL AHAMATH</span>
+        <span class="brand-tag">AI / ML · 3D</span>
+      </div>
+
+      <nav class="views" aria-label="3D scene views">
+        <button class="view-btn active" data-view="overview">Overview</button>
+        <button class="view-btn" data-view="city">3D City</button>
+        <button class="view-btn" data-view="projects">Projects</button>
+        <button class="view-btn" data-view="languages">Languages</button>
+      </nav>
+
+      <a
+        class="gh-btn"
+        href="https://github.com/aadhilahamath07-pixel"
+        target="_blank"
+        rel="noreferrer"
+      >
+        GitHub ↗
+      </a>
+    </header>
+
+    <!-- Overview Hero Overlay (rock-steady typography, smooth mouse parallax tilt) -->
+    <section id="hud-overview" class="panel hud-left tilt-card">
+      <div class="profile-row">
+        <div class="avatar-ring">
+          <img src="./avatar.jpg" alt="Aadhil Ahamath portrait" />
+        </div>
+        <div>
+          <p class="eyebrow">LIVE GITHUB PROFILE</p>
+          <h1>Aadhil Ahamath</h1>
+          <p class="handle">@aadhilahamath07-pixel</p>
+        </div>
+      </div>
+
+      <p class="bio">
+        B.E. Computer Science &amp; Engineering (AI &amp; ML) at PSG College of Technology
+        (2025–2029). Building small language models, applied ML workflows, and local-first AI systems.
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <span class="kpi-label">COMMITS (1Y)</span>
+          <span id="stat-commits" class="kpi-val">—</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">PUBLIC REPOS</span>
+          <span id="stat-repos" class="kpi-val">—</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">PULL REQUESTS</span>
+          <span id="stat-prs" class="kpi-val">—</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">STARS OWNED</span>
+          <span id="stat-stars" class="kpi-val">—</span>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn-primary" data-goto="projects">Explore 3D Projects</button>
+        <button class="btn-secondary" data-goto="city">Inspect 3D City</button>
+      </div>
+      <p id="updated-at" class="meta-line">Syncing snapshot…</p>
+    </section>
+
+    <!-- City View Overlay -->
+    <section id="hud-city" class="panel hud-left hidden">
+      <p class="eyebrow">INTERACTIVE 3D CONTRIBUTION CITY</p>
+      <h2>26 Weeks · Real Activity</h2>
+      <p class="bio">
+        Drag to orbit, scroll to zoom, and hover any skyscraper tower to inspect the exact date
+        and commit count from GitHub.
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <span class="kpi-label">TOTAL (1Y)</span>
+          <span id="city-total" class="kpi-val">—</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">CURRENT STREAK</span>
+          <span id="city-cur" class="kpi-val">—</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">LONGEST STREAK</span>
+          <span id="city-long" class="kpi-val">—</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">PEAK DAY</span>
+          <span id="city-peak" class="kpi-val">—</span>
+        </div>
+      </div>
+      <p class="meta-line">Source: GitHub Actions GraphQL snapshot</p>
+    </section>
+
+    <!-- Projects View Overlay -->
+    <section id="hud-projects" class="panel hud-bottom hidden">
+      <div class="project-pills" id="project-pills"></div>
+      <p class="meta-line center">Click any 3D island or pill to glide in and inspect architecture &amp; links</p>
+    </section>
+
+    <!-- Languages View Overlay -->
+    <section id="hud-languages" class="panel hud-left hidden">
+      <p class="eyebrow">REAL BYTE BREAKDOWN</p>
+      <h2>Language Rings</h2>
+      <p class="bio">
+        Select a language below or hover a 3D torus ring to highlight it and see matching projects.
+      </p>
+      <div id="lang-list" class="lang-list"></div>
+      <div id="lang-matches" class="lang-matches"></div>
+    </section>
+
+    <!-- Project Inspector Drawer -->
+    <aside id="drawer" class="panel drawer hidden" aria-live="polite">
+      <button id="drawer-close" class="close-btn" aria-label="Close inspector">×</button>
+      <p id="d-num" class="eyebrow"></p>
+      <h2 id="d-title"></h2>
+      <p id="d-desc" class="bio"></p>
+      <div class="d-flow-wrap">
+        <span class="kpi-label">ARCHITECTURE FLOW</span>
+        <p id="d-flow" class="d-flow"></p>
+      </div>
+      <div id="d-tags" class="d-tags"></div>
+      <div id="d-meta" class="d-meta"></div>
+      <div class="cta-row" id="d-actions"></div>
+    </aside>
+
+    <!-- Hover Tooltip (for 3D Contribution Towers & Projects) -->
+    <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+
+    <!-- Subtle bottom-right interaction hint -->
+    <div class="hint">Drag to orbit · Scroll to zoom · Click 3D objects</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="628" height="218" viewBox="0 0 628 218" role="img" aria-label="JARVIS">
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="214" viewBox="0 0 628 214" role="img" aria-label="JARVIS">
 
 <defs>
   <linearGradient id="prj3_dark_bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#060D1A"/>
-    <stop offset="100%" stop-color="#0C182E"/>
+    <stop offset="100%" stop-color="#0B1629"/>
   </linearGradient>
   <linearGradient id="prj3_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.52"/>
-    <stop offset="50%" stop-color="#1E3B5C"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.46"/>
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#1C3554"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="prj3_dark_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#7CFFCB"/>
@@ -21,91 +21,37 @@
     <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="prj3_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.075" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.06" stroke-width="1"/>
   </pattern>
   <clipPath id="prj3_dark_cardclip">
-    <rect x="1" y="1" width="626" height="216" rx="17"/>
+    <rect x="1" y="1" width="626" height="212" rx="17"/>
   </clipPath>
   <filter id="prj3_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="prj3_dark_soft" x="-40%" y="-40%" width="180%" height="180%">
-    <feGaussianBlur stdDeviation="16"/>
   </filter>
 </defs>
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  .fb { transform-box: fill-box; transform-origin: center; }
-  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @keyframes riseUp {
-    0% { opacity: 0; transform: translateY(24px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes floatY {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-5px); }
-  }
-  @keyframes floatSoft {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-3.2px); }
-  }
-  @keyframes floatDeep {
-    0%, 100% { transform: translateY(2px); }
-    50% { transform: translateY(-6.5px); }
-  }
-  @keyframes driftUp {
-    0% { transform: translateY(18px); opacity: 0; }
-    20% { opacity: .75; }
-    80% { opacity: .55; }
-    100% { transform: translateY(-48px); opacity: 0; }
-  }
-  @keyframes flowDash {
-    from { stroke-dashoffset: 0; }
-    to { stroke-dashoffset: -160; }
-  }
-  @keyframes growX {
-    0% { transform: scaleX(0); opacity: .2; }
-    100% { transform: scaleX(1); opacity: 1; }
-  }
-  @keyframes shimmerBorder {
-    0%, 100% { opacity: .45; }
-    50% { opacity: .95; }
-  }
-  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
-  .flt { animation: floatY 5.8s ease-in-out infinite; }
-  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
-  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
-  .flow { animation: flowDash 7s linear infinite; }
-  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @keyframes flowDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -180; } }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; }
   }
 </style>
-<rect x="0.75" y="0.75" width="626.5" height="216.5" rx="18" fill="url(#prj3_dark_bg)" stroke="url(#prj3_dark_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="626" height="216" rx="18" fill="url(#prj3_dark_grid)"/>
+<rect x="0.75" y="0.75" width="626.5" height="212.5" rx="18" fill="url(#prj3_dark_bg)" stroke="url(#prj3_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="626" height="212" rx="18" fill="url(#prj3_dark_grid)"/>
 
-<g clip-path="url(#prj3_dark_cardclip)">
-  <rect x="0" y="0" width="628" height="4" fill="#A78BFA" class="shb"/>
-  <rect x="-180" y="0" width="180" height="4" fill="url(#prj3_dark_sheen)">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="900 0" dur="7.2s" begin="0.28s" repeatCount="indefinite"/>
-  </rect>
-</g>
-<g class="rise" style="animation-delay:0.28s">
-  <text x="28" y="42" class="m" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1.4">03 / ASSISTANT SYSTEMS</text>
-  <text x="28" y="75" class="m" fill="#F1FBF8" font-size="22" font-weight="800">JARVIS</text>
-  <text x="28" y="110" class="s" fill="#8FAAC2" font-size="13.8">Private, local-first assistant powered by Ollama</text>
-  <text x="28" y="131" class="s" fill="#8FAAC2" font-size="13.8">with persistent memory &amp; optional voice I/O.</text>
-  <g transform="translate(582 58)"><g class="flt" style="animation-delay:2.10s"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/><circle r="24" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-dasharray="5 5"/><circle cx="24" cy="0" r="3.2" fill="#A78BFA"/><circle cx="-12" cy="20" r="2.8" fill="#A78BFA"/><circle cx="-12" cy="-20" r="2.5" fill="#A78BFA"/></g><polygon points="0,-11 10,-5 10,5 0,11 -10,5 -10,-5" fill="#A78BFA" fill-opacity="0.52" stroke="#A78BFA" stroke-width="1.4"/></g></g>
-  <line x1="28" y1="149" x2="600" y2="149" stroke="#1E3B5C" stroke-width="1" opacity="0.65"/>
-  <circle cx="28" cy="149" r="2.6" fill="#A78BFA" filter="url(#prj3_dark_glow)">
-    <animate attributeName="cx" values="28;600" dur="7.7s" begin="0.28s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="7.7s" begin="0.28s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="36" cy="175" r="5" fill="#A78BFA" style="animation:pulse 3.7s ease-in-out infinite"/><text x="49" y="179" class="m" fill="#F1FBF8" font-size="12" font-weight="600">Private</text>
-  <rect x="186" y="162" width="65" height="26" rx="7" fill="#10213A" stroke="#1E3B5C"/><text x="218.6" y="179" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">Ollama</text><rect x="260.2" y="162" width="65" height="26" rx="7" fill="#10213A" stroke="#1E3B5C"/><text x="292.8" y="179" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">Memory</text><rect x="334.4" y="162" width="58" height="26" rx="7" fill="#10213A" stroke="#1E3B5C"/><text x="363.4" y="179" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">Voice</text>
-  <text x="598" y="179" text-anchor="end" class="m" fill="#A78BFA" font-size="11.5" font-weight="700">private · active</text>
-</g>
+<rect x="0.75" y="0.75" width="626.5" height="3.5" rx="1.8" fill="#A78BFA"/>
+<text x="28" y="42" class="m" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1.4">03 / ASSISTANT SYSTEMS</text>
+<text x="28" y="74" class="m" fill="#F1FBF8" font-size="22" font-weight="800">JARVIS</text>
+<text x="28" y="108" class="s" fill="#8FAAC2" font-size="13.8">Private, local-first assistant powered by Ollama</text>
+<text x="28" y="129" class="s" fill="#8FAAC2" font-size="13.8">with persistent memory &amp; optional voice I/O.</text>
+<g transform="translate(582 58)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/><circle r="22" fill="none" stroke="#A78BFA" stroke-opacity="0.4" stroke-dasharray="4 4"/><circle cx="22" cy="0" r="2.8" fill="#A78BFA"/><circle cx="-11" cy="19" r="2.4" fill="#A78BFA"/><circle cx="-11" cy="-19" r="2.4" fill="#A78BFA"/></g><polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#A78BFA" fill-opacity="0.48" stroke="#A78BFA" stroke-width="1.3"/></g>
+<line x1="28" y1="146" x2="600" y2="146" stroke="#1C3554" stroke-width="1" opacity="0.65"/>
+<circle cx="36" cy="171" r="4.8" fill="#A78BFA"/><text x="49" y="175" class="m" fill="#F1FBF8" font-size="12" font-weight="600">Private</text>
+<rect x="186" y="158" width="65" height="26" rx="7" fill="#0F1E35" stroke="#1C3554"/><text x="218.6" y="175" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">Ollama</text><rect x="260.2" y="158" width="65" height="26" rx="7" fill="#0F1E35" stroke="#1C3554"/><text x="292.8" y="175" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">Memory</text><rect x="334.4" y="158" width="58" height="26" rx="7" fill="#0F1E35" stroke="#1C3554"/><text x="363.4" y="175" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">Voice</text>
+<text x="598" y="175" text-anchor="end" class="m" fill="#A78BFA" font-size="11.5" font-weight="700">private · active</text>
 </svg>

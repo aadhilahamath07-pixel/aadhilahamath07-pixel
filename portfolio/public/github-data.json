@@ -1,0 +1,38 @@
+{
+  "username": "aadhilahamath07-pixel",
+  "updated_utc": "2026-12-21 19:25 UTC",
+  "live": false,
+  "contributions_year": null,
+  "current_streak": null,
+  "longest_streak": null,
+  "active_days_98": null,
+  "max_day_count": null,
+  "public_repos": null,
+  "total_stars": null,
+  "prs": null,
+  "issues": null,
+  "languages": [
+    {
+      "name": "Python",
+      "pct": null,
+      "color": "#7CFFCB"
+    },
+    {
+      "name": "Jupyter Notebook",
+      "pct": null,
+      "color": "#FBBF24"
+    },
+    {
+      "name": "HTML",
+      "pct": null,
+      "color": "#FB923C"
+    },
+    {
+      "name": "JavaScript",
+      "pct": null,
+      "color": "#FDE047"
+    }
+  ],
+  "calendar_weeks": [],
+  "repos": {}
+}

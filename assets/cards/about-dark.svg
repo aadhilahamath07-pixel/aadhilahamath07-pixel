@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="298" viewBox="0 0 1280 298" role="img" aria-label="About Aadhil Ahamath as a git log">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="290" viewBox="0 0 1280 290" role="img" aria-label="About Aadhil Ahamath as a git log">
 
 <defs>
   <linearGradient id="abt_dark_bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#060D1A"/>
-    <stop offset="100%" stop-color="#0C182E"/>
+    <stop offset="100%" stop-color="#0B1629"/>
   </linearGradient>
   <linearGradient id="abt_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.52"/>
-    <stop offset="50%" stop-color="#1E3B5C"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.46"/>
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#1C3554"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="abt_dark_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#7CFFCB"/>
@@ -21,84 +21,35 @@
     <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="abt_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.075" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.06" stroke-width="1"/>
   </pattern>
   <clipPath id="abt_dark_cardclip">
-    <rect x="1" y="1" width="1278" height="296" rx="17"/>
+    <rect x="1" y="1" width="1278" height="288" rx="17"/>
   </clipPath>
   <filter id="abt_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="abt_dark_soft" x="-40%" y="-40%" width="180%" height="180%">
-    <feGaussianBlur stdDeviation="16"/>
   </filter>
 </defs>
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  .fb { transform-box: fill-box; transform-origin: center; }
-  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @keyframes riseUp {
-    0% { opacity: 0; transform: translateY(24px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes floatY {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-5px); }
-  }
-  @keyframes floatSoft {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-3.2px); }
-  }
-  @keyframes floatDeep {
-    0%, 100% { transform: translateY(2px); }
-    50% { transform: translateY(-6.5px); }
-  }
-  @keyframes driftUp {
-    0% { transform: translateY(18px); opacity: 0; }
-    20% { opacity: .75; }
-    80% { opacity: .55; }
-    100% { transform: translateY(-48px); opacity: 0; }
-  }
-  @keyframes flowDash {
-    from { stroke-dashoffset: 0; }
-    to { stroke-dashoffset: -160; }
-  }
-  @keyframes growX {
-    0% { transform: scaleX(0); opacity: .2; }
-    100% { transform: scaleX(1); opacity: 1; }
-  }
-  @keyframes shimmerBorder {
-    0%, 100% { opacity: .45; }
-    50% { opacity: .95; }
-  }
-  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
-  .flt { animation: floatY 5.8s ease-in-out infinite; }
-  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
-  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
-  .flow { animation: flowDash 7s linear infinite; }
-  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @keyframes flowDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -180; } }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; }
   }
 </style>
-<rect x="0.75" y="0.75" width="1278.5" height="296.5" rx="18" fill="url(#abt_dark_bg)" stroke="url(#abt_dark_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="1278" height="296" rx="18" fill="url(#abt_dark_grid)"/>
+<rect x="0.75" y="0.75" width="1278.5" height="288.5" rx="18" fill="url(#abt_dark_bg)" stroke="url(#abt_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="1278" height="288" rx="18" fill="url(#abt_dark_grid)"/>
 
-<g clip-path="url(#abt_dark_cardclip)">
-  <rect x="-260" y="0" width="260" height="3" fill="url(#abt_dark_sheen)">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="1600 0" dur="7.5s" repeatCount="indefinite"/>
-  </rect>
-</g>
 <text x="48" y="48" class="m" fill="#7CFFCB" font-size="12.5" font-weight="700" letter-spacing="2">◈ SYSTEM PROFILE  /  GIT LOG --ONELINE</text>
 <text x="1230" y="48" text-anchor="end" class="m" fill="#64829E" font-size="11.5">evidence-led · testable · honest</text>
-<line x1="48" y1="66" x2="1232" y2="66" stroke="#1E3B5C" stroke-width="1"/>
-<!-- Flowing vertical commit branch rail -->
-<path id="abt_dark_rail" d="M 72 262 L 72 100" fill="none" stroke="url(#abt_dark_acc)" stroke-width="2.4" stroke-dasharray="10 6" class="flow"/>
-<circle r="4.2" fill="#7CFFCB" filter="url(#abt_dark_glow)">
-  <animateMotion dur="4.4s" repeatCount="indefinite"><mpath href="#abt_dark_rail"/></animateMotion>
+<line x1="48" y1="66" x2="1232" y2="66" stroke="#1C3554" stroke-width="1"/>
+<path id="abt_dark_rail" d="M 72 254 L 72 98" fill="none" stroke="url(#abt_dark_acc)" stroke-width="2.2" opacity="0.65"/>
+<circle r="3.6" fill="#7CFFCB" filter="url(#abt_dark_glow)">
+  <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#abt_dark_rail"/></animateMotion>
 </circle>
-<g class="rise" style="animation-delay:0.12s"><circle cx="72" cy="102" r="6.2" fill="#060D1A" stroke="#7CFFCB" stroke-width="2.5"/><circle cx="72" cy="102" r="2.5" fill="#7CFFCB" style="animation:pulse 2.8s ease-in-out 0.0s infinite"/><text x="98" y="106" class="m" fill="#7CFFCB" font-size="12.5" font-weight="700">head</text><text x="150" y="106" class="m" fill="#F1FBF8" font-size="14" font-weight="700">PythonMind</text><text x="342" y="106" class="s" fill="#8FAAC2" font-size="13.5">custom PyTorch decoder-only Transformer + Qwen2.5-Coder Pro track</text><g transform="translate(1088 90)"><g class="flts" style="animation-delay:0.0s"><rect x="0" y="0" width="142" height="22" rx="11" fill="#10213A" stroke="#7CFFCB" stroke-opacity="0.48"/><text x="71" y="15" text-anchor="middle" class="m" fill="#7CFFCB" font-size="10.8">flagship</text></g></g></g><g class="rise" style="animation-delay:0.26s"><circle cx="72" cy="141" r="6.2" fill="#060D1A" stroke="#A78BFA" stroke-width="2.5"/><circle cx="72" cy="141" r="2.5" fill="#A78BFA" style="animation:pulse 3.2s ease-in-out 0.3s infinite"/><text x="98" y="145" class="m" fill="#A78BFA" font-size="12.5" font-weight="700">feat</text><text x="150" y="145" class="m" fill="#F1FBF8" font-size="14" font-weight="700">JARVIS</text><text x="342" y="145" class="s" fill="#8FAAC2" font-size="13.5">local-first AI assistant with Ollama, memory &amp; optional voice</text><g transform="translate(1088 129)"><g class="flts" style="animation-delay:0.6s"><rect x="0" y="0" width="142" height="22" rx="11" fill="#10213A" stroke="#A78BFA" stroke-opacity="0.48"/><text x="71" y="15" text-anchor="middle" class="m" fill="#A78BFA" font-size="10.8">private · active</text></g></g></g><g class="rise" style="animation-delay:0.40s"><circle cx="72" cy="180" r="6.2" fill="#060D1A" stroke="#FBBF24" stroke-width="2.5"/><circle cx="72" cy="180" r="2.5" fill="#FBBF24" style="animation:pulse 3.6s ease-in-out 0.6s infinite"/><text x="98" y="184" class="m" fill="#FBBF24" font-size="12.5" font-weight="700">lab </text><text x="150" y="184" class="m" fill="#F1FBF8" font-size="14" font-weight="700">Al–Cu Welding ML</text><text x="342" y="184" class="s" fill="#8FAAC2" font-size="13.5">source-aware ML research pipeline with grouped validation</text><g transform="translate(1088 168)"><g class="flts" style="animation-delay:1.2s"><rect x="0" y="0" width="142" height="22" rx="11" fill="#10213A" stroke="#FBBF24" stroke-opacity="0.48"/><text x="71" y="15" text-anchor="middle" class="m" fill="#FBBF24" font-size="10.8">exploratory</text></g></g></g><g class="rise" style="animation-delay:0.54s"><circle cx="72" cy="219" r="6.2" fill="#060D1A" stroke="#23C8F5" stroke-width="2.5"/><circle cx="72" cy="219" r="2.5" fill="#23C8F5" style="animation:pulse 4.0s ease-in-out 0.9s infinite"/><text x="98" y="223" class="m" fill="#23C8F5" font-size="12.5" font-weight="700">ship</text><text x="150" y="223" class="m" fill="#F1FBF8" font-size="14" font-weight="700">Legioners-Project</text><text x="342" y="223" class="s" fill="#8FAAC2" font-size="13.5">FastAPI + YOLO pothole detection connected to React/Vite dashboard</text><g transform="translate(1088 207)"><g class="flts" style="animation-delay:1.8s"><rect x="0" y="0" width="142" height="22" rx="11" fill="#10213A" stroke="#23C8F5" stroke-opacity="0.48"/><text x="71" y="15" text-anchor="middle" class="m" fill="#23C8F5" font-size="10.8">full-stack</text></g></g></g><g class="rise" style="animation-delay:0.68s"><circle cx="72" cy="258" r="6.2" fill="#060D1A" stroke="#8FAAC2" stroke-width="2.5"/><circle cx="72" cy="258" r="2.5" fill="#8FAAC2" style="animation:pulse 4.4s ease-in-out 1.2s infinite"/><text x="98" y="262" class="m" fill="#8FAAC2" font-size="12.5" font-weight="700">init</text><text x="150" y="262" class="m" fill="#F1FBF8" font-size="14" font-weight="700">PSG Tech (2025–29)</text><text x="342" y="262" class="s" fill="#8FAAC2" font-size="13.5">B.E. CSE (AI &amp; ML) — build to understand, measure before claiming</text><g transform="translate(1088 246)"><g class="flts" style="animation-delay:2.4s"><rect x="0" y="0" width="142" height="22" rx="11" fill="#10213A" stroke="#8FAAC2" stroke-opacity="0.48"/><text x="71" y="15" text-anchor="middle" class="m" fill="#8FAAC2" font-size="10.8">origin</text></g></g></g>
+<circle cx="72" cy="100" r="6" fill="#060D1A" stroke="#7CFFCB" stroke-width="2.4"/><circle cx="72" cy="100" r="2.2" fill="#7CFFCB"/><text x="98" y="104" class="m" fill="#7CFFCB" font-size="12.5" font-weight="700">head</text><text x="150" y="104" class="m" fill="#F1FBF8" font-size="14" font-weight="700">PythonMind</text><text x="342" y="104" class="s" fill="#8FAAC2" font-size="13.5">custom PyTorch decoder-only Transformer + Qwen2.5-Coder Pro track</text><rect x="1088" y="88" width="142" height="22" rx="11" fill="#0F1E35" stroke="#7CFFCB" stroke-opacity="0.45"/><text x="1159" y="103" text-anchor="middle" class="m" fill="#7CFFCB" font-size="10.8">flagship</text><circle cx="72" cy="138" r="6" fill="#060D1A" stroke="#A78BFA" stroke-width="2.4"/><circle cx="72" cy="138" r="2.2" fill="#A78BFA"/><text x="98" y="142" class="m" fill="#A78BFA" font-size="12.5" font-weight="700">feat</text><text x="150" y="142" class="m" fill="#F1FBF8" font-size="14" font-weight="700">JARVIS</text><text x="342" y="142" class="s" fill="#8FAAC2" font-size="13.5">local-first AI assistant with Ollama, memory &amp; optional voice</text><rect x="1088" y="126" width="142" height="22" rx="11" fill="#0F1E35" stroke="#A78BFA" stroke-opacity="0.45"/><text x="1159" y="141" text-anchor="middle" class="m" fill="#A78BFA" font-size="10.8">private · active</text><circle cx="72" cy="176" r="6" fill="#060D1A" stroke="#FBBF24" stroke-width="2.4"/><circle cx="72" cy="176" r="2.2" fill="#FBBF24"/><text x="98" y="180" class="m" fill="#FBBF24" font-size="12.5" font-weight="700">lab </text><text x="150" y="180" class="m" fill="#F1FBF8" font-size="14" font-weight="700">Al–Cu Welding ML</text><text x="342" y="180" class="s" fill="#8FAAC2" font-size="13.5">source-aware ML research pipeline with grouped validation</text><rect x="1088" y="164" width="142" height="22" rx="11" fill="#0F1E35" stroke="#FBBF24" stroke-opacity="0.45"/><text x="1159" y="179" text-anchor="middle" class="m" fill="#FBBF24" font-size="10.8">exploratory</text><circle cx="72" cy="214" r="6" fill="#060D1A" stroke="#23C8F5" stroke-width="2.4"/><circle cx="72" cy="214" r="2.2" fill="#23C8F5"/><text x="98" y="218" class="m" fill="#23C8F5" font-size="12.5" font-weight="700">ship</text><text x="150" y="218" class="m" fill="#F1FBF8" font-size="14" font-weight="700">Legioners-Project</text><text x="342" y="218" class="s" fill="#8FAAC2" font-size="13.5">FastAPI + YOLO pothole detection connected to React/Vite dashboard</text><rect x="1088" y="202" width="142" height="22" rx="11" fill="#0F1E35" stroke="#23C8F5" stroke-opacity="0.45"/><text x="1159" y="217" text-anchor="middle" class="m" fill="#23C8F5" font-size="10.8">full-stack</text><circle cx="72" cy="252" r="6" fill="#060D1A" stroke="#8FAAC2" stroke-width="2.4"/><circle cx="72" cy="252" r="2.2" fill="#8FAAC2"/><text x="98" y="256" class="m" fill="#8FAAC2" font-size="12.5" font-weight="700">init</text><text x="150" y="256" class="m" fill="#F1FBF8" font-size="14" font-weight="700">PSG Tech (2025–29)</text><text x="342" y="256" class="s" fill="#8FAAC2" font-size="13.5">B.E. CSE (AI &amp; ML) — build to understand, measure before claiming</text><rect x="1088" y="240" width="142" height="22" rx="11" fill="#0F1E35" stroke="#8FAAC2" stroke-opacity="0.45"/><text x="1159" y="255" text-anchor="middle" class="m" fill="#8FAAC2" font-size="10.8">origin</text>
 </svg>

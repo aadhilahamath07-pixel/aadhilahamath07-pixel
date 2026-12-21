@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="628" height="294" viewBox="0 0 628 294" role="img" aria-label="GitHub Stats">
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="286" viewBox="0 0 628 286" role="img" aria-label="GitHub Stats">
 
 <defs>
   <linearGradient id="sts_dark_bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#060D1A"/>
-    <stop offset="100%" stop-color="#0C182E"/>
+    <stop offset="100%" stop-color="#0B1629"/>
   </linearGradient>
   <linearGradient id="sts_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.52"/>
-    <stop offset="50%" stop-color="#1E3B5C"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.46"/>
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#1C3554"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="sts_dark_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#7CFFCB"/>
@@ -21,78 +21,35 @@
     <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="sts_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.075" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.06" stroke-width="1"/>
   </pattern>
   <clipPath id="sts_dark_cardclip">
-    <rect x="1" y="1" width="626" height="292" rx="17"/>
+    <rect x="1" y="1" width="626" height="284" rx="17"/>
   </clipPath>
   <filter id="sts_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="sts_dark_soft" x="-40%" y="-40%" width="180%" height="180%">
-    <feGaussianBlur stdDeviation="16"/>
   </filter>
 </defs>
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  .fb { transform-box: fill-box; transform-origin: center; }
-  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @keyframes riseUp {
-    0% { opacity: 0; transform: translateY(24px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes floatY {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-5px); }
-  }
-  @keyframes floatSoft {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-3.2px); }
-  }
-  @keyframes floatDeep {
-    0%, 100% { transform: translateY(2px); }
-    50% { transform: translateY(-6.5px); }
-  }
-  @keyframes driftUp {
-    0% { transform: translateY(18px); opacity: 0; }
-    20% { opacity: .75; }
-    80% { opacity: .55; }
-    100% { transform: translateY(-48px); opacity: 0; }
-  }
-  @keyframes flowDash {
-    from { stroke-dashoffset: 0; }
-    to { stroke-dashoffset: -160; }
-  }
-  @keyframes growX {
-    0% { transform: scaleX(0); opacity: .2; }
-    100% { transform: scaleX(1); opacity: 1; }
-  }
-  @keyframes shimmerBorder {
-    0%, 100% { opacity: .45; }
-    50% { opacity: .95; }
-  }
-  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
-  .flt { animation: floatY 5.8s ease-in-out infinite; }
-  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
-  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
-  .flow { animation: flowDash 7s linear infinite; }
-  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @keyframes flowDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -180; } }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; }
   }
 </style>
-<rect x="0.75" y="0.75" width="626.5" height="292.5" rx="18" fill="url(#sts_dark_bg)" stroke="url(#sts_dark_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="626" height="292" rx="18" fill="url(#sts_dark_grid)"/>
+<rect x="0.75" y="0.75" width="626.5" height="284.5" rx="18" fill="url(#sts_dark_bg)" stroke="url(#sts_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="626" height="284" rx="18" fill="url(#sts_dark_grid)"/>
 
 <g clip-path="url(#sts_dark_cardclip)">
-  <rect x="-180" y="0" width="180" height="3" fill="url(#sts_dark_sheen)">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="900 0" dur="6.4s" repeatCount="indefinite"/>
+  <rect x="-180" y="0" width="180" height="2.5" fill="url(#sts_dark_sheen)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="900 0" dur="8s" repeatCount="indefinite"/>
   </rect>
 </g>
 <text x="30" y="44" class="m" fill="#7CFFCB" font-size="12" font-weight="700" letter-spacing="1.8">◈ GITHUB SIGNAL</text>
-<text x="598" y="44" text-anchor="end" class="m" fill="#64829E" font-size="10.8">live via GitHub API</text>
-<g transform="translate(30 82)"><g class="rise" style="animation-delay:0.08s"><g class="flts" style="animation-delay:0.00s"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.38"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#10213A" stroke="#1E3B5C" stroke-width="1.1"/><rect x="0" y="83" width="178" height="3" rx="1.5" fill="#7CFFCB" opacity="0.55"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.6s" repeatCount="indefinite"/></rect><rect x="14" y="14" width="30" height="3.5" rx="1.8" fill="#7CFFCB" style="transform-origin:14px 14px;animation:growX 1.1s ease-out 0.08s both"/><text x="14" y="39" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">COMMITS · 1Y</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">218</text></g></g></g><g transform="translate(225 82)"><g class="rise" style="animation-delay:0.20s"><g class="flts" style="animation-delay:0.55s"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.38"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#10213A" stroke="#1E3B5C" stroke-width="1.1"/><rect x="0" y="83" width="178" height="3" rx="1.5" fill="#23C8F5" opacity="0.55"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="4.0s" repeatCount="indefinite"/></rect><rect x="14" y="14" width="30" height="3.5" rx="1.8" fill="#23C8F5" style="transform-origin:14px 14px;animation:growX 1.1s ease-out 0.20s both"/><text x="14" y="39" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">PULL REQUESTS</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">15</text></g></g></g><g transform="translate(420 82)"><g class="rise" style="animation-delay:0.32s"><g class="flts" style="animation-delay:1.10s"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.38"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#10213A" stroke="#1E3B5C" stroke-width="1.1"/><rect x="0" y="83" width="178" height="3" rx="1.5" fill="#A78BFA" opacity="0.55"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="4.4s" repeatCount="indefinite"/></rect><rect x="14" y="14" width="30" height="3.5" rx="1.8" fill="#A78BFA" style="transform-origin:14px 14px;animation:growX 1.1s ease-out 0.32s both"/><text x="14" y="39" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">ISSUES</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">0</text></g></g></g><g transform="translate(30 186)"><g class="rise" style="animation-delay:0.44s"><g class="flts" style="animation-delay:1.65s"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.38"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#10213A" stroke="#1E3B5C" stroke-width="1.1"/><rect x="0" y="83" width="178" height="3" rx="1.5" fill="#FBBF24" opacity="0.55"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="4.8s" repeatCount="indefinite"/></rect><rect x="14" y="14" width="30" height="3.5" rx="1.8" fill="#FBBF24" style="transform-origin:14px 14px;animation:growX 1.1s ease-out 0.44s both"/><text x="14" y="39" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">STARS OWNED</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">4</text></g></g></g><g transform="translate(225 186)"><g class="rise" style="animation-delay:0.56s"><g class="flts" style="animation-delay:2.20s"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.38"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#10213A" stroke="#1E3B5C" stroke-width="1.1"/><rect x="0" y="83" width="178" height="3" rx="1.5" fill="#7CFFCB" opacity="0.55"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="5.2s" repeatCount="indefinite"/></rect><rect x="14" y="14" width="30" height="3.5" rx="1.8" fill="#7CFFCB" style="transform-origin:14px 14px;animation:growX 1.1s ease-out 0.56s both"/><text x="14" y="39" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">PUBLIC REPOS</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">8</text></g></g></g><g transform="translate(420 186)"><g class="rise" style="animation-delay:0.68s"><g class="flts" style="animation-delay:2.75s"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.38"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#10213A" stroke="#1E3B5C" stroke-width="1.1"/><rect x="0" y="83" width="178" height="3" rx="1.5" fill="#23C8F5" opacity="0.55"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="5.6s" repeatCount="indefinite"/></rect><rect x="14" y="14" width="30" height="3.5" rx="1.8" fill="#23C8F5" style="transform-origin:14px 14px;animation:growX 1.1s ease-out 0.68s both"/><text x="14" y="39" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">ACTIVE / 98D</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">13</text></g></g></g>
+<text x="598" y="44" text-anchor="end" class="m" fill="#64829E" font-size="10.8">syncs on Actions</text>
+<g transform="translate(30 78)"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.35"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#0F1E35" stroke="#1C3554" stroke-width="1.1"/><rect x="14" y="14" width="28" height="3.5" rx="1.8" fill="#7CFFCB"/><text x="14" y="38" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">COMMITS · 1Y</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">—</text></g><g transform="translate(225 78)"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.35"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#0F1E35" stroke="#1C3554" stroke-width="1.1"/><rect x="14" y="14" width="28" height="3.5" rx="1.8" fill="#23C8F5"/><text x="14" y="38" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">PULL REQUESTS</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">—</text></g><g transform="translate(420 78)"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.35"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#0F1E35" stroke="#1C3554" stroke-width="1.1"/><rect x="14" y="14" width="28" height="3.5" rx="1.8" fill="#A78BFA"/><text x="14" y="38" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">ISSUES</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">—</text></g><g transform="translate(30 180)"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.35"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#0F1E35" stroke="#1C3554" stroke-width="1.1"/><rect x="14" y="14" width="28" height="3.5" rx="1.8" fill="#FBBF24"/><text x="14" y="38" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">STARS OWNED</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">—</text></g><g transform="translate(225 180)"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.35"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#0F1E35" stroke="#1C3554" stroke-width="1.1"/><rect x="14" y="14" width="28" height="3.5" rx="1.8" fill="#7CFFCB"/><text x="14" y="38" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">PUBLIC REPOS</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">—</text></g><g transform="translate(420 180)"><rect x="0" y="3" width="178" height="86" rx="12" fill="#020612" opacity="0.35"/><rect x="0" y="0" width="178" height="86" rx="12" fill="#0F1E35" stroke="#1C3554" stroke-width="1.1"/><rect x="14" y="14" width="28" height="3.5" rx="1.8" fill="#23C8F5"/><text x="14" y="38" class="m" fill="#8FAAC2" font-size="10.2" letter-spacing="0.9">ACTIVE / 98D</text><text x="14" y="70" class="m" fill="#F1FBF8" font-size="28" font-weight="800">—</text></g>
 </svg>

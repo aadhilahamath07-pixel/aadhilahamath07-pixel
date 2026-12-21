@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="302" height="104" viewBox="0 0 302 104" role="img" aria-label="Email: Send an email">
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="102" viewBox="0 0 302 102" role="img" aria-label="Email: Send an email">
 
 <defs>
   <linearGradient id="lnk_email_dark_bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#060D1A"/>
-    <stop offset="100%" stop-color="#0C182E"/>
+    <stop offset="100%" stop-color="#0B1629"/>
   </linearGradient>
   <linearGradient id="lnk_email_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.52"/>
-    <stop offset="50%" stop-color="#1E3B5C"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.46"/>
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#1C3554"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="lnk_email_dark_acc" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#7CFFCB"/>
@@ -21,84 +21,32 @@
     <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="lnk_email_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.075" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.06" stroke-width="1"/>
   </pattern>
   <clipPath id="lnk_email_dark_cardclip">
-    <rect x="1" y="1" width="300" height="102" rx="17"/>
+    <rect x="1" y="1" width="300" height="100" rx="17"/>
   </clipPath>
   <filter id="lnk_email_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="lnk_email_dark_soft" x="-40%" y="-40%" width="180%" height="180%">
-    <feGaussianBlur stdDeviation="16"/>
   </filter>
 </defs>
 <style>
   .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
   .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
-  .fb { transform-box: fill-box; transform-origin: center; }
-  @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  @keyframes riseUp {
-    0% { opacity: 0; transform: translateY(24px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes floatY {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-5px); }
-  }
-  @keyframes floatSoft {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-3.2px); }
-  }
-  @keyframes floatDeep {
-    0%, 100% { transform: translateY(2px); }
-    50% { transform: translateY(-6.5px); }
-  }
-  @keyframes driftUp {
-    0% { transform: translateY(18px); opacity: 0; }
-    20% { opacity: .75; }
-    80% { opacity: .55; }
-    100% { transform: translateY(-48px); opacity: 0; }
-  }
-  @keyframes flowDash {
-    from { stroke-dashoffset: 0; }
-    to { stroke-dashoffset: -160; }
-  }
-  @keyframes growX {
-    0% { transform: scaleX(0); opacity: .2; }
-    100% { transform: scaleX(1); opacity: 1; }
-  }
-  @keyframes shimmerBorder {
-    0%, 100% { opacity: .45; }
-    50% { opacity: .95; }
-  }
-  .rise { animation: riseUp .95s cubic-bezier(.16,1,.3,1) both; }
-  .flt { animation: floatY 5.8s ease-in-out infinite; }
-  .flts { animation: floatSoft 6.8s ease-in-out infinite; }
-  .fltd { animation: floatDeep 7.2s ease-in-out infinite; }
-  .flow { animation: flowDash 7s linear infinite; }
-  .shb { animation: shimmerBorder 4.6s ease-in-out infinite; }
+  @keyframes flowDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -180; } }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; }
   }
 </style>
-<rect x="0.75" y="0.75" width="300.5" height="102.5" rx="18" fill="url(#lnk_email_dark_bg)" stroke="url(#lnk_email_dark_bdr)" stroke-width="1.3"/>
-<rect x="1" y="1" width="300" height="102" rx="18" fill="url(#lnk_email_dark_grid)"/>
+<rect x="0.75" y="0.75" width="300.5" height="100.5" rx="18" fill="url(#lnk_email_dark_bg)" stroke="url(#lnk_email_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="300" height="100" rx="18" fill="url(#lnk_email_dark_grid)"/>
 
-<g clip-path="url(#lnk_email_dark_cardclip)">
-  <rect x="-120" y="0" width="120" height="104" fill="url(#lnk_email_dark_sheen)" opacity="0.45">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="520 0" dur="8.6s" begin="1.65s" repeatCount="indefinite"/>
-  </rect>
-</g>
-<g transform="translate(20 25)">
-  <g class="flts" style="animation-delay:1.65s">
-    <rect x="0" y="0" width="52" height="52" rx="13" fill="#10213A" stroke="#FBBF24" stroke-opacity="0.55"/>
-    <g transform="translate(26 26)" stroke="#FBBF24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-10" y="-7" width="20" height="14" rx="2"/><path d="M-9 -6l9 7 9-7"/></g>
-  </g>
-</g>
+<rect x="20" y="25" width="52" height="52" rx="13" fill="#0F1E35" stroke="#FBBF24" stroke-opacity="0.5"/>
+<g transform="translate(46 51)" stroke="#FBBF24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-10" y="-7" width="20" height="14" rx="2"/><path d="M-9 -6l9 7 9-7"/></g>
 <text x="88" y="47" class="m" fill="#F1FBF8" font-size="15.5" font-weight="700">Email</text>
 <text x="88" y="69" class="m" fill="#8FAAC2" font-size="11.5">Send an email</text>
-<text x="278" y="57" text-anchor="end" class="m" fill="#FBBF24" font-size="16" style="animation:floatSoft 3.8s ease-in-out 1.65s infinite">↗</text>
+<text x="278" y="56" text-anchor="end" class="m" fill="#FBBF24" font-size="16">↗</text>
 </svg>

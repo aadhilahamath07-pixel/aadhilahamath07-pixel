@@ -2,26 +2,26 @@
 
 <defs>
   <linearGradient id="cta_light_bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#FFFFFF"/>
-    <stop offset="100%" stop-color="#F1F6FB"/>
+    <stop offset="0%" stop-color="#FFF9FA"/>
+    <stop offset="100%" stop-color="#FFEBF0"/>
   </linearGradient>
   <linearGradient id="cta_light_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#059669" stop-opacity="0.48"/>
-    <stop offset="50%" stop-color="#C9D8E6"/>
-    <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#E11D48" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#F2B6C5"/>
+    <stop offset="100%" stop-color="#DB2777" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="cta_light_acc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#059669"/>
-    <stop offset="50%" stop-color="#0284C7"/>
-    <stop offset="100%" stop-color="#6D28D9"/>
+    <stop offset="0%" stop-color="#E11D48"/>
+    <stop offset="50%" stop-color="#F43F5E"/>
+    <stop offset="100%" stop-color="#DB2777"/>
   </linearGradient>
   <linearGradient id="cta_light_sheen" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
     <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="cta_light_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#0284C7" stroke-opacity="0.045" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#F43F5E" stroke-opacity="0.055" stroke-width="1"/>
   </pattern>
   <clipPath id="cta_light_cardclip">
     <rect x="1" y="1" width="1278" height="94" rx="17"/>
@@ -50,9 +50,9 @@
     <animateTransform attributeName="transform" type="translate" from="0 0" to="1680 0" dur="7s" repeatCount="indefinite"/>
   </rect>
 </g>
-<circle cx="52" cy="48" r="7" fill="#059669" style="animation:pulse 2.6s ease-in-out infinite"/>
-<text x="76" y="44" class="m" fill="#0C1B2A" font-size="16" font-weight="800" letter-spacing="1">LAUNCH INTERACTIVE 3D PORTFOLIO</text>
-<text x="76" y="66" class="m" fill="#4B6278" font-size="12">Orbit the 3D contribution city · inspect projects in WebGL · filter languages live · aadhilahamath07-pixel.github.io/aadhilahamath07-pixel</text>
-<rect x="1044" y="26" width="196" height="44" rx="11" fill="#EAF2F8" stroke="#059669" stroke-opacity="0.72" stroke-width="1.4"/>
-<text x="1142" y="53" text-anchor="middle" class="m" fill="#059669" font-size="13" font-weight="700" letter-spacing="0.8">OPEN 3D SITE ↗</text>
+<circle cx="52" cy="48" r="7" fill="#E11D48" style="animation:pulse 2.6s ease-in-out infinite"/>
+<text x="76" y="44" class="m" fill="#2E101B" font-size="16" font-weight="800" letter-spacing="1">LAUNCH INTERACTIVE 3D PORTFOLIO</text>
+<text x="76" y="66" class="m" fill="#704052" font-size="12">Glowing rose-pink WebGL showcase · orbit the 3D city · switch themes · aadhilahamath07-pixel.github.io/aadhilahamath07-pixel</text>
+<rect x="1044" y="26" width="196" height="44" rx="11" fill="#FFF0F4" stroke="#E11D48" stroke-opacity="0.72" stroke-width="1.4"/>
+<text x="1142" y="53" text-anchor="middle" class="m" fill="#E11D48" font-size="13" font-weight="700" letter-spacing="0.8">OPEN 3D SITE ↗</text>
 </svg>

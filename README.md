@@ -1,8 +1,8 @@
-<!-- Modular 3D dark/light card layout generated via scripts/generate_profile_cards.py -->
+<!-- Glowing light-red & pink 3D card layout generated via scripts/generate_profile_cards.py -->
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/header-dark.svg">
-  <img src="./assets/cards/header-light.svg" alt="Aadhil Ahamath — AI/ML Engineering student building small language models and local-first AI systems" width="100%">
+  <img src="./assets/cards/header-light.svg" alt="Aadhil Ahamath — AI/ML Engineering student in a glowing rose-pink 3D profile theme with portrait and orbital rings" width="100%">
 </picture>
 </p>
 
@@ -10,7 +10,7 @@
 <a href="https://aadhilahamath07-pixel.github.io/aadhilahamath07-pixel/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cta-3d-dark.svg">
-  <img src="./assets/cards/cta-3d-light.svg" alt="Launch interactive 3D WebGL portfolio: orbit the 3D contribution city, inspect projects, and filter languages live" width="100%">
+  <img src="./assets/cards/cta-3d-light.svg" alt="Launch interactive glowing rose-pink 3D WebGL portfolio: orbit the 3D contribution city, inspect projects, switch Rose or Blush theme, and filter languages live" width="100%">
 </picture>
 </a>
 </p>
@@ -18,39 +18,39 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/about-dark.svg">
-  <img src="./assets/cards/about-light.svg" alt="System profile as a git log: PythonMind, JARVIS, Al-Cu Welding ML, Legioners-Project, PSG College of Technology" width="100%">
+  <img src="./assets/cards/about-light.svg" alt="System profile as a glowing pink git log: PythonMind, JARVIS, Al-Cu Welding ML, Legioners-Project, PSG College of Technology" width="100%">
 </picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-dark.svg">
-  <img src="./assets/cards/stack-light.svg" alt="Technology toolkit: Python, C, Java, JavaScript, PyTorch, scikit-learn, Hugging Face, Ollama, FastAPI, React, HTML5, CSS3, Git, GitHub, VS Code, Actions" width="100%">
+  <img src="./assets/cards/stack-light.svg" alt="Technology toolkit in light-red and rose tones: Python, C, Java, JavaScript, PyTorch, scikit-learn, Hugging Face, Ollama, FastAPI, React, HTML5, CSS3, Git, GitHub, VS Code, Actions" width="100%">
 </picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stats-dark.svg">
-  <img src="./assets/cards/stats-light.svg" alt="Live GitHub statistics: commits, pull requests, issues, stars owned, public repositories, active days" width="49%">
+  <img src="./assets/cards/stats-light.svg" alt="Live GitHub signal in glowing rose-red tiles: commits, pull requests, issues, stars owned, public repositories, active days" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/languages-dark.svg">
-  <img src="./assets/cards/languages-light.svg" alt="Programming language breakdown by byte percentage across owned public repositories" width="49%">
+  <img src="./assets/cards/languages-light.svg" alt="Programming language breakdown with animated pink and coral radial rings by byte percentage" width="49%">
 </picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/streak-dark.svg">
-  <img src="./assets/cards/streak-light.svg" alt="3D isometric contribution skyline and live streak stats" width="100%">
+  <img src="./assets/cards/streak-light.svg" alt="3D isometric contribution skyline in glowing blush-pink and coral-red tones with live streak stats" width="100%">
 </picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/projects-heading-dark.svg">
-  <img src="./assets/cards/projects-heading-light.svg" alt="Featured Builds" width="100%">
+  <img src="./assets/cards/projects-heading-light.svg" alt="Featured Builds — clickable rose-themed project cards" width="100%">
 </picture>
 </p>
 

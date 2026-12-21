@@ -2,26 +2,26 @@
 
 <defs>
   <linearGradient id="prj2_dark_bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#060D1A"/>
-    <stop offset="100%" stop-color="#0B1629"/>
+    <stop offset="0%" stop-color="#1E1219"/>
+    <stop offset="100%" stop-color="#2C1824"/>
   </linearGradient>
   <linearGradient id="prj2_dark_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
-    <stop offset="50%" stop-color="#1C3554"/>
-    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#FF6B8B" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#68394F"/>
+    <stop offset="100%" stop-color="#F472B6" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="prj2_dark_acc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#7CFFCB"/>
-    <stop offset="50%" stop-color="#23C8F5"/>
-    <stop offset="100%" stop-color="#A78BFA"/>
+    <stop offset="0%" stop-color="#FF6B8B"/>
+    <stop offset="50%" stop-color="#FF9EB5"/>
+    <stop offset="100%" stop-color="#F472B6"/>
   </linearGradient>
   <linearGradient id="prj2_dark_sheen" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FFE5EC" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFE5EC" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#FFE5EC" stop-opacity="0"/>
   </linearGradient>
   <pattern id="prj2_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.06" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#FF8FA8" stroke-opacity="0.08" stroke-width="1"/>
   </pattern>
   <clipPath id="prj2_dark_cardclip">
     <rect x="1" y="1" width="626" height="212" rx="17"/>
@@ -44,14 +44,14 @@
 <rect x="0.75" y="0.75" width="626.5" height="212.5" rx="18" fill="url(#prj2_dark_bg)" stroke="url(#prj2_dark_bdr)" stroke-width="1.3"/>
 <rect x="1" y="1" width="626" height="212" rx="18" fill="url(#prj2_dark_grid)"/>
 
-<rect x="0.75" y="0.75" width="626.5" height="3.5" rx="1.8" fill="#23C8F5"/>
-<text x="28" y="42" class="m" fill="#23C8F5" font-size="11" font-weight="700" letter-spacing="1.4">02 / FULL-STACK CV</text>
-<text x="28" y="74" class="m" fill="#F1FBF8" font-size="22" font-weight="800">Legioners-Project</text>
-<text x="28" y="108" class="s" fill="#8FAAC2" font-size="13.8">YOLO pothole detection via FastAPI connected to</text>
-<text x="28" y="129" class="s" fill="#8FAAC2" font-size="13.8">a React/Vite inspection dashboard &amp; SQLite.</text>
-<g transform="translate(558 58)"><polygon points="24,-20 46,-8 46,16 24,28 2,16 2,-8" fill="#23C8F5" fill-opacity="0.16" stroke="#23C8F5" stroke-width="1.4"/><path d="M2,-8 L24,4 L46,-8 M24,4 L24,28" fill="none" stroke="#23C8F5" stroke-width="1.3"/></g>
-<line x1="28" y1="146" x2="600" y2="146" stroke="#1C3554" stroke-width="1" opacity="0.65"/>
-<circle cx="36" cy="171" r="4.8" fill="#23C8F5"/><text x="49" y="175" class="m" fill="#F1FBF8" font-size="12" font-weight="600">Python</text>
-<rect x="186" y="158" width="72" height="26" rx="7" fill="#0F1E35" stroke="#1C3554"/><text x="222.2" y="175" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">FastAPI</text><rect x="267.4" y="158" width="56" height="26" rx="7" fill="#0F1E35" stroke="#1C3554"/><text x="295.4" y="175" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">YOLO</text><rect x="332.4" y="158" width="58" height="26" rx="7" fill="#0F1E35" stroke="#1C3554"/><text x="361.4" y="175" text-anchor="middle" class="m" fill="#8FAAC2" font-size="11">React</text>
-<text x="598" y="175" text-anchor="end" class="m" fill="#23C8F5" font-size="11.5" font-weight="700">★ 1</text>
+<rect x="0.75" y="0.75" width="626.5" height="3.5" rx="1.8" fill="#FF9EB5"/>
+<text x="28" y="42" class="m" fill="#FF9EB5" font-size="11" font-weight="700" letter-spacing="1.4">02 / FULL-STACK CV</text>
+<text x="28" y="74" class="m" fill="#FFF4F7" font-size="22" font-weight="800">Legioners-Project</text>
+<text x="28" y="108" class="s" fill="#E3BBC8" font-size="13.8">YOLO pothole detection via FastAPI connected to</text>
+<text x="28" y="129" class="s" fill="#E3BBC8" font-size="13.8">a React/Vite inspection dashboard &amp; SQLite.</text>
+<g transform="translate(558 58)"><polygon points="24,-20 46,-8 46,16 24,28 2,16 2,-8" fill="#FF9EB5" fill-opacity="0.16" stroke="#FF9EB5" stroke-width="1.4"/><path d="M2,-8 L24,4 L46,-8 M24,4 L24,28" fill="none" stroke="#FF9EB5" stroke-width="1.3"/></g>
+<line x1="28" y1="146" x2="600" y2="146" stroke="#68394F" stroke-width="1" opacity="0.65"/>
+<circle cx="36" cy="171" r="4.8" fill="#FF9EB5"/><text x="49" y="175" class="m" fill="#FFF4F7" font-size="12" font-weight="600">Python</text>
+<rect x="186" y="158" width="72" height="26" rx="7" fill="#381F2D" stroke="#68394F"/><text x="222.2" y="175" text-anchor="middle" class="m" fill="#E3BBC8" font-size="11">FastAPI</text><rect x="267.4" y="158" width="56" height="26" rx="7" fill="#381F2D" stroke="#68394F"/><text x="295.4" y="175" text-anchor="middle" class="m" fill="#E3BBC8" font-size="11">YOLO</text><rect x="332.4" y="158" width="58" height="26" rx="7" fill="#381F2D" stroke="#68394F"/><text x="361.4" y="175" text-anchor="middle" class="m" fill="#E3BBC8" font-size="11">React</text>
+<text x="598" y="175" text-anchor="end" class="m" fill="#FF9EB5" font-size="11.5" font-weight="700">prototype</text>
 </svg>

@@ -35,26 +35,26 @@ DEFAULT_USER = "aadhilahamath07-pixel"
 PORTFOLIO_URL = "aadhilahamath07-pixel.github.io/aadhilahamath07-pixel"
 
 LANG_COLORS_DARK = {
-    "Python": "#7CFFCB",
-    "Jupyter Notebook": "#FBBF24",
-    "HTML": "#FB923C",
-    "JavaScript": "#FDE047",
-    "TypeScript": "#38BDF8",
-    "CSS": "#818CF8",
-    "C": "#23C8F5",
-    "Java": "#A78BFA",
-    "Other": "#64748B",
+    "Python": "#FF6B8B",
+    "Jupyter Notebook": "#FF9EB5",
+    "HTML": "#FF4D6D",
+    "JavaScript": "#F472B6",
+    "TypeScript": "#FB7185",
+    "CSS": "#FDA4AF",
+    "C": "#F9A8D4",
+    "Java": "#E879A9",
+    "Other": "#C895A6",
 }
 LANG_COLORS_LIGHT = {
-    "Python": "#059669",
-    "Jupyter Notebook": "#D97706",
-    "HTML": "#EA580C",
-    "JavaScript": "#CA8A04",
-    "TypeScript": "#0284C7",
-    "CSS": "#4F46E5",
-    "C": "#0891B2",
-    "Java": "#7C3AED",
-    "Other": "#64748B",
+    "Python": "#E11D48",
+    "Jupyter Notebook": "#F43F5E",
+    "HTML": "#BE123C",
+    "JavaScript": "#DB2777",
+    "TypeScript": "#EC4899",
+    "CSS": "#FB7185",
+    "C": "#9F1239",
+    "Java": "#C0267D",
+    "Other": "#9E6B7E",
 }
 SHORT_LANG = {"Jupyter Notebook": "Jupyter"}
 
@@ -70,60 +70,60 @@ PREVIEW_GRID = [
 
 THEMES = {
     "dark": {
-        "bg1": "#060D1A",
-        "bg2": "#0B1629",
-        "inner": "#0F1E35",
-        "pill_bg": "#0A192D",
-        "border": "#1C3554",
-        "text": "#F1FBF8",
-        "muted": "#8FAAC2",
-        "subtle": "#64829E",
-        "a1": "#7CFFCB",
-        "a2": "#23C8F5",
-        "a3": "#A78BFA",
-        "a4": "#FBBF24",
-        "track": "#152B44",
-        "grid_line": "#23C8F5",
-        "grid_op": "0.06",
-        "shadow_op": "0.35",
-        "shadow_col": "#020612",
-        "iso_stroke": "#04101B",
-        "sheen_col": "#FFFFFF",
-        "sheen_op": "0.14",
+        "bg1": "#1E1219",
+        "bg2": "#2C1824",
+        "inner": "#381F2D",
+        "pill_bg": "#311A27",
+        "border": "#68394F",
+        "text": "#FFF4F7",
+        "muted": "#E3BBC8",
+        "subtle": "#BA8B9C",
+        "a1": "#FF6B8B",
+        "a2": "#FF9EB5",
+        "a3": "#F472B6",
+        "a4": "#FF4D6D",
+        "track": "#4A2738",
+        "grid_line": "#FF8FA8",
+        "grid_op": "0.08",
+        "shadow_op": "0.32",
+        "shadow_col": "#13080E",
+        "iso_stroke": "#1C0E16",
+        "sheen_col": "#FFE5EC",
+        "sheen_op": "0.22",
         "lang_map": LANG_COLORS_DARK,
-        "bar_zero": ("#0E2434", "#081825", "#06121C", "#133146"),
-        "bar_low": ("#136F7D", "#0A4858", "#072E3E", "#0C6372"),
-        "bar_mid": ("#24BDB2", "#0A7982", "#08485B", "#15A7B4"),
-        "bar_hi": ("#59F5D2", "#0DAB9F", "#096577", "#23C8F5"),
-        "bar_top": ("#9DFFE2", "#14CCB2", "#0B8492", "#7CFFCB"),
+        "bar_zero": ("#4E293B", "#3B1D2C", "#2E1622", "#6A3A50"),
+        "bar_low": ("#B53E60", "#8A2B48", "#6B2038", "#D94D73"),
+        "bar_mid": ("#E85277", "#BC365A", "#952746", "#FF6B8B"),
+        "bar_hi": ("#FF7C9C", "#D95175", "#B53B5E", "#FF9EB5"),
+        "bar_top": ("#FFD1DC", "#FF8FA8", "#EB6385", "#FFE5EC"),
     },
     "light": {
-        "bg1": "#FFFFFF",
-        "bg2": "#F1F6FB",
-        "inner": "#EAF2F8",
-        "pill_bg": "#F8FBFE",
-        "border": "#C9D8E6",
-        "text": "#0C1B2A",
-        "muted": "#4B6278",
-        "subtle": "#6E8397",
-        "a1": "#059669",
-        "a2": "#0284C7",
-        "a3": "#6D28D9",
-        "a4": "#D97706",
-        "track": "#D6E3EE",
-        "grid_line": "#0284C7",
-        "grid_op": "0.045",
+        "bg1": "#FFF9FA",
+        "bg2": "#FFEBF0",
+        "inner": "#FFF0F4",
+        "pill_bg": "#FFFFFF",
+        "border": "#F2B6C5",
+        "text": "#2E101B",
+        "muted": "#704052",
+        "subtle": "#966376",
+        "a1": "#E11D48",
+        "a2": "#F43F5E",
+        "a3": "#DB2777",
+        "a4": "#FB7185",
+        "track": "#F9D0DA",
+        "grid_line": "#F43F5E",
+        "grid_op": "0.055",
         "shadow_op": "0.08",
-        "shadow_col": "#0F172A",
-        "iso_stroke": "#FFFFFF",
+        "shadow_col": "#4C0519",
+        "iso_stroke": "#FFF5F7",
         "sheen_col": "#FFFFFF",
-        "sheen_op": "0.42",
+        "sheen_op": "0.52",
         "lang_map": LANG_COLORS_LIGHT,
-        "bar_zero": ("#E6EEF5", "#D1DCE6", "#C2D0DC", "#B5C5D3"),
-        "bar_low": ("#8EEAD0", "#4BC7A8", "#35A88C", "#2E9A7F"),
-        "bar_mid": ("#38D3B4", "#12A88E", "#0C8671", "#059669"),
-        "bar_hi": ("#1BB5C9", "#088BA8", "#066B86", "#0284C7"),
-        "bar_top": ("#6D4CEB", "#5232C9", "#3E22A6", "#6D28D9"),
+        "bar_zero": ("#FADEE6", "#F2C6D2", "#E6B2C0", "#D99AA9"),
+        "bar_low": ("#FDB3C4", "#F48CA5", "#E4708C", "#E11D48"),
+        "bar_mid": ("#FB7185", "#E84D6B", "#CF3555", "#E11D48"),
+        "bar_hi": ("#F43F5E", "#D9264A", "#B8193B", "#BE123C"),
+        "bar_top": ("#EC4899", "#CE2C7D", "#AA1C64", "#DB2777"),
     },
 }
 
@@ -342,7 +342,7 @@ def export_portfolio_json(stats: dict, out_path: Path) -> None:
             {
                 "name": name,
                 "pct": pct,
-                "color": LANG_COLORS_DARK.get(name, "#23C8F5"),
+                "color": LANG_COLORS_DARK.get(name, "#FF9EB5"),
             }
             for name, pct in stats.get("languages", [])
         ],
@@ -493,7 +493,7 @@ def card_header(username: str, stats: dict, avatar_uri: str, theme_name: str, t:
 
   <g transform="rotate(-18)">
     <path d="M -138 0 A 138 40 0 0 0 138 0" fill="none" stroke="{t['a1']}" stroke-width="2.4" filter="url(#{uid}_glow)"/>
-    <circle r="4" fill="#FFFFFF" filter="url(#{uid}_glow)">
+    <circle r="4.2" fill="#FFF0F4" filter="url(#{uid}_glow)">
       <animateMotion dur="9s" repeatCount="indefinite" path="M -138 0 A 138 40 0 1 0 138 0 A 138 40 0 1 0 -138 0"/>
     </circle>
   </g>
@@ -928,7 +928,7 @@ def card_portfolio_cta(theme_name: str, t: dict) -> str:
 </g>
 <circle cx="52" cy="48" r="7" fill="{t['a1']}" style="animation:pulse 2.6s ease-in-out infinite"/>
 <text x="76" y="44" class="m" fill="{t['text']}" font-size="16" font-weight="800" letter-spacing="1">LAUNCH INTERACTIVE 3D PORTFOLIO</text>
-<text x="76" y="66" class="m" fill="{t['muted']}" font-size="12">Orbit the 3D contribution city · inspect projects in WebGL · filter languages live · {PORTFOLIO_URL}</text>
+<text x="76" y="66" class="m" fill="{t['muted']}" font-size="12">Glowing rose-pink WebGL showcase · orbit the 3D city · switch themes · {PORTFOLIO_URL}</text>
 <rect x="1044" y="26" width="196" height="44" rx="11" fill="{t['inner']}" stroke="{t['a1']}" stroke-opacity="0.72" stroke-width="1.4"/>
 <text x="1142" y="53" text-anchor="middle" class="m" fill="{t['a1']}" font-size="13" font-weight="700" letter-spacing="0.8">OPEN 3D SITE ↗</text>
 </svg>"""

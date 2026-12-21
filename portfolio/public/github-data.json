@@ -15,27 +15,27 @@
     {
       "name": "Python",
       "pct": 52.9,
-      "color": "#7CFFCB"
+      "color": "#FF6B8B"
     },
     {
       "name": "Jupyter Notebook",
       "pct": 23.9,
-      "color": "#FBBF24"
+      "color": "#FF9EB5"
     },
     {
       "name": "HTML",
       "pct": 15.1,
-      "color": "#FB923C"
+      "color": "#FF4D6D"
     },
     {
       "name": "JavaScript",
       "pct": 5.2,
-      "color": "#FDE047"
+      "color": "#F472B6"
     },
     {
       "name": "Other",
       "pct": 2.9,
-      "color": "#64748B"
+      "color": "#C895A6"
     }
   ],
   "calendar_weeks": [

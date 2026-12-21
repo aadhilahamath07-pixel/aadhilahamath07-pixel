@@ -2,26 +2,26 @@
 
 <defs>
   <linearGradient id="ftr_light_bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#FFFFFF"/>
-    <stop offset="100%" stop-color="#F1F6FB"/>
+    <stop offset="0%" stop-color="#FFF9FA"/>
+    <stop offset="100%" stop-color="#FFEBF0"/>
   </linearGradient>
   <linearGradient id="ftr_light_bdr" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#059669" stop-opacity="0.48"/>
-    <stop offset="50%" stop-color="#C9D8E6"/>
-    <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#E11D48" stop-opacity="0.48"/>
+    <stop offset="50%" stop-color="#F2B6C5"/>
+    <stop offset="100%" stop-color="#DB2777" stop-opacity="0.42"/>
   </linearGradient>
   <linearGradient id="ftr_light_acc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#059669"/>
-    <stop offset="50%" stop-color="#0284C7"/>
-    <stop offset="100%" stop-color="#6D28D9"/>
+    <stop offset="0%" stop-color="#E11D48"/>
+    <stop offset="50%" stop-color="#F43F5E"/>
+    <stop offset="100%" stop-color="#DB2777"/>
   </linearGradient>
   <linearGradient id="ftr_light_sheen" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
     <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <pattern id="ftr_light_grid" width="32" height="32" patternUnits="userSpaceOnUse">
-    <path d="M32 0H0V32" fill="none" stroke="#0284C7" stroke-opacity="0.045" stroke-width="1"/>
+    <path d="M32 0H0V32" fill="none" stroke="#F43F5E" stroke-opacity="0.055" stroke-width="1"/>
   </pattern>
   <clipPath id="ftr_light_cardclip">
     <rect x="1" y="1" width="1278" height="116" rx="17"/>
@@ -45,9 +45,9 @@
 <rect x="1" y="1" width="1278" height="116" rx="18" fill="url(#ftr_light_grid)"/>
 
 <rect x="0.75" y="113.25" width="1278.5" height="3.5" rx="1.8" fill="url(#ftr_light_acc)"/>
-<text x="48" y="54" class="m" fill="#059669" font-size="18" font-weight="700">$</text>
-<text x="72" y="54" class="m" fill="#0C1B2A" font-size="18" font-weight="700">git push origin main</text>
-<rect x="304" y="37" width="10" height="20" rx="2" fill="#059669" style="animation:blink 1.1s steps(1,end) infinite"/>
-<text x="48" y="84" class="m" fill="#4B6278" font-size="12.5">Everything up-to-date · open to learning, collaboration &amp; engineering discussions</text>
-<text x="1232" y="64" text-anchor="end" class="m" fill="#0284C7" font-size="12" font-weight="700" letter-spacing="1.6">LEARN DEEPLY · BUILD DELIBERATELY · VALIDATE CAREFULLY</text>
+<text x="48" y="54" class="m" fill="#E11D48" font-size="18" font-weight="700">$</text>
+<text x="72" y="54" class="m" fill="#2E101B" font-size="18" font-weight="700">git push origin main</text>
+<rect x="304" y="37" width="10" height="20" rx="2" fill="#E11D48" style="animation:blink 1.1s steps(1,end) infinite"/>
+<text x="48" y="84" class="m" fill="#704052" font-size="12.5">Everything up-to-date · open to learning, collaboration &amp; engineering discussions</text>
+<text x="1232" y="64" text-anchor="end" class="m" fill="#F43F5E" font-size="12" font-weight="700" letter-spacing="1.6">LEARN DEEPLY · BUILD DELIBERATELY · VALIDATE CAREFULLY</text>
 </svg>

@@ -7,7 +7,7 @@ const PROJECTS = [
     id: 'pythonmind',
     num: '01 / FLAGSHIP AI/ML',
     title: 'PythonMind',
-    color: '#7CFFCB',
+    color: '#FF6B8B',
     lang: 'Python',
     desc: 'A small language-model research project with a custom PyTorch decoder-only Transformer core, BPE tokenization, evaluation suite, and pretrained Qwen2.5-Coder-0.5B-Instruct Pro track.',
     flow: 'Dataset → Tokenizer → Transformer → Checkpoint → Generation → Evaluation',
@@ -21,7 +21,7 @@ const PROJECTS = [
     id: 'Legioners-Project',
     num: '02 / FULL-STACK CV',
     title: 'Legioners-Project',
-    color: '#23C8F5',
+    color: '#FF9EB5',
     lang: 'Python',
     desc: 'A road-inspection prototype connecting YOLO-based pothole detection and a FastAPI backend with a React/Vite inspection dashboard and SQLite records.',
     flow: 'Image → Detection API → Inspection Record → Prioritization → Dashboard',
@@ -34,7 +34,7 @@ const PROJECTS = [
     id: 'jarvis',
     num: '03 / ASSISTANT SYSTEMS',
     title: 'JARVIS',
-    color: '#A78BFA',
+    color: '#F472B6',
     lang: 'Python',
     desc: 'Private, local-first personal AI assistant under active development — provider-based Ollama intelligence layer, persistent memory, and optional voice interaction.',
     flow: 'User I/O → Orchestrator → Ollama LLM + Memory → Tools → Response',
@@ -47,7 +47,7 @@ const PROJECTS = [
     id: 'AlCu-Laser-Welding-ML',
     num: '04 / APPLIED RESEARCH',
     title: 'Al–Cu Welding ML',
-    color: '#FBBF24',
+    color: '#FF4D6D',
     lang: 'Jupyter Notebook',
     desc: 'Source-aware machine-learning workflow for aluminium–copper laser-welding data with provenance checks, target suitability analysis, and grouped validation.',
     flow: 'Literature → Provenance → Audit → Dataset → Grouped Eval → Limits',
@@ -60,7 +60,7 @@ const PROJECTS = [
     id: 'python-slm',
     num: '05 / COMPACT MODELS',
     title: 'PySLM',
-    color: '#5EEAD4',
+    color: '#FDA4AF',
     lang: 'Python',
     desc: 'Exploring compact decoder-only language models, pretrained comparisons, prompt design, and CPU-friendly Python inference workflows.',
     flow: 'Prompt → Compact Decoder → Validation → Comparison',
@@ -70,6 +70,63 @@ const PROJECTS = [
     localPos: [8.4, 0, 1.5],
   },
 ];
+
+const THEME_PALETTES = {
+  rose: {
+    label: 'Rose',
+    bg: '#24141d',
+    fog: '#24141d',
+    floor: '#2b1622',
+    gridA: '#ff7c9c',
+    gridB: '#51283c',
+    deck: '#321a27',
+    deckEdge: '#ff8fa8',
+    pedestal: '#351c29',
+    core: '#e84c73',
+    coreEmissive: '#ff6b8b',
+    wire: '#ffd1dc',
+    glass: '#ff8fa8',
+    rings: ['#ff6b8b', '#ff9eb5', '#ff4d6d'],
+    sat: '#fff3f6',
+    exposure: 1.22,
+    bars: ['#54293d', '#c43b62', '#ff6b8b', '#ffd1dc'],
+    langFallback: {
+      Python: '#ff6b8b',
+      'Jupyter Notebook': '#ff9eb5',
+      HTML: '#ff4d6d',
+      JavaScript: '#f472b6',
+      Other: '#c895a6',
+    },
+  },
+  blush: {
+    label: 'Blush',
+    bg: '#fff0f4',
+    fog: '#fff0f4',
+    floor: '#ffe4ec',
+    gridA: '#f43f5e',
+    gridB: '#f7c5d2',
+    deck: '#ffdce6',
+    deckEdge: '#e11d48',
+    pedestal: '#ffe5ec',
+    core: '#f43f5e',
+    coreEmissive: '#fb7185',
+    wire: '#e11d48',
+    glass: '#fda4af',
+    rings: ['#e11d48', '#f43f5e', '#db2777'],
+    sat: '#be123c',
+    exposure: 1.05,
+    bars: ['#f6ccd8', '#fb7185', '#f43f5e', '#e11d48'],
+    langFallback: {
+      Python: '#e11d48',
+      'Jupyter Notebook': '#f43f5e',
+      HTML: '#be123c',
+      JavaScript: '#db2777',
+      Other: '#9e6b7e',
+    },
+  },
+};
+
+let currentTheme = 'rose';
 
 // Spatial centers for the 4 cinematic zones
 const ZONES = {
@@ -91,17 +148,16 @@ const tooltipEl = document.getElementById('tooltip');
 const drawerEl = document.getElementById('drawer');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Renderer
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.18;
+renderer.toneMappingExposure = THEME_PALETTES[currentTheme].exposure;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color('#040814');
-scene.fog = new THREE.FogExp2('#040814', 0.0175);
+scene.background = new THREE.Color(THEME_PALETTES[currentTheme].bg);
+scene.fog = new THREE.FogExp2(THEME_PALETTES[currentTheme].fog, 0.0155);
 
 const camera = new THREE.PerspectiveCamera(44, window.innerWidth / window.innerHeight, 0.1, 220);
 camera.position.copy(CAM_PRESETS.overview.pos);
@@ -114,35 +170,37 @@ controls.minDistance = 4.5;
 controls.maxDistance = 42;
 controls.target.copy(CAM_PRESETS.overview.target);
 
-// Studio Lighting
-scene.add(new THREE.HemisphereLight('#a4d8ff', '#071022', 0.75));
-const keyLight = new THREE.DirectionalLight('#dffaf4', 1.65);
+// Warm Luminous Rose/Pink Studio Lighting
+const hemiLight = new THREE.HemisphereLight('#ffdce6', '#4a2033', 1.15);
+scene.add(hemiLight);
+
+const keyLight = new THREE.DirectionalLight('#fff1f5', 1.85);
 keyLight.position.set(16, 22, 18);
 scene.add(keyLight);
 
-const cyanRim = new THREE.PointLight('#23C8F5', 45, 55, 1.6);
-cyanRim.position.set(-14, 10, -8);
-scene.add(cyanRim);
+const pinkRim = new THREE.PointLight('#ff6b8b', 55, 65, 1.5);
+pinkRim.position.set(-14, 10, -8);
+scene.add(pinkRim);
 
-const emeraldGlow = new THREE.PointLight('#7CFFCB', 38, 46, 1.6);
-emeraldGlow.position.set(34, 8, 6);
-scene.add(emeraldGlow);
+const coralGlow = new THREE.PointLight('#ff4d6d', 48, 56, 1.5);
+coralGlow.position.set(34, 9, 8);
+scene.add(coralGlow);
 
-const violetFill = new THREE.PointLight('#A78BFA', 34, 46, 1.6);
-violetFill.position.set(0, 7, 36);
-scene.add(violetFill);
+const blushFill = new THREE.PointLight('#ff9eb5', 42, 56, 1.5);
+blushFill.position.set(0, 8, 36);
+scene.add(blushFill);
 
-// Global Subtle Starfield
+// Subtle Rose/Pearl Starfield
+const starPalette = ['#ff6b8b', '#ff9eb5', '#ffd1dc', '#f472b6'];
 {
-  const count = 1600;
+  const count = 1400;
   const pos = new Float32Array(count * 3);
   const cols = new Float32Array(count * 3);
-  const palette = [new THREE.Color('#7CFFCB'), new THREE.Color('#23C8F5'), new THREE.Color('#A78BFA'), new THREE.Color('#d8eefb')];
   for (let i = 0; i < count; i++) {
     pos[i * 3] = (Math.random() - 0.5) * 180;
     pos[i * 3 + 1] = Math.random() * 68 - 10;
     pos[i * 3 + 2] = (Math.random() - 0.5) * 180;
-    const c = palette[i % palette.length];
+    const c = new THREE.Color(starPalette[i % starPalette.length]);
     cols[i * 3] = c.r;
     cols[i * 3 + 1] = c.g;
     cols[i * 3 + 2] = c.b;
@@ -150,105 +208,115 @@ scene.add(violetFill);
   const sGeo = new THREE.BufferGeometry();
   sGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   sGeo.setAttribute('color', new THREE.BufferAttribute(cols, 3));
-  const sMat = new THREE.PointsMaterial({ size: 0.22, vertexColors: true, transparent: true, opacity: 0.72, depthWrite: false });
-  const stars = new THREE.Points(sGeo, sMat);
-  scene.add(stars);
+  const sMat = new THREE.PointsMaterial({ size: 0.24, vertexColors: true, transparent: true, opacity: 0.72, depthWrite: false });
+  scene.add(new THREE.Points(sGeo, sMat));
 }
 
-// Expansive Reflective Floor Grid
-const floorPlane = new THREE.Mesh(
-  new THREE.PlaneGeometry(240, 240),
-  new THREE.MeshStandardMaterial({ color: '#050b18', metalness: 0.85, roughness: 0.32 })
-);
+// Reflective Floor Grid
+const floorPlaneMat = new THREE.MeshStandardMaterial({
+  color: THEME_PALETTES[currentTheme].floor,
+  metalness: 0.58,
+  roughness: 0.42,
+});
+const floorPlane = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), floorPlaneMat);
 floorPlane.rotation.x = -Math.PI / 2;
 floorPlane.position.y = -2.2;
 scene.add(floorPlane);
 
-const floorGrid = new THREE.GridHelper(180, 90, '#1e4b66', '#0d2236');
+let floorGrid = new THREE.GridHelper(180, 90, THEME_PALETTES[currentTheme].gridA, THEME_PALETTES[currentTheme].gridB);
 floorGrid.position.y = -2.18;
 floorGrid.material.transparent = true;
-floorGrid.material.opacity = 0.55;
+floorGrid.material.opacity = 0.5;
 scene.add(floorGrid);
 
-// ==================== ZONE 1: OVERVIEW NEURAL CORE ====================
+// ==================== ZONE 1: OVERVIEW GLOWING ROSE NEURAL CORE ====================
 const coreGroup = new THREE.Group();
 coreGroup.position.set(2.4, 0.75, 0);
 scene.add(coreGroup);
 
-const innerCore = new THREE.Mesh(
-  new THREE.IcosahedronGeometry(1.18, 2),
-  new THREE.MeshStandardMaterial({
-    color: '#0e6d7e',
-    emissive: '#1ee6c2',
-    emissiveIntensity: 0.85,
-    metalness: 0.4,
-    roughness: 0.2,
-    transparent: true,
-    opacity: 0.9,
-  })
-);
+const innerCoreMat = new THREE.MeshStandardMaterial({
+  color: THEME_PALETTES[currentTheme].core,
+  emissive: THEME_PALETTES[currentTheme].coreEmissive,
+  emissiveIntensity: 0.95,
+  metalness: 0.32,
+  roughness: 0.18,
+  transparent: true,
+  opacity: 0.92,
+});
+const innerCore = new THREE.Mesh(new THREE.IcosahedronGeometry(1.18, 2), innerCoreMat);
 coreGroup.add(innerCore);
 
-const wireShell = new THREE.Mesh(
-  new THREE.IcosahedronGeometry(1.62, 2),
-  new THREE.MeshBasicMaterial({ color: '#7CFFCB', wireframe: true, transparent: true, opacity: 0.28 })
-);
+const wireShellMat = new THREE.MeshBasicMaterial({
+  color: THEME_PALETTES[currentTheme].wire,
+  wireframe: true,
+  transparent: true,
+  opacity: 0.34,
+});
+const wireShell = new THREE.Mesh(new THREE.IcosahedronGeometry(1.62, 2), wireShellMat);
 coreGroup.add(wireShell);
 
-const glassShell = new THREE.Mesh(
-  new THREE.SphereGeometry(1.88, 36, 36),
-  new THREE.MeshPhysicalMaterial({
-    color: '#23C8F5',
-    roughness: 0.14,
-    metalness: 0.1,
-    transmission: 0.72,
-    transparent: true,
-    opacity: 0.28,
-    thickness: 0.8,
-  })
-);
+const glassShellMat = new THREE.MeshPhysicalMaterial({
+  color: THEME_PALETTES[currentTheme].glass,
+  roughness: 0.14,
+  metalness: 0.08,
+  transmission: 0.72,
+  transparent: true,
+  opacity: 0.32,
+  thickness: 0.85,
+});
+const glassShell = new THREE.Mesh(new THREE.SphereGeometry(1.88, 36, 36), glassShellMat);
 coreGroup.add(glassShell);
 
 const orbitRings = [];
+const orbitMats = [];
+const satMats = [];
 const ringSpecs = [
-  { r: 2.55, tube: 0.032, col: '#7CFFCB', tilt: [Math.PI * 0.42, 0.22, 0] },
-  { r: 2.95, tube: 0.026, col: '#23C8F5', tilt: [-Math.PI * 0.36, 0.48, 0.2] },
-  { r: 3.35, tube: 0.02, col: '#A78BFA', tilt: [Math.PI * 0.28, -0.4, 0.3] },
+  { r: 2.55, tube: 0.036, tilt: [Math.PI * 0.42, 0.22, 0] },
+  { r: 2.95, tube: 0.028, tilt: [-Math.PI * 0.36, 0.48, 0.2] },
+  { r: 3.35, tube: 0.022, tilt: [Math.PI * 0.28, -0.4, 0.3] },
 ];
-for (const spec of ringSpecs) {
+ringSpecs.forEach((spec, idx) => {
+  const col = THEME_PALETTES[currentTheme].rings[idx];
   const pivot = new THREE.Group();
   pivot.rotation.set(spec.tilt[0], spec.tilt[1], spec.tilt[2]);
-  const mesh = new THREE.Mesh(
-    new THREE.TorusGeometry(spec.r, spec.tube, 16, 110),
-    new THREE.MeshStandardMaterial({ color: spec.col, emissive: spec.col, emissiveIntensity: 0.65, metalness: 0.8, roughness: 0.2 })
-  );
-  pivot.add(mesh);
-  const sat = new THREE.Mesh(
-    new THREE.SphereGeometry(0.11, 16, 16),
-    new THREE.MeshBasicMaterial({ color: '#ffffff' })
-  );
+  const rMat = new THREE.MeshStandardMaterial({
+    color: col,
+    emissive: col,
+    emissiveIntensity: 0.75,
+    metalness: 0.62,
+    roughness: 0.22,
+  });
+  pivot.add(new THREE.Mesh(new THREE.TorusGeometry(spec.r, spec.tube, 16, 110), rMat));
+  const sMat = new THREE.MeshBasicMaterial({ color: THEME_PALETTES[currentTheme].sat });
+  const sat = new THREE.Mesh(new THREE.SphereGeometry(0.115, 16, 16), sMat);
   sat.position.set(spec.r, 0, 0);
   pivot.add(sat);
   coreGroup.add(pivot);
   orbitRings.push(pivot);
-}
+  orbitMats.push(rMat);
+  satMats.push(sMat);
+});
 
 // ==================== ZONE 2: INTERACTIVE 3D CONTRIBUTION CITY ====================
 const cityGroup = new THREE.Group();
 cityGroup.position.copy(ZONES.city);
 scene.add(cityGroup);
 
-const cityDeck = new THREE.Mesh(
-  new THREE.BoxGeometry(20.6, 0.36, 7.6),
-  new THREE.MeshStandardMaterial({ color: '#091526', metalness: 0.72, roughness: 0.34 })
-);
+const cityDeckMat = new THREE.MeshStandardMaterial({
+  color: THEME_PALETTES[currentTheme].deck,
+  metalness: 0.55,
+  roughness: 0.38,
+});
+const cityDeck = new THREE.Mesh(new THREE.BoxGeometry(20.6, 0.36, 7.6), cityDeckMat);
 cityDeck.position.y = -0.18;
 cityGroup.add(cityDeck);
 
-const deckEdge = new THREE.LineSegments(
-  new THREE.EdgesGeometry(new THREE.BoxGeometry(20.65, 0.38, 7.65)),
-  new THREE.LineBasicMaterial({ color: '#23C8F5', transparent: true, opacity: 0.45 })
-);
+const deckEdgeMat = new THREE.LineBasicMaterial({
+  color: THEME_PALETTES[currentTheme].deckEdge,
+  transparent: true,
+  opacity: 0.55,
+});
+const deckEdge = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(20.65, 0.38, 7.65)), deckEdgeMat);
 deckEdge.position.y = -0.18;
 cityGroup.add(deckEdge);
 
@@ -256,14 +324,14 @@ const cityBars = [];
 const barGeo = new THREE.BoxGeometry(0.6, 1, 0.6);
 
 function colorForRatio(r) {
-  if (r <= 0.001) return new THREE.Color('#0f2638');
-  if (r < 0.3) return new THREE.Color('#0a7b89');
-  if (r < 0.6) return new THREE.Color('#12c5b2');
-  return new THREE.Color('#7CFFCB');
+  const pal = THEME_PALETTES[currentTheme].bars;
+  if (r <= 0.001) return new THREE.Color(pal[0]);
+  if (r < 0.3) return new THREE.Color(pal[1]);
+  if (r < 0.6) return new THREE.Color(pal[2]);
+  return new THREE.Color(pal[3]);
 }
 
 function buildContributionCity(weeks) {
-  // Clear prior bars if reloaded
   for (const b of cityBars) cityGroup.remove(b);
   cityBars.length = 0;
 
@@ -294,9 +362,9 @@ function buildContributionCity(weeks) {
       const mat = new THREE.MeshStandardMaterial({
         color: col,
         emissive: col,
-        emissiveIntensity: cnt === 0 ? 0.05 : 0.3 + ratio * 0.45,
-        metalness: 0.45,
-        roughness: 0.28,
+        emissiveIntensity: cnt === 0 ? 0.06 : 0.34 + ratio * 0.5,
+        metalness: 0.38,
+        roughness: 0.25,
       });
       const mesh = new THREE.Mesh(barGeo, mat);
       mesh.position.set(startX + c * stepX, targetH / 2, startZ + r * stepZ);
@@ -305,6 +373,7 @@ function buildContributionCity(weeks) {
         kind: 'cityBar',
         date: dayObj.date,
         count: cnt,
+        ratio,
         targetH,
         baseEmissive: mat.emissiveIntensity,
         delay: c * 0.03 + r * 0.02,
@@ -322,6 +391,7 @@ scene.add(projectsGroup);
 
 const projectSculptures = [];
 const projectHitboxes = [];
+const pedestalMats = [];
 
 function createSculpture(kind, hex) {
   const g = new THREE.Group();
@@ -329,26 +399,26 @@ function createSculpture(kind, hex) {
   const matSolid = new THREE.MeshStandardMaterial({
     color: c,
     emissive: c,
-    emissiveIntensity: 0.28,
-    metalness: 0.55,
-    roughness: 0.25,
+    emissiveIntensity: 0.36,
+    metalness: 0.45,
+    roughness: 0.22,
     transparent: true,
-    opacity: 0.86,
+    opacity: 0.88,
   });
-  const matWire = new THREE.MeshBasicMaterial({ color: c, wireframe: true, transparent: true, opacity: 0.55 });
+  const matWire = new THREE.MeshBasicMaterial({ color: c, wireframe: true, transparent: true, opacity: 0.62 });
 
-  // Pedestal disc
-  const base = new THREE.Mesh(
-    new THREE.CylinderGeometry(1.72, 1.92, 0.24, 32),
-    new THREE.MeshStandardMaterial({ color: '#0a182b', metalness: 0.72, roughness: 0.32 })
-  );
+  const baseMat = new THREE.MeshStandardMaterial({
+    color: THEME_PALETTES[currentTheme].pedestal,
+    metalness: 0.55,
+    roughness: 0.36,
+  });
+  pedestalMats.push(baseMat);
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(1.72, 1.92, 0.24, 32), baseMat);
   base.position.y = -0.12;
   g.add(base);
 
-  const rim = new THREE.Mesh(
-    new THREE.TorusGeometry(1.72, 0.028, 12, 64),
-    new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.72 })
-  );
+  const rimMat = new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.78 });
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(1.72, 0.032, 12, 64), rimMat);
   rim.rotation.x = Math.PI / 2;
   rim.position.y = 0.01;
   g.add(rim);
@@ -363,10 +433,17 @@ function createSculpture(kind, hex) {
       slab.position.y = (i - 1.5) * 0.56;
       hero.add(slab);
     }
-    const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 2.5, 16), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.55 }));
-    hero.add(beam);
+    hero.add(
+      new THREE.Mesh(
+        new THREE.CylinderGeometry(0.08, 0.08, 2.5, 16),
+        new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.6 })
+      )
+    );
   } else if (kind === 'box') {
-    const road = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.16, 1.5), new THREE.MeshStandardMaterial({ color: '#13283d', metalness: 0.6, roughness: 0.4 }));
+    const road = new THREE.Mesh(
+      new THREE.BoxGeometry(2.3, 0.16, 1.5),
+      new THREE.MeshStandardMaterial({ color: '#452336', metalness: 0.5, roughness: 0.42 })
+    );
     road.position.y = -0.65;
     hero.add(road);
     const bbox = new THREE.Mesh(new THREE.BoxGeometry(1.25, 1.1, 1.05), matWire);
@@ -376,9 +453,8 @@ function createSculpture(kind, hex) {
     dash.position.set(0.72, 0.1, -0.2);
     hero.add(dash);
   } else if (kind === 'hub') {
-    const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.72, 0), matSolid);
-    hero.add(core);
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.32, 0.025, 12, 64), matWire);
+    hero.add(new THREE.Mesh(new THREE.OctahedronGeometry(0.72, 0), matSolid));
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.32, 0.028, 12, 64), matWire);
     ring.rotation.x = Math.PI * 0.36;
     hero.add(ring);
     for (let i = 0; i < 4; i++) {
@@ -405,6 +481,7 @@ function createSculpture(kind, hex) {
   }
 
   g.userData.hero = hero;
+  g.userData.rimMat = rimMat;
   return g;
 }
 
@@ -414,26 +491,25 @@ for (const proj of PROJECTS) {
   projectsGroup.add(sc);
   projectSculptures.push({ proj, group: sc });
 
-  // Invisible generous click hitbox
   const hit = new THREE.Mesh(
     new THREE.CylinderGeometry(1.9, 1.9, 3.6, 16),
     new THREE.MeshBasicMaterial({ visible: false })
   );
   hit.position.set(proj.localPos[0], 1.5, proj.localPos[2]);
-  hit.userData = { kind: 'project', proj };
+  hit.userData = { kind: 'project', proj, sculpture: sc };
   projectsGroup.add(hit);
   projectHitboxes.push(hit);
 }
 
-// Subtle connecting laser paths linking the archipelago
 {
   const pts = PROJECTS.map((p) => new THREE.Vector3(p.localPos[0], 0.05, p.localPos[2]));
   const curve = new THREE.CatmullRomCurve3(pts);
-  const line = new THREE.Line(
-    new THREE.BufferGeometry().setFromPoints(curve.getPoints(80)),
-    new THREE.LineBasicMaterial({ color: '#7CFFCB', transparent: true, opacity: 0.35 })
+  projectsGroup.add(
+    new THREE.Line(
+      new THREE.BufferGeometry().setFromPoints(curve.getPoints(80)),
+      new THREE.LineBasicMaterial({ color: '#ff8fa8', transparent: true, opacity: 0.45 })
+    )
   );
-  projectsGroup.add(line);
 }
 
 // ==================== ZONE 4: INTERACTIVE 3D LANGUAGE RINGS ====================
@@ -449,34 +525,88 @@ function buildLanguageRings(langs) {
   langMeshes.length = 0;
 
   const list = langs && langs.length ? langs.slice(0, 5) : [
-    { name: 'Python', pct: 50, color: '#7CFFCB' },
-    { name: 'Jupyter Notebook', pct: 24, color: '#FBBF24' },
-    { name: 'HTML', pct: 15, color: '#FB923C' },
-    { name: 'JavaScript', pct: 6, color: '#FDE047' },
+    { name: 'Python', pct: 52.9, color: '#ff6b8b' },
+    { name: 'Jupyter Notebook', pct: 23.9, color: '#ff9eb5' },
+    { name: 'HTML', pct: 15.1, color: '#ff4d6d' },
+    { name: 'JavaScript', pct: 5.2, color: '#f472b6' },
   ];
 
   list.forEach((lg, i) => {
     const r = 3.2 - i * 0.52;
     const pct = lg.pct == null ? Math.max(12, 65 - i * 14) : lg.pct;
     const arc = Math.max(0.28, Math.min(Math.PI * 1.92, (pct / 100) * Math.PI * 2));
-    const col = new THREE.Color(lg.color || '#23C8F5');
+    const colHex = THEME_PALETTES[currentTheme].langFallback[lg.name] || lg.color || '#ff6b8b';
+    const col = new THREE.Color(colHex);
     const mat = new THREE.MeshStandardMaterial({
       color: col,
       emissive: col,
-      emissiveIntensity: 0.45,
-      metalness: 0.65,
+      emissiveIntensity: 0.52,
+      metalness: 0.52,
       roughness: 0.22,
       transparent: true,
-      opacity: 0.92,
+      opacity: 0.94,
     });
     const mesh = new THREE.Mesh(new THREE.TorusGeometry(r, 0.14, 18, 96, arc), mat);
     mesh.rotation.x = Math.PI * 0.34;
     mesh.rotation.z = i * 0.4;
     mesh.userData = { kind: 'langRing', lang: lg };
     langGroup.add(mesh);
-    langMeshes.push({ lang: lg, mesh, baseEmissive: 0.45 });
+    langMeshes.push({ lang: lg, mesh, baseEmissive: 0.52 });
   });
 }
+
+// ==================== THEME SWITCHER (ROSE ↔ BLUSH) ====================
+let githubData = null;
+
+function applyTheme(themeKey) {
+  currentTheme = themeKey;
+  const pal = THEME_PALETTES[themeKey];
+  document.body.classList.toggle('theme-blush', themeKey === 'blush');
+  document.getElementById('theme-label').textContent = pal.label;
+
+  renderer.toneMappingExposure = pal.exposure;
+  scene.background = new THREE.Color(pal.bg);
+  scene.fog.color.set(pal.fog);
+  floorPlaneMat.color.set(pal.floor);
+
+  scene.remove(floorGrid);
+  floorGrid = new THREE.GridHelper(180, 90, pal.gridA, pal.gridB);
+  floorGrid.position.y = -2.18;
+  floorGrid.material.transparent = true;
+  floorGrid.material.opacity = themeKey === 'blush' ? 0.6 : 0.48;
+  scene.add(floorGrid);
+
+  innerCoreMat.color.set(pal.core);
+  innerCoreMat.emissive.set(pal.coreEmissive);
+  wireShellMat.color.set(pal.wire);
+  glassShellMat.color.set(pal.glass);
+  orbitMats.forEach((m, i) => {
+    m.color.set(pal.rings[i]);
+    m.emissive.set(pal.rings[i]);
+  });
+  satMats.forEach((m) => m.color.set(pal.sat));
+
+  cityDeckMat.color.set(pal.deck);
+  deckEdgeMat.color.set(pal.deckEdge);
+  pedestalMats.forEach((m) => m.color.set(pal.pedestal));
+
+  for (const bar of cityBars) {
+    const col = colorForRatio(bar.userData.ratio);
+    bar.material.color.copy(col);
+    bar.material.emissive.copy(col);
+  }
+
+  for (const item of langMeshes) {
+    const colHex = pal.langFallback[item.lang.name] || item.lang.color || pal.rings[0];
+    item.mesh.material.color.set(colHex);
+    item.mesh.material.emissive.set(colHex);
+  }
+  populateLanguageList(githubData?.languages);
+}
+
+document.getElementById('theme-toggle').addEventListener('click', () => {
+  applyTheme(currentTheme === 'rose' ? 'blush' : 'rose');
+});
 
 // ==================== CAMERA TRANSITIONS ====================
 let currentView = 'overview';
@@ -514,8 +644,6 @@ document.querySelectorAll('[data-goto]').forEach((btn) => {
 });
 
 // ==================== INSPECTOR DRAWER ====================
-let githubData = null;
-
 function openProject(proj) {
   setView('projects');
   const worldPos = new THREE.Vector3(
@@ -523,7 +651,11 @@ function openProject(proj) {
     1.55,
     ZONES.projects.z + proj.localPos[2]
   );
-  glideCamera(new THREE.Vector3(worldPos.x - 1.2, 3.8, worldPos.z + 6.4), new THREE.Vector3(worldPos.x + 1.0, 1.5, worldPos.z), 0.95);
+  glideCamera(
+    new THREE.Vector3(worldPos.x - 1.2, 3.8, worldPos.z + 6.4),
+    new THREE.Vector3(worldPos.x + 1.0, 1.5, worldPos.z),
+    0.95
+  );
 
   document.querySelectorAll('.p-pill').forEach((el) => el.classList.toggle('active', el.dataset.id === proj.id));
 
@@ -534,8 +666,7 @@ function openProject(proj) {
   document.getElementById('d-desc').textContent = proj.desc;
   document.getElementById('d-flow').textContent = proj.flow;
 
-  const tagsEl = document.getElementById('d-tags');
-  tagsEl.innerHTML = proj.tags.map((t) => `<span class="d-tag">${t}</span>`).join('');
+  document.getElementById('d-tags').innerHTML = proj.tags.map((t) => `<span class="d-tag">${t}</span>`).join('');
 
   const metaParts = [proj.lang];
   if (liveRepo && typeof liveRepo.stars === 'number') metaParts.push(`★ ${liveRepo.stars} stars`);
@@ -560,7 +691,6 @@ function closeDrawer() {
 }
 document.getElementById('drawer-close').addEventListener('click', closeDrawer);
 
-// Build project pills
 const pillsEl = document.getElementById('project-pills');
 for (const proj of PROJECTS) {
   const b = document.createElement('button');
@@ -581,7 +711,7 @@ function highlightLanguage(name) {
   for (const item of langMeshes) {
     const isHit = !activeLangName || item.lang.name === activeLangName;
     item.mesh.material.opacity = isHit ? 0.96 : 0.22;
-    item.mesh.material.emissiveIntensity = isHit && activeLangName ? 0.95 : item.baseEmissive;
+    item.mesh.material.emissiveIntensity = isHit && activeLangName ? 1.05 : item.baseEmissive;
   }
   const matchEl = document.getElementById('lang-matches');
   if (!activeLangName) {
@@ -597,17 +727,20 @@ function highlightLanguage(name) {
 function populateLanguageList(langs) {
   const listEl = document.getElementById('lang-list');
   listEl.innerHTML = '';
+  const pal = THEME_PALETTES[currentTheme].langFallback;
   const src = langs && langs.length ? langs.slice(0, 5) : [
-    { name: 'Python', pct: null, color: '#7CFFCB' },
-    { name: 'Jupyter Notebook', pct: null, color: '#FBBF24' },
-    { name: 'HTML', pct: null, color: '#FB923C' },
-    { name: 'JavaScript', pct: null, color: '#FDE047' },
+    { name: 'Python', pct: null },
+    { name: 'Jupyter Notebook', pct: null },
+    { name: 'HTML', pct: null },
+    { name: 'JavaScript', pct: null },
   ];
   for (const lg of src) {
     const btn = document.createElement('button');
     btn.className = 'lang-row';
     btn.dataset.lang = lg.name;
-    btn.style.setProperty('--lc', lg.color || '#23C8F5');
+    btn.classList.toggle('active', activeLangName === lg.name);
+    const colHex = pal[lg.name] || lg.color || '#ff6b8b';
+    btn.style.setProperty('--lc', colHex);
     const disp = lg.name === 'Jupyter Notebook' ? 'Jupyter' : lg.name;
     const pctTxt = lg.pct != null ? `${lg.pct.toFixed(1)}%` : '—';
     const w = lg.pct != null ? Math.max(4, lg.pct) : 0;
@@ -649,6 +782,7 @@ initData();
 const raycaster = new THREE.Raycaster();
 const pointer = new THREE.Vector2(-10, -10);
 let hoveredBar = null;
+let hoveredSculpture = null;
 let pointerClient = { x: 0, y: 0 };
 let tiltTarget = { x: 0, y: 0 };
 let tiltCur = { x: 0, y: 0 };
@@ -659,8 +793,8 @@ window.addEventListener('pointermove', (e) => {
   pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
   pointerClient.x = e.clientX;
   pointerClient.y = e.clientY;
-  tiltTarget.x = -pointer.y * 3.2;
-  tiltTarget.y = pointer.x * 3.6;
+  tiltTarget.x = -pointer.y * 3.0;
+  tiltTarget.y = pointer.x * 3.4;
 });
 
 window.addEventListener('click', (e) => {
@@ -691,7 +825,6 @@ function animate() {
   const dt = Math.min(clock.getDelta(), 0.05);
   const t = clock.elapsedTime;
 
-  // Smooth cinematic camera glide
   if (transition) {
     transition.t += dt / transition.dur;
     const p = Math.min(1, transition.t);
@@ -703,7 +836,6 @@ function animate() {
 
   controls.update();
 
-  // Gentle steady animations ONLY on 3D geometry (zero text shaking!)
   if (!reducedMotion) {
     innerCore.rotation.y = t * 0.22;
     wireShell.rotation.y = -t * 0.14;
@@ -713,25 +845,21 @@ function animate() {
     orbitRings[2].rotation.z = t * 0.15;
 
     for (let i = 0; i < projectSculptures.length; i++) {
-      const h = projectSculptures[i].group.userData.hero;
-      h.rotation.y = t * 0.24 + i * 0.8;
+      projectSculptures[i].group.userData.hero.rotation.y = t * 0.24 + i * 0.8;
     }
 
     for (let i = 0; i < langMeshes.length; i++) {
       langMeshes[i].mesh.rotation.z += dt * (i % 2 === 0 ? 0.12 : -0.1);
     }
 
-    // Smooth one-time rise of 3D Contribution City towers
     for (const bar of cityBars) {
-      const ud = bar.userData;
-      const targetScale = ud.targetH;
-      if (Math.abs(bar.scale.y - targetScale) > 0.005 && t > ud.delay) {
+      const targetScale = bar.userData.targetH;
+      if (Math.abs(bar.scale.y - targetScale) > 0.005 && t > bar.userData.delay) {
         bar.scale.y += (targetScale - bar.scale.y) * Math.min(1, dt * 4.5);
         bar.position.y = bar.scale.y / 2;
       }
     }
 
-    // Silky damped mouse-tilt on overview portrait card
     if (tiltCard && currentView === 'overview') {
       tiltCur.x += (tiltTarget.x - tiltCur.x) * 0.06;
       tiltCur.y += (tiltTarget.y - tiltCur.y) * 0.06;
@@ -744,35 +872,51 @@ function animate() {
     }
   }
 
-  // Raycast hover tooltips
+  // Interactive Hover Tooltips across City, Projects, and Languages
   raycaster.setFromCamera(pointer, camera);
-  const cityHits = currentView === 'city' ? raycaster.intersectObjects(cityBars, false) : [];
-  if (hoveredBar && (!cityHits.length || cityHits[0].object !== hoveredBar)) {
+  if (hoveredBar) {
     hoveredBar.material.emissiveIntensity = hoveredBar.userData.baseEmissive;
     hoveredBar = null;
   }
+  if (hoveredSculpture) {
+    hoveredSculpture.userData.rimMat.opacity = 0.78;
+    hoveredSculpture = null;
+  }
+
+  const cityHits = currentView === 'city' ? raycaster.intersectObjects(cityBars, false) : [];
+  const pHits = currentView === 'projects' ? raycaster.intersectObjects(projectHitboxes, false) : [];
+  const lHits = currentView === 'languages' ? raycaster.intersectObjects(langMeshes.map((m) => m.mesh), false) : [];
+
   if (cityHits.length) {
     hoveredBar = cityHits[0].object;
-    hoveredBar.material.emissiveIntensity = 1.25;
+    hoveredBar.material.emissiveIntensity = 1.4;
     const { date, count } = hoveredBar.userData;
     tooltipEl.textContent = `${date}  ·  ${count} ${count === 1 ? 'commit' : 'commits'}`;
     tooltipEl.style.left = `${pointerClient.x + 14}px`;
     tooltipEl.style.top = `${pointerClient.y - 34}px`;
     tooltipEl.classList.remove('hidden');
     canvas.style.cursor = 'pointer';
+  } else if (pHits.length) {
+    const { proj, sculpture } = pHits[0].object.userData;
+    hoveredSculpture = sculpture;
+    sculpture.userData.rimMat.opacity = 1;
+    tooltipEl.textContent = `${proj.title}  ·  click to inspect`;
+    tooltipEl.style.left = `${pointerClient.x + 14}px`;
+    tooltipEl.style.top = `${pointerClient.y - 34}px`;
+    tooltipEl.classList.remove('hidden');
+    canvas.style.cursor = 'pointer';
+  } else if (lHits.length) {
+    const lg = lHits[0].object.userData.lang;
+    const disp = lg.name === 'Jupyter Notebook' ? 'Jupyter' : lg.name;
+    const pct = lg.pct != null ? `${lg.pct.toFixed(1)}%` : '—';
+    tooltipEl.textContent = `${disp}  ·  ${pct}  (click to highlight)`;
+    tooltipEl.style.left = `${pointerClient.x + 14}px`;
+    tooltipEl.style.top = `${pointerClient.y - 34}px`;
+    tooltipEl.classList.remove('hidden');
+    canvas.style.cursor = 'pointer';
   } else {
-    const pHits = currentView === 'projects' ? raycaster.intersectObjects(projectHitboxes, false) : [];
-    if (pHits.length) {
-      const p = pHits[0].object.userData.proj;
-      tooltipEl.textContent = `${p.title}  ·  click to inspect`;
-      tooltipEl.style.left = `${pointerClient.x + 14}px`;
-      tooltipEl.style.top = `${pointerClient.y - 34}px`;
-      tooltipEl.classList.remove('hidden');
-      canvas.style.cursor = 'pointer';
-    } else {
-      tooltipEl.classList.add('hidden');
-      canvas.style.cursor = 'grab';
-    }
+    tooltipEl.classList.add('hidden');
+    canvas.style.cursor = 'grab';
   }
 
   renderer.render(scene, camera);

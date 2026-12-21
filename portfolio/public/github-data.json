@@ -1,6 +1,6 @@
 {
   "username": "aadhilahamath07-pixel",
-  "updated_utc": "2026-12-21 19:41 UTC",
+  "updated_utc": "2026-12-21 20:05 UTC",
   "live": true,
   "contributions_year": 218,
   "current_streak": 1,
@@ -14,27 +14,27 @@
   "languages": [
     {
       "name": "Python",
-      "pct": 52.9,
+      "pct": 53.1,
       "color": "#FF6B8B"
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 23.9,
+      "pct": 21.7,
       "color": "#FF9EB5"
     },
     {
       "name": "HTML",
-      "pct": 15.1,
+      "pct": 14.3,
       "color": "#FF4D6D"
     },
     {
       "name": "JavaScript",
-      "pct": 5.2,
+      "pct": 7.4,
       "color": "#F472B6"
     },
     {
       "name": "Other",
-      "pct": 2.9,
+      "pct": 3.5,
       "color": "#C895A6"
     }
   ],

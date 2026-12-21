@@ -61,9 +61,9 @@
 
 <!-- Left Identity Column -->
 <g transform="translate(68 68)">
-  <rect x="0" y="0" width="220" height="28" rx="14" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.42"/>
+  <rect x="0" y="0" width="243" height="28" rx="14" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.42"/>
   <circle cx="16" cy="14" r="4" fill="#059669" style="animation:pulse 2.2s ease-in-out infinite"/>
-  <text x="29" y="18.5" class="m" fill="#059669" font-size="11.5" font-weight="700" letter-spacing="1.1">AI / ML ENGINEERING</text>
+  <text x="29" y="18.5" class="m" fill="#059669" font-size="11.5" font-weight="700" letter-spacing="1.1">LIVE · 2026-12-21 18:59 UTC</text>
 
   <text x="0" y="96" class="s" fill="#0C1B2A" font-size="56" font-weight="800" letter-spacing="0.5">AADHIL AHAMATH</text>
   <text x="2" y="132" class="m" fill="#4B6278" font-size="18">@aadhilahamath07-pixel · Building intelligent software</text>

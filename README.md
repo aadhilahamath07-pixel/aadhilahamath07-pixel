@@ -1,245 +1,180 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Aadhil Ahamath — AI and software engineering" width="100%"/>
+<img src="./assets/profile-banner.svg" alt="Aadhil Ahamath — animated 3D-inspired neural orbit profile banner" width="100%"/>
 
 <br/>
 
-# AADHIL AHAMATH H
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=7CFFCB&center=true&vCenter=true&width=700&lines=AI%2FML+Engineering;Building+small+language+models;Designing+local-first+AI+systems;Learning+by+building+and+measuring"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=7CFFCB&center=true&vCenter=true&width=700&lines=AI%2FML+Engineering;Building+small+language+models;Designing+local-first+AI+systems;Learning+by+building+and+measuring" alt="Animated engineering focus"/></a>
 
-**AI / ML ENGINEERING · SOFTWARE SYSTEMS · RESEARCH-DRIVEN BUILDING**
+**B.E. Computer Science & Engineering · Artificial Intelligence & Machine Learning**  
+PSG College of Technology · 2025–2029
 
-B.E. Computer Science & Engineering — Artificial Intelligence & Machine Learning  
-**PSG College of Technology** · 2025–2029
-
-<br/>
-
-<a href="https://github.com/aadhilahamath07-pixel"><img src="https://img.shields.io/badge/GitHub-Explore%20repositories-161B22?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="mailto:aadhilahamath07@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4430?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+[GitHub](https://github.com/aadhilahamath07-pixel) · [LinkedIn](https://linkedin.com/in/aadhil-ahamath-5a9aab387/) · [Email](mailto:aadhilahamath07@gmail.com)
 
 </div>
 
 ---
 
-## 01 · ENGINEERING PROFILE
+## ◈ SYSTEM PROFILE
 
-I explore how intelligent software is designed, trained, evaluated, and delivered. My work spans **language models, applied machine learning, assistant architectures, and application development**.
+I'm an AI/ML engineering student interested in how intelligent software works beneath the interface — from data and tokenization to model architecture, inference, evaluation, and deployment.
 
-I care about more than a successful demo: I want to understand the system beneath it — its data, architecture, trade-offs, failure modes, and evaluation.
+I build to understand. I experiment, inspect failure cases, write tests, and improve systems based on evidence rather than treating a working demo as proof of quality.
 
-<table>
-<tr>
-<td width="25%" align="center"><strong>01</strong><br/>MODEL BUILDING<br/><sub>Transformers · PyTorch</sub></td>
-<td width="25%" align="center"><strong>02</strong><br/>APPLIED ML<br/><sub>Data · Experiments</sub></td>
-<td width="25%" align="center"><strong>03</strong><br/>AI SYSTEMS<br/><sub>APIs · Orchestration</sub></td>
-<td width="25%" align="center"><strong>04</strong><br/>SOFTWARE<br/><sub>Applications · Design</sub></td>
-</tr>
-</table>
+**Current engineering interests**
 
-## 02 · FEATURED SYSTEMS
+| DOMAIN | WHAT I'M EXPLORING |
+|:--|:--|
+| **Language models** | Decoder-only Transformers, tokenization, training and evaluation |
+| **Applied ML** | Dataset quality, feature engineering, validation and model behaviour |
+| **AI systems** | Local inference, provider architecture, memory and voice interfaces |
+| **Software engineering** | Python applications, APIs, testing and maintainable architecture |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## ◈ FEATURED BUILDS
 
-<img src="./assets/pythonmind-card.svg" alt="PythonMind Transformer project visual" width="100%"/>
+These are the projects I want visitors to explore first. Each entry describes the actual project direction, not just its visual.
 
-### 🧠 PythonMind
-**A small language-model and coding-assistant project**
+### 01 / PythonMind — flagship AI/ML
 
-- **Core:** decoder-only Transformer implemented in PyTorch.
-- **Pro:** integrates the pretrained Qwen2.5-Coder-0.5B-Instruct model.
-- Experiments in tokenization, training, generation, and evaluation.
+**A small language-model research project with a practical coding-assistant track.**
 
-[↗ Source code](https://github.com/aadhilahamath07-pixel/pythonmind) · [↗ Open app](https://python34aadhil.streamlit.app/)
+- **Core:** custom decoder-only Transformer implemented in PyTorch; experiments in BPE tokenization, training, generation and checkpoint evaluation.
+- **Pro:** integrates the pretrained Qwen2.5-Coder-0.5B-Instruct model for practical inference. It is pretrained, not trained from scratch by this project.
+- **Evaluation:** benchmark infrastructure separates syntax validity, execution success and functional correctness.
+- **Engineering:** automated tests and GitHub Actions checks cover important model, tokenizer and inference behaviour.
 
-</td>
-<td width="50%" valign="top">
+**Model flow:** Dataset → Tokenizer → Transformer → Checkpoint → Generation → Evaluation
 
-<img src="./assets/alcu-card.svg" alt="Al-Cu welding research workflow visual" width="100%"/>
+[Repository](https://github.com/aadhilahamath07-pixel/pythonmind) · [Live app](https://python34aadhil.streamlit.app/) · [Benchmark](https://github.com/aadhilahamath07-pixel/pythonmind/tree/main/benchmarks)
 
-### 🔬 Al–Cu Welding ML
-**Research data → analysis → model evaluation**
+### 02 / Legioners-Project — full-stack showcase
 
-- Literature-informed experimental dataset workflow.
-- Source traceability and data-quality checks.
-- Exploratory analysis and carefully scoped ML evaluation.
+**A road-inspection prototype connecting computer vision with an operational dashboard.**
 
-[↗ Source code](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML)
+- FastAPI backend and YOLO-based pothole detection.
+- React/Vite interface for inspection workflows.
+- SQLite-backed inspection records.
+- Severity and maintenance-prioritization logic, presented as prototype estimates rather than validated engineering measurements.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**System flow:** Image → Detection API → Inspection record → Prioritization → Dashboard
 
-<img src="./assets/jarvis-card.svg" alt="JARVIS modular assistant system visual" width="100%"/>
+[Repository](https://github.com/aadhilahamath07-pixel/Legioners-Project)
 
-### 🤖 JARVIS / OpenJarvis
-**A modular personal AI assistant**
+### 03 / JARVIS — private local assistant
 
-Currently exploring model integration, memory services, optional voice infrastructure, and CPU-conscious system design.
+**A modular, local-first personal AI assistant under active development.**
 
-<sub>Private project · Active development · Not presented as production-ready</sub>
+- Provider-based intelligence layer with local Ollama integration.
+- Persistent memory and controlled memory extraction.
+- Optional voice interaction using speech recognition and text-to-speech.
+- Focus on privacy, explicit configuration, lifecycle handling and testable components.
 
-</td>
-<td width="50%" valign="top">
+Private repository · Active development · Not presented as production-ready.
 
-<img src="./assets/software-card.svg" alt="Application engineering layered architecture visual" width="100%"/>
+### 04 / Al–Cu Welding ML — applied research
 
-### ⚙️ Application Engineering
-**Building practical software**
+**A source-aware machine-learning workflow for aluminium–copper laser-welding data.**
 
-- [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator)
-- [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project)
+- Literature-informed data collection and provenance.
+- Data-quality checks and target suitability analysis.
+- Grouped evaluation with limitations documented.
+- Preliminary results are exploratory, not external validation or proof of physical causation.
 
-Developing application logic, interfaces, and software design fundamentals.
+[Research repository](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML)
 
-</td>
-</tr>
-</table>
+### 05 / PySLM — compact-model experiments
 
-### PROJECT COMMAND CENTRE
+**Exploring small language models and CPU-friendly inference paths.**
 
-<div align="center">
-<img src="./assets/project-command-centre.svg" alt="Project command centre showing PythonMind, JARVIS, Al-Cu Welding ML, and Application Engineering" width="100%"/>
-</div>
+- Custom compact decoder-only model experiments.
+- Pretrained model comparisons and prompt design.
+- Python-focused assistant workflows and validation.
 
-Explore each engineering domain through its project overview and source repository above.
+[Repository](https://github.com/aadhilahamath07-pixel/python-slm)
 
 ---
 
-## 03 · PYTHONMIND / MODEL SYSTEM
+## ◈ HOW I THINK ABOUT SYSTEMS
 
-<div align="center">
-<img src="./assets/pythonmind-architecture.svg" alt="PythonMind model and application architecture" width="100%"/>
-</div>
-
-**Two distinct tracks, two different purposes.** Core is an educational Transformer implemented from scratch. Pro integrates a pretrained coding model. Their capabilities and evaluation are kept separate.
-
-## 04 · AL–CU WELDING / RESEARCH PIPELINE
-
-<div align="center">
-<img src="./assets/alcu-ml-pipeline.svg" alt="Aluminium copper welding machine learning research pipeline" width="100%"/>
-</div>
-
-The workflow emphasises provenance, target suitability, and validation boundaries. Preliminary model results are not external validation or proof of physical causation.
-
-## 05 · JARVIS / ASSISTANT ARCHITECTURE
-
-<div align="center">
-<img src="./assets/jarvis-architecture.svg" alt="JARVIS modular assistant architecture" width="100%"/>
-</div>
-
-A modular architecture under development. Optional capabilities remain optional; voice is not designed to imply always-on listening.
-
----
-
-## 06 · TECHNOLOGY STACK
+I prefer to understand the complete path from input to output.
 
 <div align="center">
 
-**LANGUAGES**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-
-**AI · MACHINE LEARNING**
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe"/>
-
-**APPLICATION ENGINEERING**
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-
-**TOOLS & WORKFLOW**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+**PROBLEM → DATA → ARCHITECTURE → IMPLEMENTATION → TESTS → EVALUATION → ITERATION**
 
 </div>
 
-## 07 · ENGINEERING ACTIVITY
+| Engineering principle | Practical meaning |
+|:--|:--|
+| **Understand before changing** | Inspect existing behaviour and architecture first. |
+| **Measure instead of guessing** | Use controlled experiments and meaningful evaluation. |
+| **Keep claims honest** | Separate prototypes, preliminary results and validated outcomes. |
+| **Design for constraints** | Consider memory, latency, hardware and deployment realities. |
+| **Make changes testable** | Prefer small changes with clear acceptance checks. |
+
+## ◈ TECHNOLOGY TOOLKIT
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**AI / Machine Learning**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**Application engineering**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+## ◈ GITHUB SIGNAL
 
 <div align="center">
 
 <a href="https://github.com/aadhilahamath07-pixel">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhilahamath07-pixel&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used programming languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aadhilahamath07-pixel&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=7CFFCB&icon_color=23C8F5" alt="GitHub profile statistics"/>
+</a>
+<a href="https://github.com/aadhilahamath07-pixel">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhilahamath07-pixel&layout=compact&hide_border=true&theme=transparent&title_color=7CFFCB" alt="Most used programming languages"/>
 </a>
 
-### CONTRIBUTION HEATMAP · CYAN / EMERALD
+### CONTRIBUTION MATRIX · CYAN / EMERALD
 
-<p align="center">
-  <img
-    src="https://gh-heat.anishroy.com/api/aadhilahamath07-pixel/svg?darkMode=true&colors=161B22%2C0B3D4A%2C087E8B%2C00B8A9%2C7CFFCB"
-    alt="GitHub contribution heatmap in a custom cyan and emerald palette"
-    width="100%"
-  />
-</p>
+<img src="https://gh-heat.anishroy.com/api/aadhilahamath07-pixel/svg?darkMode=true&colors=161B22%2C0B3D4A%2C087E8B%2C00B8A9%2C7CFFCB" alt="GitHub contribution heatmap in cyan and emerald" width="100%"/>
 
-<sub>Live contribution calendar · Custom five-level palette · Dark presentation</sub>
+<sub>Live GitHub statistics and contribution activity. External widgets may occasionally be unavailable.</sub>
 
 </div>
 
-### PUBLIC PROJECT SIGNALS
+## ◈ CURRENT DEVELOPMENT QUEUE
 
-<sub>Live repository metadata from GitHub. Counts can change as repositories evolve.</sub>
-
-| Repository | Stars | Open issues |
-|---|---|---|
-| [PythonMind](https://github.com/aadhilahamath07-pixel/pythonmind) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/pythonmind?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/pythonmind?style=flat-square&label=issues) |
-| [Al–Cu Welding ML](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/AlCu-Laser-Welding-ML?style=flat-square&label=issues) |
-| [Upgraded Calculator](https://github.com/aadhilahamath07-pixel/upgraded-calculator) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/upgraded-calculator?style=flat-square&label=issues) |
-| [Legioners Project](https://github.com/aadhilahamath07-pixel/Legioners-Project) | ![Stars](https://img.shields.io/github/stars/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=%E2%98%85) | ![Issues](https://img.shields.io/github/issues/aadhilahamath07-pixel/Legioners-Project?style=flat-square&label=issues) |
-
-## 08 · ENGINEERING PRINCIPLES
-
-| Principle | How I apply it |
-|---|---|
-| Understand the architecture | Learn the components and data flow before adding features. |
-| Measure, don't assume | Use experiments and evaluation to inspect model behaviour. |
-| Preserve provenance | Keep track of where research data and claims originate. |
-| Design for constraints | Consider runtime, memory, and practical deployment limits. |
-| Build incrementally | Prefer testable changes and clear project stages. |
-
-## 09 · ENGINEERING WORKFLOW
-
-<div align="center">
-<img src="./assets/engineering-workflow.svg" alt="Five-stage engineering workflow: define, architect, implement, evaluate, iterate" width="100%"/>
-</div>
-
-I approach projects as iterative engineering work: clarify the problem, design the system, implement in small steps, evaluate behaviour, and refine based on evidence.
-
-## 10 · CURRENT FOCUS
-
-- [ ] Improve PythonMind generalisation and reproducible evaluation.
-- [ ] Expand source-aware analysis in Al–Cu welding ML.
-- [ ] Continue modular JARVIS development and voice infrastructure.
-- [ ] Strengthen testing, API design, and maintainable software architecture.
+- [ ] Improve PythonMind Core generalisation with controlled, reproducible experiments.
+- [ ] Compare custom-model and pretrained-model performance using the same evaluation tasks.
+- [ ] Continue JARVIS memory, voice reliability and local-first architecture.
+- [ ] Stabilise Legioners API setup, branch history and automated tests.
+- [ ] Make research workflows easier to reproduce from source data to results.
 
 ---
 
 <div align="center">
 
-## LET'S CONNECT
+### LET'S BUILD SOMETHING MEANINGFUL
 
-<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/">LinkedIn</a> ·
-<a href="mailto:aadhilahamath07@gmail.com">Email</a> ·
-<a href="https://github.com/aadhilahamath07-pixel">GitHub</a>
+Open to learning, thoughtful collaboration and engineering discussions.
 
-<br/>
+[Connect on LinkedIn](https://linkedin.com/in/aadhil-ahamath-5a9aab387/) · [Explore my repositories](https://github.com/aadhilahamath07-pixel) · [Send an email](mailto:aadhilahamath07@gmail.com)
 
 **LEARN DEEPLY. BUILD DELIBERATELY. VALIDATE CAREFULLY.**
 
-<sub>AI/ML Engineering · Software Systems · Continuous Learning</sub>
+<sub>AI/ML Engineering · Local-first AI · Software Systems</sub>
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Aadhil Ahamath — animated 3D-inspired neural orbit profile banner" width="100%"/>
+<img src="./assets/github-command-center.svg" alt="Aadhil Ahamath — animated 3D GitHub Command Center with profile portrait, isometric contribution skyline, language rings, and featured builds" width="100%"/>
 
 <br/>
 

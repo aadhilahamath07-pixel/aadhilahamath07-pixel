@@ -125,9 +125,9 @@
 <!-- Left Identity Column (smooth bottom-to-top staggered rise) -->
 <g transform="translate(68 72)">
   <g class="rise" style="animation-delay:0.05s">
-    <rect x="0" y="0" width="220" height="29" rx="14.5" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.46"/>
+    <rect x="0" y="0" width="243" height="29" rx="14.5" fill="#F8FBFE" stroke="#059669" stroke-opacity="0.46"/>
     <circle cx="16" cy="14.5" r="4" fill="#059669" style="animation:pulse 2.2s ease-in-out infinite"/>
-    <text x="29" y="19" class="m" fill="#059669" font-size="11.5" font-weight="700" letter-spacing="1.1">AI / ML ENGINEERING</text>
+    <text x="29" y="19" class="m" fill="#059669" font-size="11.5" font-weight="700" letter-spacing="1.1">LIVE · 2026-12-21 19:10 UTC</text>
   </g>
 
   <g class="rise" style="animation-delay:0.18s">

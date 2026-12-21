@@ -1,180 +1,123 @@
-<div align="center">
+<!-- Modular 3D dark/light card layout generated via scripts/generate_profile_cards.py -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/header-dark.svg">
+  <img src="./assets/cards/header-light.svg" alt="Aadhil Ahamath — AI/ML Engineering student building small language models and local-first AI systems" width="100%">
+</picture>
+</p>
 
-<img src="./assets/github-command-center.svg" alt="Aadhil Ahamath — animated 3D GitHub Command Center with profile portrait, isometric contribution skyline, language rings, and featured builds" width="100%"/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/about-dark.svg">
+  <img src="./assets/cards/about-light.svg" alt="System profile as a git log: PythonMind, JARVIS, Al-Cu Welding ML, Legioners-Project, PSG College of Technology" width="100%">
+</picture>
+</p>
 
-<br/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-dark.svg">
+  <img src="./assets/cards/stack-light.svg" alt="Technology toolkit: Python, C, Java, JavaScript, PyTorch, scikit-learn, Hugging Face, Ollama, FastAPI, React, HTML5, CSS3, Git, GitHub, VS Code, Actions" width="100%">
+</picture>
+</p>
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=7CFFCB&center=true&vCenter=true&width=700&lines=AI%2FML+Engineering;Building+small+language+models;Designing+local-first+AI+systems;Learning+by+building+and+measuring"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=7CFFCB&center=true&vCenter=true&width=700&lines=AI%2FML+Engineering;Building+small+language+models;Designing+local-first+AI+systems;Learning+by+building+and+measuring" alt="Animated engineering focus"/></a>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stats-dark.svg">
+  <img src="./assets/cards/stats-light.svg" alt="Live GitHub statistics: commits, pull requests, issues, stars owned, public repositories, active days" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/languages-dark.svg">
+  <img src="./assets/cards/languages-light.svg" alt="Programming language breakdown by byte percentage across owned public repositories" width="49%">
+</picture>
+</p>
 
-**B.E. Computer Science & Engineering · Artificial Intelligence & Machine Learning**  
-PSG College of Technology · 2025–2029
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/streak-dark.svg">
+  <img src="./assets/cards/streak-light.svg" alt="3D isometric contribution skyline and live streak stats" width="100%">
+</picture>
+</p>
 
-[GitHub](https://github.com/aadhilahamath07-pixel) · [LinkedIn](https://linkedin.com/in/aadhil-ahamath-5a9aab387/) · [Email](mailto:aadhilahamath07@gmail.com)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/projects-heading-dark.svg">
+  <img src="./assets/cards/projects-heading-light.svg" alt="Featured Builds" width="100%">
+</picture>
+</p>
 
-</div>
-
----
-
-## ◈ SYSTEM PROFILE
-
-I'm an AI/ML engineering student interested in how intelligent software works beneath the interface — from data and tokenization to model architecture, inference, evaluation, and deployment.
-
-I build to understand. I experiment, inspect failure cases, write tests, and improve systems based on evidence rather than treating a working demo as proof of quality.
-
-**Current engineering interests**
-
-| DOMAIN | WHAT I'M EXPLORING |
-|:--|:--|
-| **Language models** | Decoder-only Transformers, tokenization, training and evaluation |
-| **Applied ML** | Dataset quality, feature engineering, validation and model behaviour |
-| **AI systems** | Local inference, provider architecture, memory and voice interfaces |
-| **Software engineering** | Python applications, APIs, testing and maintainable architecture |
-
-## ◈ FEATURED BUILDS
-
-These are the projects I want visitors to explore first. Each entry describes the actual project direction, not just its visual.
-
-### 01 / PythonMind — flagship AI/ML
-
-**A small language-model research project with a practical coding-assistant track.**
-
-- **Core:** custom decoder-only Transformer implemented in PyTorch; experiments in BPE tokenization, training, generation and checkpoint evaluation.
-- **Pro:** integrates the pretrained Qwen2.5-Coder-0.5B-Instruct model for practical inference. It is pretrained, not trained from scratch by this project.
-- **Evaluation:** benchmark infrastructure separates syntax validity, execution success and functional correctness.
-- **Engineering:** automated tests and GitHub Actions checks cover important model, tokenizer and inference behaviour.
-
-**Model flow:** Dataset → Tokenizer → Transformer → Checkpoint → Generation → Evaluation
-
-[Repository](https://github.com/aadhilahamath07-pixel/pythonmind) · [Live app](https://python34aadhil.streamlit.app/) · [Benchmark](https://github.com/aadhilahamath07-pixel/pythonmind/tree/main/benchmarks)
-
-### 02 / Legioners-Project — full-stack showcase
-
-**A road-inspection prototype connecting computer vision with an operational dashboard.**
-
-- FastAPI backend and YOLO-based pothole detection.
-- React/Vite interface for inspection workflows.
-- SQLite-backed inspection records.
-- Severity and maintenance-prioritization logic, presented as prototype estimates rather than validated engineering measurements.
-
-**System flow:** Image → Detection API → Inspection record → Prioritization → Dashboard
-
-[Repository](https://github.com/aadhilahamath07-pixel/Legioners-Project)
-
-### 03 / JARVIS — private local assistant
-
-**A modular, local-first personal AI assistant under active development.**
-
-- Provider-based intelligence layer with local Ollama integration.
-- Persistent memory and controlled memory extraction.
-- Optional voice interaction using speech recognition and text-to-speech.
-- Focus on privacy, explicit configuration, lifecycle handling and testable components.
-
-Private repository · Active development · Not presented as production-ready.
-
-### 04 / Al–Cu Welding ML — applied research
-
-**A source-aware machine-learning workflow for aluminium–copper laser-welding data.**
-
-- Literature-informed data collection and provenance.
-- Data-quality checks and target suitability analysis.
-- Grouped evaluation with limitations documented.
-- Preliminary results are exploratory, not external validation or proof of physical causation.
-
-[Research repository](https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML)
-
-### 05 / PySLM — compact-model experiments
-
-**Exploring small language models and CPU-friendly inference paths.**
-
-- Custom compact decoder-only model experiments.
-- Pretrained model comparisons and prompt design.
-- Python-focused assistant workflows and validation.
-
-[Repository](https://github.com/aadhilahamath07-pixel/python-slm)
-
----
-
-## ◈ HOW I THINK ABOUT SYSTEMS
-
-I prefer to understand the complete path from input to output.
-
-<div align="center">
-
-**PROBLEM → DATA → ARCHITECTURE → IMPLEMENTATION → TESTS → EVALUATION → ITERATION**
-
-</div>
-
-| Engineering principle | Practical meaning |
-|:--|:--|
-| **Understand before changing** | Inspect existing behaviour and architecture first. |
-| **Measure instead of guessing** | Use controlled experiments and meaningful evaluation. |
-| **Keep claims honest** | Separate prototypes, preliminary results and validated outcomes. |
-| **Design for constraints** | Consider memory, latency, hardware and deployment realities. |
-| **Make changes testable** | Prefer small changes with clear acceptance checks. |
-
-## ◈ TECHNOLOGY TOOLKIT
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**AI / Machine Learning**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-**Application engineering**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## ◈ GITHUB SIGNAL
-
-<div align="center">
-
-<a href="https://github.com/aadhilahamath07-pixel">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aadhilahamath07-pixel&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=7CFFCB&icon_color=23C8F5" alt="GitHub profile statistics"/>
+<p align="center">
+<a href="https://github.com/aadhilahamath07-pixel/pythonmind">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-1-dark.svg">
+  <img src="./assets/cards/project-1-light.svg" alt="pythonmind: custom PyTorch decoder-only Transformer with BPE tokenizer, evaluation suite, and Qwen2.5-Coder Pro track" width="49%">
+</picture>
 </a>
-<a href="https://github.com/aadhilahamath07-pixel">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhilahamath07-pixel&layout=compact&hide_border=true&theme=transparent&title_color=7CFFCB" alt="Most used programming languages"/>
+<a href="https://github.com/aadhilahamath07-pixel/Legioners-Project">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-2-dark.svg">
+  <img src="./assets/cards/project-2-light.svg" alt="Legioners-Project: YOLO pothole detection via FastAPI connected to a React/Vite inspection dashboard and SQLite" width="49%">
+</picture>
 </a>
+</p>
 
-### CONTRIBUTION MATRIX · CYAN / EMERALD
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-3-dark.svg">
+  <img src="./assets/cards/project-3-light.svg" alt="JARVIS: private local-first AI assistant with Ollama, persistent memory, and optional voice interaction" width="49%">
+</picture>
+<a href="https://github.com/aadhilahamath07-pixel/AlCu-Laser-Welding-ML">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-4-dark.svg">
+  <img src="./assets/cards/project-4-light.svg" alt="AlCu-Laser-Welding-ML: source-aware ML workflow for Al-Cu laser welding with provenance and grouped evaluation" width="49%">
+</picture>
+</a>
+</p>
 
-<img src="https://gh-heat.anishroy.com/api/aadhilahamath07-pixel/svg?darkMode=true&colors=161B22%2C0B3D4A%2C087E8B%2C00B8A9%2C7CFFCB" alt="GitHub contribution heatmap in cyan and emerald" width="100%"/>
+<p align="center">
+<a href="https://github.com/aadhilahamath07-pixel/python-slm">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-5-dark.svg">
+  <img src="./assets/cards/project-5-light.svg" alt="python-slm: compact decoder-only SLM experiments and CPU-friendly inference paths" width="49%">
+</picture>
+</a>
+<a href="https://github.com/aadhilahamath07-pixel?tab=repositories">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-6-dark.svg">
+  <img src="./assets/cards/project-6-light.svg" alt="Explore all repositories on GitHub" width="49%">
+</picture>
+</a>
+</p>
 
-<sub>Live GitHub statistics and contribution activity. External widgets may occasionally be unavailable.</sub>
+<p align="center">
+<a href="https://github.com/aadhilahamath07-pixel">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-github-dark.svg">
+  <img src="./assets/cards/link-github-light.svg" alt="GitHub: @aadhilahamath07-pixel" width="23%">
+</picture>
+</a>
+<a href="https://linkedin.com/in/aadhil-ahamath-5a9aab387/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-linkedin-dark.svg">
+  <img src="./assets/cards/link-linkedin-light.svg" alt="LinkedIn: aadhil-ahamath" width="23%">
+</picture>
+</a>
+<a href="https://python34aadhil.streamlit.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-app-dark.svg">
+  <img src="./assets/cards/link-app-light.svg" alt="Live App: PythonMind Streamlit" width="23%">
+</picture>
+</a>
+<a href="mailto:aadhilahamath07@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-email-dark.svg">
+  <img src="./assets/cards/link-email-light.svg" alt="Email: Send an email" width="23%">
+</picture>
+</a>
+</p>
 
-</div>
-
-## ◈ CURRENT DEVELOPMENT QUEUE
-
-- [ ] Improve PythonMind Core generalisation with controlled, reproducible experiments.
-- [ ] Compare custom-model and pretrained-model performance using the same evaluation tasks.
-- [ ] Continue JARVIS memory, voice reliability and local-first architecture.
-- [ ] Stabilise Legioners API setup, branch history and automated tests.
-- [ ] Make research workflows easier to reproduce from source data to results.
-
----
-
-<div align="center">
-
-### LET'S BUILD SOMETHING MEANINGFUL
-
-Open to learning, thoughtful collaboration and engineering discussions.
-
-[Connect on LinkedIn](https://linkedin.com/in/aadhil-ahamath-5a9aab387/) · [Explore my repositories](https://github.com/aadhilahamath07-pixel) · [Send an email](mailto:aadhilahamath07@gmail.com)
-
-**LEARN DEEPLY. BUILD DELIBERATELY. VALIDATE CAREFULLY.**
-
-<sub>AI/ML Engineering · Local-first AI · Software Systems</sub>
-
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/footer-dark.svg">
+  <img src="./assets/cards/footer-light.svg" alt="git push origin main — Everything up-to-date" width="100%">
+</picture>
+</p>

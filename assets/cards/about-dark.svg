@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="290" viewBox="0 0 1280 290" role="img" aria-label="About Aadhil Ahamath as a git log">
+
+<defs>
+  <linearGradient id="abt_dark_bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#070E1C"/>
+    <stop offset="100%" stop-color="#0C182D"/>
+  </linearGradient>
+  <linearGradient id="abt_dark_bdr" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#7CFFCB" stop-opacity="0.48"/>
+    <stop offset="45%" stop-color="#1F3B5C"/>
+    <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.42"/>
+  </linearGradient>
+  <linearGradient id="abt_dark_acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#7CFFCB"/>
+    <stop offset="55%" stop-color="#23C8F5"/>
+    <stop offset="100%" stop-color="#A78BFA"/>
+  </linearGradient>
+  <pattern id="abt_dark_grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#23C8F5" stroke-opacity="0.07" stroke-width="1"/>
+  </pattern>
+  <filter id="abt_dark_glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="abt_dark_soft" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+</defs>
+<style>
+  .m { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+  .s { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+  @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.75" y="0.75" width="1278.5" height="288.5" rx="18" fill="url(#abt_dark_bg)" stroke="url(#abt_dark_bdr)" stroke-width="1.3"/>
+<rect x="1" y="1" width="1278" height="288" rx="18" fill="url(#abt_dark_grid)"/>
+
+<text x="48" y="48" class="m" fill="#7CFFCB" font-size="12.5" font-weight="700" letter-spacing="2">◈ SYSTEM PROFILE  /  GIT LOG --ONELINE</text>
+<text x="1230" y="48" text-anchor="end" class="m" fill="#64829E" font-size="11.5">evidence-led · testable · honest</text>
+<line x1="48" y1="66" x2="1232" y2="66" stroke="#1F3B5C" stroke-width="1"/>
+<!-- Vertical glowing branch rail -->
+<line x1="72" y1="98" x2="72" y2="254" stroke="url(#abt_dark_acc)" stroke-width="2.2" opacity="0.65"/>
+<circle cx="72" cy="100" r="6" fill="#070E1C" stroke="#7CFFCB" stroke-width="2.5"/><circle cx="72" cy="100" r="2.2" fill="#7CFFCB"/><text x="98" y="104" class="m" fill="#7CFFCB" font-size="12.5" font-weight="700">head</text><text x="150" y="104" class="m" fill="#F1FBF8" font-size="14" font-weight="700">PythonMind</text><text x="340" y="104" class="s" fill="#8FAAC2" font-size="13.5">custom PyTorch decoder-only Transformer + Qwen2.5-Coder Pro track</text><rect x="1088" y="88" width="142" height="22" rx="11" fill="#102038" stroke="#7CFFCB" stroke-opacity="0.45"/><text x="1159" y="103" text-anchor="middle" class="m" fill="#7CFFCB" font-size="10.8">flagship</text><circle cx="72" cy="138" r="6" fill="#070E1C" stroke="#A78BFA" stroke-width="2.5"/><circle cx="72" cy="138" r="2.2" fill="#A78BFA"/><text x="98" y="142" class="m" fill="#A78BFA" font-size="12.5" font-weight="700">feat</text><text x="150" y="142" class="m" fill="#F1FBF8" font-size="14" font-weight="700">JARVIS</text><text x="340" y="142" class="s" fill="#8FAAC2" font-size="13.5">local-first AI assistant with Ollama, memory &amp; optional voice</text><rect x="1088" y="126" width="142" height="22" rx="11" fill="#102038" stroke="#A78BFA" stroke-opacity="0.45"/><text x="1159" y="141" text-anchor="middle" class="m" fill="#A78BFA" font-size="10.8">private · active</text><circle cx="72" cy="176" r="6" fill="#070E1C" stroke="#FBBF24" stroke-width="2.5"/><circle cx="72" cy="176" r="2.2" fill="#FBBF24"/><text x="98" y="180" class="m" fill="#FBBF24" font-size="12.5" font-weight="700">lab </text><text x="150" y="180" class="m" fill="#F1FBF8" font-size="14" font-weight="700">Al–Cu Welding ML</text><text x="340" y="180" class="s" fill="#8FAAC2" font-size="13.5">source-aware ML research pipeline with grouped validation</text><rect x="1088" y="164" width="142" height="22" rx="11" fill="#102038" stroke="#FBBF24" stroke-opacity="0.45"/><text x="1159" y="179" text-anchor="middle" class="m" fill="#FBBF24" font-size="10.8">exploratory</text><circle cx="72" cy="214" r="6" fill="#070E1C" stroke="#23C8F5" stroke-width="2.5"/><circle cx="72" cy="214" r="2.2" fill="#23C8F5"/><text x="98" y="218" class="m" fill="#23C8F5" font-size="12.5" font-weight="700">ship</text><text x="150" y="218" class="m" fill="#F1FBF8" font-size="14" font-weight="700">Legioners-Project</text><text x="340" y="218" class="s" fill="#8FAAC2" font-size="13.5">FastAPI + YOLO pothole detection connected to React/Vite dashboard</text><rect x="1088" y="202" width="142" height="22" rx="11" fill="#102038" stroke="#23C8F5" stroke-opacity="0.45"/><text x="1159" y="217" text-anchor="middle" class="m" fill="#23C8F5" font-size="10.8">full-stack</text><circle cx="72" cy="252" r="6" fill="#070E1C" stroke="#8FAAC2" stroke-width="2.5"/><circle cx="72" cy="252" r="2.2" fill="#8FAAC2"/><text x="98" y="256" class="m" fill="#8FAAC2" font-size="12.5" font-weight="700">init</text><text x="150" y="256" class="m" fill="#F1FBF8" font-size="14" font-weight="700">PSG Tech (2025–29)</text><text x="340" y="256" class="s" fill="#8FAAC2" font-size="13.5">B.E. CSE (AI &amp; ML) — build to understand, measure before claiming</text><rect x="1088" y="240" width="142" height="22" rx="11" fill="#102038" stroke="#8FAAC2" stroke-opacity="0.45"/><text x="1159" y="255" text-anchor="middle" class="m" fill="#8FAAC2" font-size="10.8">origin</text>
+</svg>

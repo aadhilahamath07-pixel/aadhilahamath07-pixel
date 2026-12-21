@@ -1,4 +1,4 @@
-name: Update 3D GitHub Command Center
+name: Update 3D GitHub Profile Cards
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
     branches:
       - main
     paths:
-      - "scripts/generate_command_center.py"
+      - "scripts/generate_profile_cards.py"
       - "assets/avatar.jpg"
       - ".github/workflows/update-command-center.yml"
 
@@ -28,20 +28,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate animated 3D SVG from live GitHub data
+      - name: Generate modular dark/light 3D SVG cards from live GitHub data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: aadhilahamath07-pixel
-        run: python scripts/generate_command_center.py
+        run: python scripts/generate_profile_cards.py
 
-      - name: Commit updated SVG if changed
+      - name: Commit updated cards if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet assets/github-command-center.svg; then
+          if git diff --quiet assets/cards; then
             echo "No changes to commit."
             exit 0
           fi
-          git add assets/github-command-center.svg
-          git commit -m "Update 3D GitHub command center SVG"
+          git add assets/cards
+          git commit -m "Update 3D GitHub profile cards"
           git push

@@ -53,5 +53,5 @@
 <line x1="28" y1="146" x2="600" y2="146" stroke="#68394F" stroke-width="1" opacity="0.65"/>
 <circle cx="36" cy="171" r="4.8" fill="#FF9EB5"/><text x="49" y="175" class="m" fill="#FFF4F7" font-size="12" font-weight="600">GitHub</text>
 <rect x="186" y="158" width="101" height="26" rx="7" fill="#381F2D" stroke="#68394F"/><text x="236.6" y="175" text-anchor="middle" class="m" fill="#E3BBC8" font-size="11">Open Source</text><rect x="296.2" y="158" width="101" height="26" rx="7" fill="#381F2D" stroke="#68394F"/><text x="346.8" y="175" text-anchor="middle" class="m" fill="#E3BBC8" font-size="11">Experiments</text>
-<text x="598" y="175" text-anchor="end" class="m" fill="#FF9EB5" font-size="11.5" font-weight="700">8 public repos</text>
+<text x="598" y="175" text-anchor="end" class="m" fill="#FF9EB5" font-size="11.5" font-weight="700">6 public repos</text>
 </svg>
